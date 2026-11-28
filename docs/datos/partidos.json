@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T12:35:59.556917+00:00",
+ "actualizado": "2026-11-28T20:34:35.472981+00:00",
  "lista": [
   {
    "id": "nba-401910046",
@@ -8,7 +8,8 @@
    "corto": "ORL @ WSH",
    "fecha": "2026-11-28T22:00Z",
    "cadenas": [
-    "MNMT2"
+    "MNMT2",
+    "MNMT"
    ],
    "equipos": [
     {
