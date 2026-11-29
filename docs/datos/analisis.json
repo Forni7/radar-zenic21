@@ -2759,5 +2759,175 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "Tema político: riesgo de polémica y de desmonetización; no tomar partido. Citas varían entre medios; usar solo la verificada. Sin enlace de clip verificado.",
     "analizado": "2026-11-28T18:55:00Z"
+  },
+  "8f2e761c24": {
+    "titular": "Rodgers, cortado por los Steelers tras destrozar a McCarthy en el show de McAfee",
+    "formato": "noticia viral",
+    "resumen": "Los Steelers sentaron a Aaron Rodgers el martes 24 de noviembre de 2026 y lo cortaron el miércoles 25, horas después de que acusara a Mike McCarthy en The Pat McAfee Show de roncar en reuniones y de faltar a walkthroughs. Rodgers pasó waivers el jueves y es agente libre. Art Rooney II respaldó a McCarthy al 100 % y habló de insubordinación. ESPN cita fuentes que corroboran las acusaciones de Rodgers.",
+    "por_que": "Un QB leyenda que se despide en directo, con acusaciones absurdas (el entrenador roncando) y respuesta del dueño: es drama puro de tema del día en EE. UU.",
+    "datos_clave": [
+      "Sentado el martes 24-nov y cortado el miércoles 25-nov (NFL.com, CNN)",
+      "Acusó a McCarthy de dormirse y roncar en reuniones y de faltar a walkthroughs (Yahoo Sports, CBS Sports); son sus acusaciones, no hechos probados",
+      "Rooney II: «insubordination can't be tolerated» y confianza 100 % en McCarthy (CBS Sports, Yahoo)",
+      "Rodgers pasó waivers el jueves y es agente libre (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NFL.com",
+        "u": "https://www.nfl.com/news/steelers-release-aaron-rodgers"
+      },
+      {
+        "n": "CNN",
+        "u": "https://www.cnn.com/2026/11/25/sport/aaron-rodgers-mike-mccarthy-steelers"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nfl/news/steelers-president-mike-mccarthy-after-aaron-rodgers-insubordination/"
+      },
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50597187/sources-confirm-aaron-rodgers-allegations-mike-mccarthy"
+      }
+    ],
+    "potencial": 8,
+    "duracion": "25-35",
+    "fotograma1": "Plano de Rodgers hablando con McAfee y texto enorme 'RELEASED 💀' con la frase de McCarthy 'snoring' subrayada",
+    "gancho": "He said his head coach was snoring in meetings.",
+    "estructura": "1) Frase de Rodgers sobre los ronquidos (0-7 s). 2) Cronología: banquillo martes, corte miércoles (7-14 s). 3) Respuesta de Rooney: insubordinación (14-22 s). 4) Rodgers agente libre y qué viene (22-30 s). Segundos exactos: pendientes de ver el vídeo original.",
+    "cierre": "Vuelve a la frase de los ronquidos con el rótulo 'Day 2: released' para enlazar con el gancho.",
+    "clips": "No he podido confirmar un enlace de YouTube con resolución 1080p+. Buscar en el canal oficial de The Pat McAfee Show la entrevista del 25-nov-2026 y las ruedas de prensa de McCarthy/Rooney. Sin clip verificado.",
+    "grafismos": "1) Cronología martes-miércoles-jueves en el segundo 7. 2) Cita de Rodgers en pantalla. 3) Cita de Rooney 'Insubordination can't be tolerated' en el segundo 16. 4) Ficha de Rodgers con equipos.",
+    "titulo_yt": "Aaron Rodgers got RELEASED after this interview 💀",
+    "descripcion": "Aaron Rodgers goes scorched earth on Mike McCarthy before the Steelers cut him 😳",
+    "hashtags": "#aaronrodgers #steelers #nfl #football #shorts",
+    "musica": "Tema trap oscuro del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Las acusaciones contra McCarthy son de Rodgers; atribuirlas siempre. McCarthy lo niega. Sin clip verificado: riesgo de copyright con material de ESPN/McAfee.",
+    "analizado": "2026-11-29T09:00:00Z"
+  },
+  "d9482af9fc": {
+    "titular": "Un aficionado de los Spurs empuja a Luka Doncic tras el 99-96 sobre los Lakers",
+    "formato": "noticia viral",
+    "resumen": "Tras la derrota de los Lakers 99-96 ante los Spurs el viernes 27 de noviembre de 2026, Luka Doncic lanzó su muñequera hacia dos aficionados de primera fila, volvió a por ella y uno de ellos lo empujó. Jarred Vanderbilt y la seguridad intervinieron y el aficionado fue expulsado del pabellón. Luka dijo que oyó que no la querían, volvió a cogerla y «he just pushed me». Anotó 31 puntos.",
+    "por_que": "Estrella global, pelea con aficionado y vídeo viral con versiones enfrentadas: la gente querrá ver el clip y opinar.",
+    "datos_clave": [
+      "Spurs 99-96 Lakers, 27-nov-2026; Luka 31 puntos (ABC7, ESPN)",
+      "El aficionado fue expulsado del Frost Bank Center (TMZ citando a ESPN)",
+      "Vanderbilt y seguridad intervinieron (ABC7)",
+      "La NBA revisaría el caso según algún medio; otro dice que no hay indicios de investigación (sin confirmar)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs"
+      },
+      {
+        "n": "ABC7",
+        "u": "https://abc7.com/post/luka-doncic-shoved-fan-during-postgame-exchange-lakers-spurs-game/20094000/"
+      },
+      {
+        "n": "Al Jazeera",
+        "u": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Plano del empujón con círculo sobre la mano del aficionado y texto 'LUKA GOT SHOVED 😳'",
+    "gancho": "I just threw my wristband like I do almost every game.",
+    "estructura": "1) El empujón en cámara lenta (0-6 s). 2) La muñequera lanzada, qué pasó antes (6-14 s). 3) Vanderbilt y seguridad (14-20 s). 4) Versión de Luka en rueda de prensa (20-28 s).",
+    "cierre": "Repite el empujón con la pregunta 'Who's right?' y vuelve al primer fotograma.",
+    "clips": "YouTube: https://www.youtube.com/watch?v=4G34ZtpqOFM (no he podido comprobar la resolución; verificar 1080p+). Rueda de prensa de Luka: sin enlace verificado.",
+    "grafismos": "1) Marcador 99-96 y 31 pts en el segundo 2. 2) Círculo de seguimiento sobre la mano del aficionado. 3) Cita de Luka al final.",
+    "titulo_yt": "Luka Doncic got SHOVED by a Spurs fan 😳",
+    "descripcion": "Luka Doncic gets shoved by a fan after the Lakers fall to the Spurs 😳🔥",
+    "hashtags": "#lukadoncic #lakers #nba #basketball #shorts",
+    "musica": "Tema agresivo/trap del catálogo del canal",
+    "caducidad": "🔴 publicar antes de que acabe la semana",
+    "avisos": "Versiones enfrentadas: algún medio dice que Luka hizo un gesto obsceno antes (solo opinión, no confirmado); no afirmarlo. No decir que la NBA investiga. Copyright: emisión de Amazon Prime.",
+    "analizado": "2026-11-29T09:00:00Z"
+  },
+  "6b1f60ae64": {
+    "titular": "Curry, baja otros 3 partidos por la rotura de oblicuo; reevaluación el miércoles",
+    "formato": "noticia viral",
+    "resumen": "Los Warriors descartaron a Stephen Curry para los próximos tres partidos por el desgarro de oblicuo sufrido en el primer cuarto de la derrota ante los Rockets el 11 de noviembre de 2026. Ya trabaja individualmente en pista y será reevaluado el miércoles tras el partido del martes ante Utah. Golden State fue 2-4 sin él tras ocho victorias seguidas.",
+    "por_que": "Curry es el nombre con más búsquedas de la liga y su regreso es la pregunta de la semana para cualquier aficionado.",
+    "datos_clave": [
+      "Baja otros 3 partidos, reevaluación el miércoles (ESPN, ABC7)",
+      "Lesión en el primer cuarto del 11-nov vs Rockets, MRI con desgarro de oblicuo (ESPN, NBA.com)",
+      "2-4 sin él tras ocho victorias seguidas (NBA.com)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games"
+      },
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/stephen-curry-out-oblique-making-progress"
+      },
+      {
+        "n": "ABC7 SF",
+        "u": "https://abc7news.com/post/golden-state-warriors-rule-steph-curry-3-games-oblique-injury/20092559/"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Curry en el banquillo con texto 'CURRY OUT 3 MORE GAMES' y contador de partidos",
+    "gancho": "Steph Curry just got bad news.",
+    "estructura": "1) Plano de Curry saliendo lesionado (0-6 s). 2) Diagnóstico (6-13 s). 3) Récord del equipo sin él (13-21 s). 4) Fecha de reevaluación (21-28 s).",
+    "cierre": "Vuelve al plano inicial con la pregunta 'When is he back?'.",
+    "clips": "Sin clip de YouTube verificado en 1080p+; buscar la jugada del 11-nov Warriors-Rockets en el canal oficial de la NBA.",
+    "grafismos": "1) Cronología 11-nov a miércoles. 2) Contador 2-4 sin Curry. 3) Ficha con diagnóstico.",
+    "titulo_yt": "Steph Curry OUT 3 more games 💔",
+    "descripcion": "Stephen Curry's oblique injury update, Warriors rule him out 3 more games 💔",
+    "hashtags": "#stephcurry #warriors #nba #basketball #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🔴 publicar antes de la reevaluación del miércoles",
+    "avisos": "Tono sobrio: es una lesión. No dar fecha de regreso. Sin clip verificado.",
+    "analizado": "2026-11-29T09:00:00Z"
+  },
+  "b5433c4fe3": {
+    "titular": "Los Falcons cortan a Tua Tagovailoa tras 12 semanas y un solo partido",
+    "formato": "noticia viral",
+    "resumen": "Los Falcons liberaron a Tua Tagovailoa el sábado 28 de noviembre de 2026, de común acuerdo, un día antes de enfrentarse a los Vikings. Fue titular en la semana 1, se lesionó el oblicuo y Michael Penix volvió en la semana 3. Su único partido fue contra Baltimore en la prórroga: dos pases para 34 yardas y una intercepción. Si nadie lo reclama, será agente libre.",
+    "por_que": "Un ex número 5 del draft sin equipo a mitad de temporada es una historia de caída que engancha, con un dato fuerte de dinero.",
+    "datos_clave": [
+      "Liberado el 28-nov-2026 de común acuerdo (NFL.com, ESPN)",
+      "Un solo partido: 2 pases, 34 yardas, 1 intercepción vs Ravens, derrota 30-23 en prórroga (Yahoo Sports)",
+      "Los Dolphins asumieron un dead cap récord de 99,2 M$ (Yahoo Sports; verificar con una segunda fuente antes de ponerlo en gráfico)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NFL.com",
+        "u": "https://www.nfl.com/news/falcons-release-qb-tua-tagovailoa-after-agreement-to-part-ways"
+      },
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa"
+      },
+      {
+        "n": "Atlanta Falcons",
+        "u": "https://www.atlantafalcons.com/news/atlanta-falcons-release-qb-tua-tagovailoa"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-30",
+    "fotograma1": "Tua con la camiseta de los Falcons y texto 'RELEASED AFTER 1 GAME' con contador 12 weeks",
+    "gancho": "Tua Tagovailoa just got cut by his second team in a year.",
+    "estructura": "1) Titular de la liberación (0-5 s). 2) Su paso: titular, lesión, Penix (5-14 s). 3) Su único partido (14-22 s). 4) Qué viene: waivers y agencia libre (22-28 s).",
+    "cierre": "Vuelve al contador '12 weeks, 1 game' del primer fotograma.",
+    "clips": "Sin clip de YouTube verificado en 1080p+; buscar highlights de Falcons-Ravens y de su etapa en Miami.",
+    "grafismos": "1) Contador 12 semanas/1 partido. 2) Línea estadística 2 pases, 34 yd, 1 INT. 3) Cronología Dolphins a Falcons.",
+    "titulo_yt": "Tua Tagovailoa CUT after just 1 game 😳",
+    "descripcion": "Tua Tagovailoa is released by the Falcons after one appearance 🏈",
+    "hashtags": "#tuatagovailoa #falcons #nfl #football #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No decir dónde fichará. La cifra del dead cap solo en una fuente: no usarla sin segunda confirmación. Sin clip verificado.",
+    "analizado": "2026-11-29T09:00:00Z"
   }
 }
