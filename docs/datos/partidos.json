@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T09:27:30.845741+00:00",
+ "actualizado": "2026-11-29T18:08:14.473967+00:00",
  "lista": [
   {
    "id": "nfl-401873087",
@@ -28,39 +28,8 @@
      "puntos": "0"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "11/29 - 1:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nfl-401873088",
-   "liga": "nfl",
-   "nombre": "New York Giants at Indianapolis Colts",
-   "corto": "NYG @ IND",
-   "fecha": "2026-11-29T18:00Z",
-   "cadenas": [
-    "Fox"
-   ],
-   "equipos": [
-    {
-     "abr": "NYG",
-     "nombre": "New York Giants",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-     "casa": false,
-     "balance": "6-3-1",
-     "puntos": "0"
-    },
-    {
-     "abr": "IND",
-     "nombre": "Indianapolis Colts",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-     "casa": true,
-     "balance": "3-8",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "11/29 - 1:00 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "12:54 - 1st",
    "grande": false
   },
   {
@@ -90,8 +59,8 @@
      "puntos": "0"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "11/29 - 1:00 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "13:06 - 1st",
    "grande": false
   },
   {
@@ -118,11 +87,11 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
      "casa": true,
      "balance": "7-3",
-     "puntos": "0"
+     "puntos": "7"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "11/29 - 1:00 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "14:07 - 1st",
    "grande": false
   },
   {
@@ -152,8 +121,8 @@
      "puntos": "0"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "11/29 - 1:00 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "11:28 - 1st",
    "grande": false
   },
   {
@@ -183,8 +152,39 @@
      "puntos": "0"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "11/29 - 1:00 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "12:16 - 1st",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873088",
+   "liga": "nfl",
+   "nombre": "New York Giants at Indianapolis Colts",
+   "corto": "NYG @ IND",
+   "fecha": "2026-11-29T18:00Z",
+   "cadenas": [
+    "Fox"
+   ],
+   "equipos": [
+    {
+     "abr": "NYG",
+     "nombre": "New York Giants",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+     "casa": false,
+     "balance": "6-3-1",
+     "puntos": "0"
+    },
+    {
+     "abr": "IND",
+     "nombre": "Indianapolis Colts",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+     "casa": true,
+     "balance": "3-8",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "12:44 - 1st",
    "grande": false
   },
   {
