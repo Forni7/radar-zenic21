@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:06:42.831676+00:00",
+ "actualizado": "2026-11-30T08:08:41.831528+00:00",
  "lista": [
   {
    "id": "nba-401910061",
@@ -45,7 +45,7 @@
      "nombre": "Denver Nuggets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
      "casa": false,
-     "balance": "11-6",
+     "balance": "11-7",
      "puntos": "0"
     },
     {
@@ -53,7 +53,7 @@
      "nombre": "Detroit Pistons",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
      "casa": true,
-     "balance": "12-6",
+     "balance": "12-7",
      "puntos": "0"
     }
    ],
@@ -237,7 +237,7 @@
      "nombre": "New Orleans Pelicans",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "casa": false,
-     "balance": "6-14",
+     "balance": "6-15",
      "puntos": "0"
     },
     {
@@ -245,7 +245,7 @@
      "nombre": "Sacramento Kings",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
      "casa": true,
-     "balance": "2-16",
+     "balance": "2-17",
      "puntos": "0"
     }
    ],
@@ -329,7 +329,7 @@
      "nombre": "Atlanta Hawks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
      "casa": false,
-     "balance": "12-6",
+     "balance": "13-6",
      "puntos": "0"
     },
     {
@@ -360,7 +360,7 @@
      "nombre": "New York Knicks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
      "casa": false,
-     "balance": "12-7",
+     "balance": "12-8",
      "puntos": "0"
     },
     {
@@ -389,7 +389,7 @@
      "nombre": "Toronto Raptors",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
      "casa": false,
-     "balance": "7-11",
+     "balance": "8-11",
      "puntos": "0"
     },
     {
@@ -422,7 +422,7 @@
      "nombre": "LA Clippers",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
      "casa": false,
-     "balance": "4-14",
+     "balance": "4-15",
      "puntos": "0"
     },
     {
@@ -430,7 +430,7 @@
      "nombre": "Phoenix Suns",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
      "casa": true,
-     "balance": "9-9",
+     "balance": "9-10",
      "puntos": "0"
     }
    ],
@@ -454,7 +454,7 @@
      "nombre": "Utah Jazz",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
      "casa": false,
-     "balance": "3-17",
+     "balance": "4-17",
      "puntos": "0"
     },
     {
@@ -462,7 +462,7 @@
      "nombre": "Golden State Warriors",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
      "casa": true,
-     "balance": "10-9",
+     "balance": "11-9",
      "puntos": "0"
     }
    ],
@@ -488,7 +488,7 @@
      "nombre": "Minnesota Timberwolves",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
      "casa": false,
-     "balance": "14-6",
+     "balance": "15-6",
      "puntos": "0"
     },
     {
@@ -496,7 +496,7 @@
      "nombre": "Portland Trail Blazers",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
      "casa": true,
-     "balance": "13-6",
+     "balance": "14-6",
      "puntos": "0"
     }
    ],
@@ -527,7 +527,7 @@
      "nombre": "Detroit Pistons",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
      "casa": true,
-     "balance": "12-6",
+     "balance": "12-7",
      "puntos": "0"
     }
    ],
@@ -550,7 +550,7 @@
      "nombre": "Denver Nuggets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
      "casa": false,
-     "balance": "11-6",
+     "balance": "11-7",
      "puntos": "0"
     },
     {
@@ -611,7 +611,7 @@
      "nombre": "Orlando Magic",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
      "casa": false,
-     "balance": "8-10",
+     "balance": "9-10",
      "puntos": "0"
     },
     {
@@ -643,7 +643,7 @@
      "nombre": "New York Knicks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
      "casa": false,
-     "balance": "12-7",
+     "balance": "12-8",
      "puntos": "0"
     },
     {
@@ -685,7 +685,7 @@
      "nombre": "New Orleans Pelicans",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "casa": true,
-     "balance": "6-14",
+     "balance": "6-15",
      "puntos": "0"
     }
    ],
@@ -747,7 +747,7 @@
      "nombre": "Atlanta Hawks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
      "casa": true,
-     "balance": "12-6",
+     "balance": "13-6",
      "puntos": "0"
     }
    ],
@@ -768,7 +768,7 @@
      "nombre": "Toronto Raptors",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
      "casa": false,
-     "balance": "7-11",
+     "balance": "8-11",
      "puntos": "0"
     },
     {
@@ -800,7 +800,7 @@
      "nombre": "Sacramento Kings",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
      "casa": false,
-     "balance": "2-16",
+     "balance": "2-17",
      "puntos": "0"
     },
     {
@@ -808,7 +808,7 @@
      "nombre": "Phoenix Suns",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
      "casa": true,
-     "balance": "9-9",
+     "balance": "9-10",
      "puntos": "0"
     }
    ],
@@ -833,7 +833,7 @@
      "nombre": "Minnesota Timberwolves",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
      "casa": false,
-     "balance": "14-6",
+     "balance": "15-6",
      "puntos": "0"
     },
     {
@@ -841,7 +841,7 @@
      "nombre": "LA Clippers",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
      "casa": true,
-     "balance": "4-14",
+     "balance": "4-15",
      "puntos": "0"
     }
    ],
