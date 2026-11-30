@@ -2929,5 +2929,89 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "No decir dónde fichará. La cifra del dead cap solo en una fuente: no usarla sin segunda confirmación. Sin clip verificado.",
     "analizado": "2026-11-29T09:00:00Z"
+  },
+  "d9f7830e2d": {
+    "titular": "Los Chiefs sientan a Butker por primera vez en 10 años: Justin Tucker patea ante los Rams",
+    "formato": "noticia viral",
+    "resumen": "Andy Reid anunció que Harrison Butker no pateará goles de campo ni puntos extra en el partido del jueves ante los Rams; lo hará Justin Tucker, que estaba en el practice squad desde octubre y será ascendido. Es la primera vez en 10 años de carrera que Butker queda relegado. Llega tras fallar un gol de campo de 46 yardas en el último cuarto de la derrota 13-10 ante los Bills en Acción de Gracias. Reid decidirá después de los Rams quién patea contra los Bengals.",
+    "por_que": "Un kicker campeón y polémico sustituido por otro con pasado turbio, en plena racha de fallos de los Chiefs: es un cara a cara que cualquier aficionado entiende en un segundo.",
+    "datos_clave": [
+      "Primera vez que Butker es relegado en sus 10 años de carrera (ESPN, Yahoo)",
+      "Falló un gol de campo de 46 yardas en la derrota 13-10 ante los Bills (ESPN, Yahoo)",
+      "Butker: 15 de 23 en goles de campo, 65,2 % (cifra según cobertura de la semana; confirmar antes de ponerla en pantalla)",
+      "Tucker, en el practice squad desde octubre; estuvo suspendido 10 partidos por conducta personal y no jugó en 2025 (NFL.com, Yahoo)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50634772/chiefs-benching-struggling-kicker-butker-favor-tucker"
+      },
+      {
+        "n": "NFL.com",
+        "u": "https://www.nfl.com/news/chiefs-bench-kicker-harrison-butker-elevate-justin-tucker-rams"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/chiefs-kicker-change-justin-tucker-175502094.html"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Butker mirando al suelo tras el fallo, con texto enorme 'BENCHED 😳' y '1st time in 10 years'",
+    "gancho": "Harrison Butker just got benched.",
+    "estructura": "1) El fallo de 46 yardas ante los Bills (0-6 s). 2) Anuncio de Reid en rueda de prensa (6-14 s). 3) Quién es Tucker: ficha y vuelta tras la suspensión, sin morbo (14-22 s). 4) Qué se juega Kansas City el jueves ante los Rams (22-30 s).",
+    "cierre": "Vuelve al fallo inicial con el contador '1st time in 10 years' y la pregunta: ¿quién patea contra los Bengals?",
+    "clips": "Rueda de prensa de Reid tras los Bills: https://www.youtube.com/watch?v=UafCTdlLJjM ; Reid sobre la firma de Tucker: https://www.youtube.com/watch?v=DR9SBTe4Ghg (no se ha podido comprobar la resolución; buscar la jugada del fallo en el canal oficial NFL)",
+    "grafismos": "1) Ficha Butker vs Tucker con porcentaje de goles de campo, en el segundo 3. 2) Contador '10 años' al anunciar el banquillo. 3) Cita de Reid en pantalla. 4) Cronología: Bills → Rams → Bengals.",
+    "titulo_yt": "Butker got BENCHED for this 😳",
+    "descripcion": "Harrison Butker benched for Justin Tucker in Chiefs vs Rams 🏈",
+    "hashtags": "#harrisonbutker #chiefs #nfl #football #shorts",
+    "musica": "Pista de tensión/trap del catálogo del canal",
+    "caducidad": "🔴 publicar antes del Chiefs-Rams del jueves",
+    "avisos": "No mencionar las acusaciones contra Tucker más allá de la suspensión oficial de la NFL. Resolución de los clips sin verificar. El porcentaje 65,2 % hay que contrastarlo.",
+    "analizado": "2026-11-30T12:00:00Z"
+  },
+  "264852e5b7": {
+    "titular": "Juszczyk acusa a Emmanwori de pasarse de la raya con su mujer; el safety lo niega",
+    "formato": "noticia viral",
+    "resumen": "Tras la victoria de los 49ers 20-17 ante los Seahawks hubo una pelea al acabar el partido, tras una discusión entre Trent Williams y Ernest Jones IV. Kyle Juszczyk dijo que Nick Emmanwori «cruzó la línea» con comentarios sobre su mujer. Emmanwori lo negó en X y lo llamó mentiroso. Es su palabra contra la del otro: no hay confirmación independiente ni sanción de la liga conocida.",
+    "por_que": "Pelea, trash talk con la familia de por medio y dos versiones enfrentadas: es polémica pura para comentarios y debate.",
+    "datos_clave": [
+      "Resultado: 49ers 20-17 Seahawks (ESPN, CBS)",
+      "La pelea empezó tras la última jugada con Trent Williams y Ernest Jones IV; luego se unió más gente (The Athletic, citado por la cobertura)",
+      "Juszczyk: «I thought they crossed the line» (CBS Sports, NBC)",
+      "Emmanwori niega haber dicho nada ofensivo (NBC Sports, ProFootballTalk)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nfl/news/49ers-seahawks-kyle-juszczyk-nick-emmanwori-comments-wife/"
+      },
+      {
+        "n": "NBC News",
+        "u": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano de la melé con Juszczyk al fondo y texto enorme 'POSTGAME FIGHT 😳'",
+    "gancho": "I thought they crossed the line.",
+    "estructura": "1) Imágenes de la pelea (0-8 s). 2) Juszczyk en rueda de prensa (8-16 s). 3) Respuesta de Emmanwori en X (16-24 s). 4) Marcador final y qué dice la liga (24-30 s).",
+    "cierre": "Vuelve a la melé inicial con la pregunta: ¿quién dice la verdad?",
+    "clips": "Juszczyk, NBC Sports Bay Area: https://www.youtube.com/watch?v=jsztscQY4Kk ; CBS Sports Bay Area: https://www.youtube.com/shorts/nuSFro6rT3M ; la pelea: https://www.youtube.com/shorts/3yZoohKesls (resolución sin verificar; buscar el vídeo largo de la pelea en 1080p)",
+    "grafismos": "1) Marcador 20-17 en el segundo 2. 2) Cita de Juszczyk en pantalla. 3) Cara a cara Juszczyk vs Emmanwori con posición y equipo. 4) Cronología de la pelea.",
+    "titulo_yt": "Juszczyk says Emmanwori CROSSED THE LINE 😳",
+    "descripcion": "Kyle Juszczyk vs Nick Emmanwori after 49ers vs Seahawks 🏈",
+    "hashtags": "#kylejuszczyk #49ers #seahawks #nfl #shorts",
+    "musica": "Pista de tensión/trap del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No repetir las frases concretas atribuidas a Emmanwori: él las niega y no hay confirmación. Presentarlo siempre como acusación. Clips sin verificar en 1080p.",
+    "analizado": "2026-11-30T12:00:00Z"
   }
 }
