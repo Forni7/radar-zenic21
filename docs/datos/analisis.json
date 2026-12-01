@@ -3013,5 +3013,169 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "No repetir las frases concretas atribuidas a Emmanwori: él las niega y no hay confirmación. Presentarlo siempre como acusación. Clips sin verificar en 1080p.",
     "analizado": "2026-11-30T12:00:00Z"
+  },
+  "cd7b4e4748": {
+    "titular": "Watson se rompe la rodilla ante los Raiders y se pierde el resto de la temporada",
+    "formato": "noticia viral",
+    "resumen": "El domingo 29 de noviembre de 2026 (noche), Deshaun Watson salió en camilla con 1:15 por jugar en la derrota de los Browns 16-13 ante los Raiders tras un golpe cerca de la banda al escapar. Los Browns confirmaron fractura de la meseta tibial izquierda y daño ligamentario; pasó la noche en el hospital y se pierde el resto de 2026. Todd Monken dijo que la lesión era «significativa» y que Shedeur Sanders será el quarterback titular.",
+    "por_que": "Lesión grave de un QB muy discutido y relevo inmediato por Shedeur Sanders: tema de debate masivo en EE. UU.",
+    "datos_clave": [
+      "Raiders 16-13 Browns (CBS Sports, Yahoo Sports)",
+      "Fractura de meseta tibial izquierda y daño ligamentario; fuera toda la temporada (Browns, vía Yahoo Sports/CBS)",
+      "Monken: «It does not look good» (NFL.com)",
+      "Shedeur Sanders será el QB titular (Bleacher Report, Yahoo)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/"
+      },
+      {
+        "n": "NFL.com",
+        "u": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/breaking-news/article/browns-qb-deshaun-watson-to-miss-rest-of-season-after-suffering-significant-knee-injury-in-loss-to-raiders-185833403.html"
+      },
+      {
+        "n": "Clevelandbrowns.com",
+        "u": "https://www.clevelandbrowns.com/news/deshaun-watson-sustains-significant-injury-in-week-12-against-the-raiders-3-big-takeaways"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Watson escapando hacia la banda justo antes del golpe, con texto enorme 'SEASON OVER?' (usar 'OUT FOR THE SEASON' ya confirmado)",
+    "gancho": "It does not look good.",
+    "estructura": "1) Jugada del scramble y el golpe (0-6 s). 2) Camilla y la afición coreando su nombre (6-14 s). 3) Rueda de prensa de Monken (14-22 s). 4) Parte médico y Shedeur como titular (22-30 s).",
+    "cierre": "Vuelve al plano del scramble con la pregunta: ¿y ahora qué pasa con los Browns y Shedeur?",
+    "clips": "Highlights NFL Week 12 Raiders-Browns: https://www.nfl.com/videos/raiders-vs-browns-highlights-week-12 ; vídeo YouTube de la lesión: https://www.youtube.com/watch?v=T6B_kV6bCOM (resolución sin verificar; buscar la rueda de prensa de Monken y el canal oficial NFL en 1080p)",
+    "grafismos": "1) Marcador 16-13 y 1:15 en el segundo 2. 2) Ficha de Watson con el parte médico. 3) Cita de Monken en pantalla. 4) Tarjeta Shedeur Sanders como nuevo titular.",
+    "titulo_yt": "Deshaun Watson carted off with SEASON-ENDING injury 💔",
+    "descripcion": "Deshaun Watson goes down vs the Raiders and Shedeur takes over 🏈",
+    "hashtags": "#deshaunwatson #browns #shedeursanders #nfl #shorts",
+    "musica": "Cinderella – Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Tono sobrio, sin bromas. Ojo: ESPN/Fox tienen artículos de otra lesión de Watson (2024); no mezclar. Un resumen citó 296 yardas y otros 270: no poner yardas sin box score. Clips de la NFL pueden dar copyright.",
+    "analizado": "2026-12-01T08:00:00Z"
+  },
+  "2b26ad6ec2": {
+    "titular": "Wembanyama anota 40 ante los Celtics y firma un récord de 40-10-5 con tapones",
+    "formato": "INSANE",
+    "resumen": "El domingo 29 de noviembre de 2026, los Spurs ganaron 126-105 a los Celtics y Victor Wembanyama acabó con 40 puntos, 10 rebotes y 7 tapones en 31 minutos (13/23 en tiros, 13/15 en libres). Es su cuarto partido de 40 puntos, 10 rebotes y 5 tapones esta temporada, algo que según la cobertura nadie había hecho en una misma temporada desde que se registran los tapones (1973). Los Spurs tienen el mejor balance de la NBA (17-4).",
+    "por_que": "Wemby arrasando y rompiendo un récord histórico contra un Boston en crisis: clips de tapones y cifras muy visuales.",
+    "datos_clave": [
+      "40 pts, 10 reb, 7 tap en 31 min (Yahoo Sports, Pounding the Rock)",
+      "126-105 Spurs; Celtics 6 derrotas en 7 partidos (Boston Globe)",
+      "Cuarto partido 40-10-5 de la temporada, récord en una temporada desde 1973 (NBA.com, Yardbarker)",
+      "Spurs 17-4 (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/victor-wembanyama-history-40-point-game-celtics"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/wembanyamas-40-points-7-blocks-012521108.html"
+      },
+      {
+        "n": "Boston Globe",
+        "u": "https://www.bostonglobe.com/2026/11/29/sports/celtics-spurs-ictor-wembanyama-jayson-tatum/"
+      }
+    ],
+    "potencial": 8,
+    "duracion": "25-35",
+    "fotograma1": "Tapón de Wemby en primer plano con contador gigante '40 PTS • 7 BLK'",
+    "gancho": "Nobody has ever done this in a single season.",
+    "estructura": "1) Mejor tapón (0-6 s). 2) Canastas y libres dominando (6-16 s). 3) Racha 20-4 del último cuarto (16-24 s). 4) Récord 40-10-5 y balance 17-4 (24-32 s).",
+    "cierre": "Vuelve al tapón inicial con el contador '#4' para que se vea de nuevo.",
+    "clips": "Highlights en Yahoo/Pounding the Rock: https://www.poundingtherock.com/spurs-highlights/111075/highlights-victor-wembanyama-bullies-his-way-to-40-in-win-over-the-celtics ; no se ha encontrado un vídeo de YouTube verificado: buscar en el canal oficial de la NBA 'Wembanyama 40 points vs Celtics' y confirmar 1080p",
+    "grafismos": "1) Contador 40 puntos subiendo. 2) Mapa de tiro 13/23. 3) Contador de tapones 1-7. 4) Tarjeta 'Cuarto 40-10-5, récord desde 1973' al final.",
+    "titulo_yt": "Wembanyama just did something NO ONE has done 🤯",
+    "descripcion": "Victor Wembanyama drops 40 and 7 blocks on the Celtics 🤖🔥",
+    "hashtags": "#wembanyama #spurs #celtics #nba #basketball",
+    "musica": "Cinderella – Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Un titular dice «sexto partido de 40+» y otro «cuarto 40-10-5»: son datos distintos pero compatibles; no mezclar. Revisar el récord en NBA.com antes de afirmarlo. Clips de la NBA pueden dar copyright.",
+    "analizado": "2026-12-01T08:00:00Z"
+  },
+  "8b22982f15": {
+    "titular": "Gui Santos gana el partido a los Clippers con una bandeja sobre la bocina",
+    "formato": "noticia viral",
+    "resumen": "El domingo 29 de noviembre de 2026, los Warriors vencieron 105-103 a los Clippers en el Chase Center con una bandeja de Gui Santos sobre la bocina, la primera canasta ganadora de su carrera. Yaxel Lendeborg sacó con 2,5 s en el reloj y el partido empatado, y Santos cortó bajo el aro. Golden State remontó una desventaja de hasta 16 puntos en la primera parte.",
+    "por_que": "Remate de partido de infarto con un jugador secundario como héroe: clip corto y muy compartible.",
+    "datos_clave": [
+      "Warriors 105-103 Clippers (NBA.com/Warriors)",
+      "Primera canasta ganadora de su carrera (Warriors)",
+      "Lendeborg: 26 pts, 8 reb, 6 ast (Warriors)",
+      "Novena victoria seguida en casa (Archysport)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBA.com/Warriors",
+        "u": "https://www.nba.com/warriors/news/gameday-recap-20261129"
+      },
+      {
+        "n": "NBA.com/Warriors vídeo",
+        "u": "https://www.nba.com/warriors/videos/gui-santos-game-winner-11-29-26"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-25",
+    "fotograma1": "La bandeja entrando con el reloj en 0.0 y texto enorme 'GAME-WINNER 😱'",
+    "gancho": "Two and a half seconds. Tie game.",
+    "estructura": "1) Bandeja ganadora (0-5 s). 2) Remontada de 16 puntos (5-12 s). 3) Timeout y jugada (12-20 s). 4) Reacción del banquillo y marcador (20-25 s).",
+    "cierre": "Repite la bandeja a cámara lenta con 'First career game-winner'.",
+    "clips": "Vídeo oficial Warriors: https://www.nba.com/warriors/videos/gui-santos-game-winner-11-29-26 ; vídeos de YouTube vistos en el radar: https://www.youtube.com/watch?v=RXOT5s2h-2k y https://www.youtube.com/watch?v=0wtPkYDt0XM (resolución sin verificar)",
+    "grafismos": "1) Cronómetro 2.5 s. 2) Pizarra con la jugada de la bandeja. 3) Gráfico de la remontada de -16. 4) Tarjeta 'Primera canasta ganadora de su carrera'.",
+    "titulo_yt": "Gui Santos hits the GAME-WINNER at the buzzer 😱🔥",
+    "descripcion": "Gui Santos beats the Clippers at the buzzer for the Warriors 🏀🔥",
+    "hashtags": "#guisantos #warriors #clippers #nba #basketball",
+    "musica": "Cinderella – Mac Miller",
+    "caducidad": "🔴 publicar antes de que pase esta semana",
+    "avisos": "Las fuentes difieren: 2,5 s o 0,3 s en el reloj, 'layup' o 'reverse layup'. Usar solo 'sobre la bocina'. No afirmar nada sobre su asignación a la G League en relación a este partido.",
+    "analizado": "2026-12-01T08:00:00Z"
+  },
+  "cd9e4ced93": {
+    "titular": "Reaves y Kessler avisan: no hagan trash talk a Luka; él responde con más intensidad",
+    "formato": "noticia viral",
+    "resumen": "Los Lakers ganaron 103-95 en Memphis tras remontar una desventaja de 23 puntos; Luka Doncic anotó 38 puntos, incluido el triple de la ventaja. Durante el partido, un aficionado de los Grizzlies fue captado en la retransmisión llamándole llorón. Después, Austin Reaves dijo que Luka usa el ruido como combustible y Walker Kessler pidió a los aficionados rivales que dejen de provocarlo porque siempre responde con más intensidad.",
+    "por_que": "Trash talk viral con Luka como protagonista y declaraciones de compañeros: fácil de entender y de comentar.",
+    "datos_clave": [
+      "Lakers 103-95 Grizzlies; Luka 38 puntos (Yahoo Sports)",
+      "Aficionado le llamó 'crybaby' en la retransmisión (Yahoo Sports/Heavy)",
+      "Reaves: Luka usa el ruido como combustible (Yahoo Sports)",
+      "Kessler pide a los aficionados que no lo provoquen (Yahoo Sports)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/ausin-reaves-walker-kessler-praise-012521109.html"
+      },
+      {
+        "n": "Heavy",
+        "u": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-luka-doncic-grizzlies/"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Luka mirando al público con texto 'DON'T TRASH TALK LUKA 😳'",
+    "gancho": "Luka responds with more intensity.",
+    "estructura": "1) Luka y el aficionado (0-8 s). 2) Triple de la ventaja (8-16 s). 3) Reaves y Kessler en declaraciones (16-26 s). 4) Marcador final (26-30 s).",
+    "cierre": "Vuelve al aficionado con la pregunta: ¿valió la pena provocarlo?",
+    "clips": "No verificado: buscar en YouTube declaraciones de Reaves/Kessler (Lakers/Spectrum SportsNet) y los highlights Lakers-Grizzlies en 1080p; no se ha confirmado ningún enlace",
+    "grafismos": "1) Marcador 103-95 y 38 pts de Luka. 2) Gráfico de la remontada de -23. 3) Citas de Reaves y Kessler en pantalla.",
+    "titulo_yt": "Luka Doncic's answer to Grizzlies fans 😳🔥",
+    "descripcion": "Luka Doncic fires back after Grizzlies fan trash talk 🏀",
+    "hashtags": "#lukadoncic #lakers #grizzlies #nba #basketball",
+    "musica": "Cinderella – Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No inventar lo que dijo Luka. No se ha verificado el clip del aficionado; sin clip bueno, potencial bajo. Las citas son de resúmenes, no de vídeo directo.",
+    "analizado": "2026-12-01T08:00:00Z"
   }
 }
