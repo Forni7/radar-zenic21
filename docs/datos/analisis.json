@@ -3177,5 +3177,89 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "No inventar lo que dijo Luka. No se ha verificado el clip del aficionado; sin clip bueno, potencial bajo. Las citas son de resúmenes, no de vídeo directo.",
     "analizado": "2026-12-01T08:00:00Z"
+  },
+  "5e01a3517d": {
+    "titular": "Reid defiende a Tucker: «Ya sabéis cómo soy con las segundas oportunidades»",
+    "formato": "noticia viral",
+    "resumen": "Andy Reid ha defendido el fichaje del pateador Justin Tucker, que firmó con el equipo de prácticas de los Chiefs a finales de octubre tras cumplir 10 partidos de sanción por conducta personal. Tras el fallo de Harrison Butker de 46 yardas en la derrota 13-10 ante Buffalo en Acción de Gracias, Reid anunció que Tucker será titular el jueves ante los Rams. Tucker ha negado las acusaciones de conducta sexual inapropiada.",
+    "por_que": "Es la noticia más comentada de la NFL esta semana y enfrenta a los Chiefs con la polémica: cualquier aficionado quiere oír la frase de Reid.",
+    "datos_clave": [
+      "Sanción de 10 partidos la temporada pasada por la política de conducta personal (AP vía ClickOnDetroit)",
+      "Firma con el equipo de prácticas de KC el 28-oct-2026 (AP)",
+      "Butker: 11 de 16 en field goals en 6 partidos de 2026 (cobertura de la firma)",
+      "Derrota 13-10 ante Buffalo en Acción de Gracias; Tucker titular ante los Rams (cobertura de The Comeback/Heavy)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "AP (vía KSAT)",
+        "u": "https://www.ksat.com/sports/2026/10/28/justin-tucker-joining-the-chiefs-practice-squad-after-10-game-suspension-last-year-ap-source-says/"
+      },
+      {
+        "n": "The Comeback",
+        "u": "https://thecomeback.com/nfl/you-guys-know-how-i-am-with-second-chances-andy-reid-defends-justin-tucker-decision.html"
+      },
+      {
+        "n": "KMBC",
+        "u": "https://www.kmbc.com/article/chiefs-decision-to-replace-harrison-butker-with-justin-tucker-has-mixed-reactions/74559147"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Reid en la rueda de prensa con la cita «SECOND CHANCES?» en grande",
+    "gancho": "You guys know how I am with second chances.",
+    "estructura": "1) Cita de Reid en la rueda de prensa. 2) Gráfico cronológico: sanción, firma en octubre, fallo de Butker. 3) Reid explicando la decisión. 4) Jueves ante los Rams.",
+    "cierre": "Vuelve a la frase de Reid con la pregunta de quién tiene razón, para enlazar con el principio.",
+    "clips": "Pendiente: localizar en YouTube la rueda de prensa de Reid (Chiefs / NFL) en 1080p; no se ha verificado ningún enlace concreto.",
+    "grafismos": "Cronología de 3 hitos (0:05); contador de field goals de Butker 11/16 (0:12); cita de Reid en pantalla (0:00)",
+    "titulo_yt": "Andy Reid DEFENDS the Justin Tucker decision 😳",
+    "descripcion": "Andy Reid on giving Justin Tucker a second chance with the Chiefs 🏈",
+    "hashtags": "#andyreid #justintucker #chiefs #nfl #shorts",
+    "musica": "Tono sobrio; tema instrumental del catálogo",
+    "caducidad": "🔴 publicar antes del jueves (partido ante los Rams)",
+    "avisos": "Tema delicado: tono sobrio, sin bromas. Decir que Tucker ha negado las acusaciones. No afirmar delitos. Copyright de clips de la NFL.",
+    "analizado": "2026-12-03T07:50:00Z"
+  },
+  "9d2026c33e": {
+    "titular": "Siakam anota 38 puntos con los Pacers y supera a los Cavs (124-107)",
+    "formato": "INSANE",
+    "resumen": "Pascal Siakam firmó 38 puntos (17 de 23 en tiros) y 4 asistencias en la victoria de Indiana por 124-107 en Cleveland el 1 de diciembre de 2026. Fue su máximo de la temporada. Decidió el cuarto cuarto con un parcial de 19-6 junto a T.J. McConnell, en el regreso de Haliburton.",
+    "por_que": "Una actuación de estrella con una canasta eficiente y un partido en el que Indiana barre a un rival fuerte; fácil de resumir en 30 s.",
+    "datos_clave": [
+      "38 puntos, 17/23 en tiros, 4 asistencias (ESPN/NBA.com)",
+      "Pacers 124-107 Cavaliers, 1-dic-2026 (ESPN)",
+      "Donovan Mitchell 27 por Cleveland (ESPN)",
+      "Harden y Mobley no jugaron por Cleveland (NBA.com)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/recap?gameId=401910068"
+      },
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/game/ind-vs-cle-0022600319"
+      },
+      {
+        "n": "NBA.com vídeo",
+        "u": "https://www.nba.com/watch/video/pascal-siakams-38-points-lead-pacers-past-cavs"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-30",
+    "fotograma1": "Mate o triple de Siakam con «38 PTS» grande y marcador 124-107",
+    "gancho": "Siakam just dropped 38 on the Cavs.",
+    "estructura": "1) Mejor jugada de Siakam. 2) Ficha con 38 pts, 17/23. 3) Parcial 19-6 en el cuarto. 4) Final del partido.",
+    "cierre": "Vuelve a la primera jugada con el contador en 38.",
+    "clips": "Pendiente: highlights en YouTube (NBA / Pacers) en 1080p; no se ha verificado ningún enlace de YouTube.",
+    "grafismos": "Ficha de jugador con 38 pts y 17/23 (0:00); contador de puntos (0:08); marcador final (0:25)",
+    "titulo_yt": "Pascal Siakam SCORED 38 on the Cavs 🔥",
+    "descripcion": "Pascal Siakam went off for 38 in the Pacers win over Cleveland 🔥",
+    "hashtags": "#pascalsiakam #pacers #nba #basketball #shorts",
+    "musica": "Tema enérgico del catálogo",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "El titular del radar decía «career-high»: no está confirmado, solo es máximo de temporada. No lo digas.",
+    "analizado": "2026-12-03T07:50:00Z"
   }
 }
