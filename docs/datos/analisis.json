@@ -3261,5 +3261,201 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "El titular del radar decía «career-high»: no está confirmado, solo es máximo de temporada. No lo digas.",
     "analizado": "2026-12-03T07:50:00Z"
+  },
+  "10c78bada0": {
+    "duracion": "20-40",
+    "analizado": "2026-12-03T18:45:10Z",
+    "clips": "Sin enlace de YouTube verificado en esta pasada: buscar en el canal oficial de la NBA / NBA on ESPN el clip en 1080p+ (el minuto exacto está por confirmar). No usar vídeos verticales de redes.",
+    "titular": "Luka y Zion se cruzan insultos en el Lakers-Pelicans por las protestas a los árbitros",
+    "formato": "noticia viral",
+    "resumen": "El 2 de diciembre de 2026, en el 129-123 de los Lakers sobre los Pelicans en Nueva Orleans, Luka Doncic y Zion Williamson discutieron con unos dos minutos por jugar (118-114). Zion le dijo a Luka que dejara de quejarse a los árbitros mientras iba a tirar; Luka respondió con insultos y dijo que no le habían pitado ni una. Los compañeros intervinieron antes de que la cosa fuese a más.",
+    "por_que": "Dos estrellas jóvenes, micrófono abierto y una frase que todo el mundo repite; se entiende en 3 segundos.",
+    "datos_clave": [
+      "Lakers 129, Pelicans 123 (Yahoo Sports/ClutchPoints)",
+      "Discusión con ~2 min por jugar y 118-114 en el marcador (Matrix News/Yahoo)",
+      "Luka dijo que no le habían pitado «ni una» y señaló que Zion acababa de tirar dos libres (Yahoo Sports); la redacción exacta varía según el medio"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/shut-f-aint-one-call-073603066.html"
+      },
+      {
+        "n": "ClutchPoints",
+        "u": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-hot-mic-catches-luka-doncic-telling-zion-williamson-shut-fk-up-heated-altercation"
+      }
+    ],
+    "potencial": 6,
+    "fotograma1": "Plano de Luka y Zion cara a cara en la línea de tiros libres, con el texto grande «LUKA vs ZION 💀» y el marcador 118-114",
+    "gancho": "Shut the f— up, I ain't get one call!",
+    "estructura": "1) Frase de Luka con el audio del micro abierto. 2) Contexto: marcador y minuto. 3) Jugada previa de Zion en la línea. 4) Compañeros separándolos. 5) Final del partido 129-123.",
+    "cierre": "Volver a la frase de Luka del inicio con el marcador final en pantalla para que enlace con el principio.",
+    "grafismos": "1) Cara a cara con las fichas de los dos (0-3 s). 2) Marcador 118-114 y reloj (3-8 s). 3) Cita de Luka en texto grande (8-12 s). 4) Marcador final 129-123 (cierre).",
+    "titulo_yt": "Luka and Zion got HEATED 💀",
+    "descripcion": "Luka Doncic and Zion Williamson exchange words late in Lakers vs Pelicans 🍿",
+    "hashtags": "#lukadoncic #zionwilliamson #lakers #nba #shorts",
+    "musica": "Tema de tensión del catálogo del canal (estilo trap oscuro)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "La frase exacta cambia según el medio: usar el audio del clip, no una transcripción. Contiene palabrotas (censurar/pitar para monetización). Clip pendiente de localizar en 1080p."
+  },
+  "ac73593440": {
+    "duracion": "20-40",
+    "analizado": "2026-12-03T18:45:10Z",
+    "clips": "Sin enlace de YouTube verificado en esta pasada: buscar en el canal oficial de la NBA / NBA on ESPN el clip en 1080p+ (el minuto exacto está por confirmar). No usar vídeos verticales de redes.",
+    "titular": "Rajaković, multado con 25.000 $ tras llamar «BS» al arbitraje contra los Rockets",
+    "formato": "noticia viral",
+    "resumen": "Tras perder 119-114 en Houston el 1 de diciembre de 2026, el entrenador de los Raptors, Darko Rajaković, dijo «I think this is complete BS» por la diferencia de tiros libres (39 de Houston por 14 de Toronto), arrugó la hoja de estadísticas y se fue de la rueda de prensa. La NBA lo multó con 25.000 dólares al día siguiente. Es la segunda vez que le multan esa cantidad por criticar al arbitraje.",
+    "por_que": "Un entrenador que se va de la rueda de prensa arrugando el papel es un momento viral con remate claro.",
+    "datos_clave": [
+      "Houston 119, Toronto 114 (Yahoo Sports/CBC)",
+      "39 tiros libres de Houston frente a 14 de Toronto (CBC/Yahoo)",
+      "Multa de 25.000 $ anunciada por la NBA; segunda de ese importe por criticar al arbitraje (Yahoo Sports/Eurohoops)",
+      "Scottie Barnes: 32 tiros de campo y 3 libres (CBC)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "CBC",
+        "u": "https://www.cbc.ca/sports/basketball/nba/nba-toronto-raptors-darko-rajakovic-officials-9.7444903"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/darko-rajakovic-fined-criticism-officiating-232559301.html"
+      },
+      {
+        "n": "Eurohoops",
+        "u": "https://www.eurohoops.net/en/nba-news/2043967/darko-rajakovic-penalty-update-toronto-raptors-nba/"
+      }
+    ],
+    "potencial": 6,
+    "fotograma1": "Rajaković en el atril con el texto grande «FINED $25,000 😳» y el marcador de tiros libres 39-14",
+    "gancho": "We cannot play five versus eight. I think this is complete BS.",
+    "estructura": "1) Frase de la rueda de prensa. 2) Gráfico 39 vs 14 tiros libres. 3) El momento en que arruga el papel y se marcha. 4) Anuncio de la multa de 25.000 $. 5) Dato de que es la segunda vez.",
+    "cierre": "Volver al «five versus eight» con la cifra de la multa en grande.",
+    "grafismos": "1) Contador de tiros libres 39-14 (3-8 s). 2) Línea de Barnes: 32 tiros, 3 libres (8-13 s). 3) Sello «FINED $25,000» (final).",
+    "titulo_yt": "Darko got FINED for this 😳",
+    "descripcion": "Raptors coach Darko Rajakovic fined $25K after his officiating rant 😳",
+    "hashtags": "#darkorajakovic #raptors #nba #basketball #shorts",
+    "musica": "Tema de tensión del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Palabra «BS» en el audio. Clip de la rueda de prensa pendiente de localizar en 1080p (la NBA tiene vídeo en nba.com/watch)."
+  },
+  "5296bc5053": {
+    "duracion": "20-40",
+    "analizado": "2026-12-03T18:45:10Z",
+    "clips": "Sin enlace de YouTube verificado en esta pasada: buscar en el canal oficial de la NBA / NBA on ESPN el clip en 1080p+ (el minuto exacto está por confirmar). No usar vídeos verticales de redes.",
+    "titular": "Cam Spencer, multado con 25.000 $ por patear una botella hacia la grada",
+    "formato": "noticia viral",
+    "resumen": "Tras la derrota 103-97 de los Grizzlies ante los 76ers el 1 de diciembre de 2026, Cam Spencer pateó una botella de agua hacia la grada al irse de la pista y levantó las dos manos para disculparse. La NBA lo multó con 25.000 dólares. Es su primera multa en la NBA. No está confirmado si la botella golpeó a un aficionado.",
+    "por_que": "Un gesto de rabia que se entiende sin sonido y con disculpa inmediata; Spencer es un jugador conocido en Memphis tras su paso por UConn.",
+    "datos_clave": [
+      "Derrota 103-97 en Filadelfia el 1-dic (Yahoo Sports)",
+      "Multa de 25.000 $ por patear una botella a la grada (NBA/ESPN)",
+      "Spencer: 21 puntos y 7 asistencias (Yahoo Sports)",
+      "El vídeo no muestra si golpeó a alguien (ESPN)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands"
+      },
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/grizzlies-cam-spencer-fined-25k"
+      }
+    ],
+    "potencial": 5,
+    "fotograma1": "Plano del momento de la patada con el texto grande «FINED $25K 💀» y un círculo sobre la botella",
+    "gancho": "He kicked a bottle into the crowd… and instantly regretted it.",
+    "estructura": "1) La patada y la disculpa con las manos arriba. 2) Contexto: perdieron una ventaja de 10 puntos. 3) Su partido de 21 puntos. 4) Anuncio de la multa.",
+    "cierre": "Repetir el gesto de las manos arriba con la cifra de la multa.",
+    "grafismos": "1) Círculo sobre la botella (0-3 s). 2) Línea de Spencer: 21 pts, 7 ast (6-10 s). 3) Sello «FINED $25,000» (final).",
+    "titulo_yt": "Cam Spencer kicked a bottle into the crowd 😳",
+    "descripcion": "Grizzlies guard Cam Spencer fined $25K after kicking a bottle into the stands 💀",
+    "hashtags": "#camspencer #grizzlies #nba #basketball #shorts",
+    "musica": "Tema neutro de tensión del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No decir que golpeó a un aficionado: no está confirmado. Clip pendiente de localizar en calidad 1080p."
+  },
+  "c40487549f": {
+    "duracion": "20-40",
+    "analizado": "2026-12-03T18:45:10Z",
+    "clips": "Sin enlace de YouTube verificado en esta pasada: buscar en el canal oficial de la NBA / NBA on ESPN el clip en 1080p+ (el minuto exacto está por confirmar). No usar vídeos verticales de redes.",
+    "titular": "Zach Edey, expulsado por primera vez en su carrera tras chocar con Ausar Thompson",
+    "formato": "noticia viral",
+    "resumen": "El 2 de diciembre de 2026, en el 97-89 de los Pistons sobre los Grizzlies, Zach Edey fue expulsado con 45,3 segundos para el final tras recibir su segunda técnica en un empujón con Ausar Thompson. Las dos técnicas llegaron en choques con Thompson. Es la primera expulsión de su carrera; terminó con 8 puntos y 5 rebotes y Memphis encadenó su tercera derrota.",
+    "por_que": "Pelea de un pívot de 2,24 m con un rival rápido y una expulsión inédita: fácil de entender y con rivalidad.",
+    "datos_clave": [
+      "Pistons 97, Grizzlies 89 (NBC Sports/Yahoo Sports)",
+      "Expulsado con 45,3 s por jugar tras dos técnicas (NBC Sports)",
+      "Primera expulsión de su carrera (Sportando/NBC Sports)",
+      "8 puntos, 5 rebotes y 2 tapones en 22 min (CBS Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBC Sports",
+        "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/zach-edey-ejected-late-in-fourth-quarter-wednesday"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/memphis-grizzlies-center-zach-edey-025823087.html"
+      },
+      {
+        "n": "Sportando",
+        "u": "https://sportando.basketball/en/zach-edey-ejected-after-confrontation-with-ausar-thompson/"
+      }
+    ],
+    "potencial": 5,
+    "fotograma1": "Plano del empujón Edey-Thompson con el texto grande «EDEY EJECTED 😳»",
+    "gancho": "Zach Edey just got ejected for the first time in his career.",
+    "estructura": "1) El empujón y la segunda técnica. 2) Cuando sale hacia vestuarios. 3) Dato de primera expulsión. 4) Su línea estadística y el 97-89.",
+    "cierre": "Repetir el empujón con el contador de expulsiones: 1.",
+    "grafismos": "1) Ficha de Edey con altura (0-3 s). 2) Contador de expulsiones 0 → 1 (5-8 s). 3) Línea estadística (final).",
+    "titulo_yt": "Zach Edey got EJECTED for this 😳",
+    "descripcion": "Zach Edey ejected after clashing with Ausar Thompson 😳",
+    "hashtags": "#zachedey #grizzlies #pistons #nba #shorts",
+    "musica": "Tema de tensión del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "La altura de Edey no está en las fuentes de esta ficha: verificarla antes de ponerla en un gráfico. Clip pendiente de localizar en 1080p."
+  },
+  "260598b1ff": {
+    "duracion": "20-40",
+    "analizado": "2026-12-03T18:45:10Z",
+    "clips": "Sin enlace de YouTube verificado en esta pasada: buscar en el canal oficial de la NBA / NBA on ESPN el clip en 1080p+ (el minuto exacto está por confirmar). No usar vídeos verticales de redes.",
+    "titular": "Windhorst cuenta la casi pelea de LeBron y Paul Pierce en 2004 y la historia del «cadáver»",
+    "formato": "gracioso",
+    "resumen": "En Hoop Collective de ESPN, Brian Windhorst dijo que lo más cerca que LeBron James estuvo de una pelea fue en un pasillo tras un partido de pretemporada en Columbus en 2004, después de que Paul Pierce escupiera hacia el banquillo de los Cavs. Windhorst añadió que su historia incluye haber encontrado un cadáver, algo que los medios no detallan. Pierce ya había reconocido el incidente en 2020. El libro de Windhorst y Joe Vardon sale en abril de 2027.",
+    "por_que": "LeBron, Pierce y una frase tan rara como «cadáver» generan curiosidad inmediata.",
+    "datos_clave": [
+      "Incidente en un pasillo tras un partido de pretemporada en Columbus en 2004 (Yahoo Sports/EssentiallySports)",
+      "Pierce admitió en 2020 que escupió en esa dirección (ESPN, citado por Yahoo Sports)",
+      "Libro «The King James Bible» en abril de 2027 (reportado por Yahoo Sports)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/brian-windhorst-reveals-lebron-james-102512853.html"
+      },
+      {
+        "n": "ClutchPoints",
+        "u": "https://clutchpoints.com/nba/nba-stories/nba-news-brian-windhorst-lebron-james-paul-pierce-fight-dead-body"
+      }
+    ],
+    "potencial": 6,
+    "fotograma1": "Plano de LeBron joven con el texto grande «LEBRON vs PIERCE 2004 👀»",
+    "gancho": "The closest LeBron ever got to a real fight… and I found a dead body.",
+    "estructura": "1) Frase de Windhorst. 2) Escupitajo de Pierce al banquillo (relato). 3) Pasillo y los Celtics llevándose a Pierce. 4) Pierce lo admite en 2020. 5) Libro en abril de 2027.",
+    "cierre": "Volver a la frase del cadáver sin explicar: el libro lo contará.",
+    "grafismos": "1) Cronología 2004-2020-2027 (0-10 s). 2) Cara a cara LeBron-Pierce (3-6 s). 3) Cita de Windhorst (inicio).",
+    "titulo_yt": "LeBron almost FOUGHT Paul Pierce 💀",
+    "descripcion": "Windhorst reveals the LeBron James and Paul Pierce near-fight story 👀",
+    "hashtags": "#lebronjames #paulpierce #nba #basketball #shorts",
+    "musica": "Tema de misterio del catálogo del canal",
+    "caducidad": "🟢 no caduca",
+    "avisos": "No inventar lo del cadáver: ningún medio lo detalla. La multa de 15.000 $ a Pierce viene de una sola fuente: no ponerla. Los medios discrepan sobre si fue su año de novato o el segundo; usar solo «2004». Clip de Hoop Collective pendiente de localizar."
   }
 }
