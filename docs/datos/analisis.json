@@ -3614,5 +3614,128 @@
     "caducidad": "🔴 publicar antes del próximo partido de los Kings",
     "avisos": "El motivo de la negativa no está confirmado. No poner importe de multa. Los rumores de traspaso y de Thibodeau no están verificados. Clip no localizado.",
     "analizado": "2026-12-04T08:00:00Z"
+  },
+  "dbfda6ab93": {
+    "titular": "Harden alcanza las 9.000 asistencias: solo LeBron tiene 29.000 puntos y 9.000 pases",
+    "formato": "INSANE",
+    "resumen": "James Harden superó las 9.000 asistencias de carrera en el tercer cuarto de la victoria de los Cavaliers por 116-104 en Chicago el jueves 3 de diciembre de 2026. Es el undécimo jugador de la historia con esa cifra y terminó con 9.001. Solo él y LeBron James suman 29.000 puntos y 9.000 asistencias.",
+    "por_que": "Un récord histórico ligado a LeBron se entiende en 5 segundos y pone a Harden en la conversación de los grandes pasadores. Hay cifras claras que ilustrar y una siguiente meta a la vista (Isiah Thomas).",
+    "datos_clave": [
+      "9.001 asistencias de carrera, 11.º jugador en llegar a 9.000 (NBA.com / Yahoo Sports)",
+      "29.721 puntos en 1.241 partidos de temporada regular (NBA.com)",
+      "A 61 asistencias de Isiah Thomas (9.061) y a 279 puntos de los 30.000 (NBA.com)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/watch/video/james-harden-becomes-11th-player-with-9000-career-assists"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/cavs-james-harden-joins-extremely-040450958.html"
+      },
+      {
+        "n": "SI Cavaliers",
+        "u": "https://www.si.com/nba/cavaliers/onsi/two-cavaliers-make-nba-history-in-bounce-back-win-over-bulls-01m90j4qz69j"
+      }
+    ],
+    "potencial": 7,
+    "fotograma1": "Plano de Harden pasando el balón con un contador gigante '9,000' y el texto 'ONLY LEBRON DID THIS TOO'",
+    "gancho": "Only two players in NBA history have 29,000 points and 9,000 assists.",
+    "estructura": "1) Gancho con la cifra y el pase número 9.000 (Q3 vs. Bulls). 2) Cronología: de Houston a Cleveland en asistencias. 3) Cara a cara Harden vs. LeBron (puntos y asistencias). 4) Siguiente meta: Isiah Thomas y los 30.000 puntos. 5) Vuelve al pase 9.000.",
+    "cierre": "Termina con el contador de nuevo en 9,000 y la pregunta '¿Quién más llega?', enlazando con el primer fotograma.",
+    "clips": "PENDIENTE: no se ha verificado ningún enlace de YouTube en 1080p. Buscar en el canal oficial de la NBA 'Harden 9,000 assists' (CLE @ CHI, 3/12/2026, Q3) y en el de los Cavaliers.",
+    "grafismos": "1) Contador 0→9.000 en el segundo 0-2. 2) Ficha 'Harden: 29.721 PTS / 9.001 AST'. 3) Cara a cara Harden vs. LeBron en el 12-18. 4) Barra de progreso hacia Isiah Thomas (9.061) al final.",
+    "titulo_yt": "James Harden just did something only LeBron has done 🤯",
+    "descripcion": "James Harden reaches 9,000 career assists 🔥",
+    "hashtags": "#jamesharden #cavaliers #nba #basketball #shorts",
+    "musica": "Catálogo del canal: tema épico/triunfal tipo 'Dreams and Nightmares'",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Sin clip verificado en 1080p. La cifra exacta de puntos puede variar con ajustes oficiales; confirmar en NBA.com antes de publicar.",
+    "duracion": "20-40",
+    "analizado": "2026-12-04T18:55:00Z"
+  },
+  "9687032a82": {
+    "titular": "Kings despiden a Doug Christie tras un 2-19 y Mike Woodson será entrenador interino",
+    "formato": "noticia viral",
+    "resumen": "Los Sacramento Kings despidieron a su entrenador Doug Christie el jueves 3 de diciembre de 2026 tras un inicio de 2-19, el peor de la NBA y de la franquicia. Mike Woodson, hasta ahora entrenador asociado, asume el cargo de forma interina mientras el general manager Scott Perry busca sustituto. Christie dejó un balance de 51-103 en sus tres temporadas.",
+    "por_que": "Despidos y caos en un equipo hundido generan búsquedas y debate; el 2-19 y el regreso de Woodson a un banquillo dan un gancho claro.",
+    "datos_clave": [
+      "Récord 2-19, peor inicio de la franquicia (ESPN / UPI)",
+      "Balance de Christie: 51-103 en tres temporadas (Archysport citando medios)",
+      "Mike Woodson, de 68 años, entrenador interino (AP / US News)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com.au/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+      },
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/kings-fire-coach-doug-christie-after-2-plus-years-in-sacramento"
+      },
+      {
+        "n": "AP (US News)",
+        "u": "https://www.usnews.com/news/sports/articles/2026-12-03/kings-fire-coach-doug-christie-after-a-2-19-start-ap-source-says"
+      }
+    ],
+    "potencial": 5,
+    "fotograma1": "Christie en la banda con cara de frustración y texto grande 'KINGS: 2-19' tachado en rojo",
+    "gancho": "The Kings just fired their coach after 21 games.",
+    "estructura": "1) Gancho: 2-19 y despido. 2) Cronología Brown→Christie→Woodson. 3) Cifras del balance. 4) Quién es Woodson. 5) Qué viene para los Kings.",
+    "cierre": "Vuelve al marcador 2-19 con la pregunta de si Woodson puede salvar la temporada.",
+    "clips": "PENDIENTE: sin enlace de YouTube verificado en 1080p. Buscar rueda de prensa de Christie y jugadas de los Kings en el canal oficial de la NBA/Kings.",
+    "grafismos": "1) Contador de derrotas 2-19. 2) Cronología de entrenadores 2024-2026. 3) Ficha de Woodson.",
+    "titulo_yt": "Kings fire Doug Christie after 2-19 start 😳",
+    "descripcion": "Sacramento Kings fire Doug Christie, Mike Woodson takes over 🏀",
+    "hashtags": "#kings #dougchristie #nba #basketball #shorts",
+    "musica": "Tema sobrio del catálogo del canal",
+    "caducidad": "🔴 publicar antes del primer partido de Woodson",
+    "avisos": "Tono sobrio, sin burlas personales. Sin clips verificados; evitar especular sobre el sucesor definitivo.",
+    "duracion": "20-40",
+    "analizado": "2026-12-04T18:55:00Z"
+  },
+  "d84813d548": {
+    "titular": "Klay Thompson supera a Ray Allen y es tercero histórico en triples",
+    "formato": "superación",
+    "resumen": "Klay Thompson, ahora en los Miami Heat, pasó a Ray Allen (2.973 triples) y es tercero de la historia en triples anotados, con 2.974 tras su segundo triple de la noche, según los medios. Solo Stephen Curry y James Harden están por delante. Thompson había dicho que Allen era su ídolo de la infancia.",
+    "por_que": "Superación de un icono: dos veces campeón en los Warriors, comprado por los Mavericks y renacido en Miami; un récord emocional con cifras claras.",
+    "datos_clave": [
+      "Allen: 2.973 triples; Klay: 2.974 (NBA.com / Yahoo Sports)",
+      "Por delante: Curry y Harden (resumen de medios; cifras exactas por confirmar)",
+      "Klay jugó 11 temporadas en Golden State y dos en Dallas (resúmenes de medios)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made"
+      },
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/klay-thompson-celebrates-passing-idol-044009707.html"
+      }
+    ],
+    "potencial": 6,
+    "fotograma1": "Klay soltando el triple con un contador '2,974' y el texto 'PASSED RAY ALLEN'",
+    "gancho": "Klay Thompson just passed his childhood idol.",
+    "estructura": "1) Gancho con el triple del récord. 2) Su trayectoria Warriors→Mavs→Heat. 3) Tabla top 5 de triples. 4) Reacción de Klay. 5) Vuelve al triple.",
+    "cierre": "Cierra con el triple inicial y la tabla, enlazando con el gancho 'idol'.",
+    "clips": "PENDIENTE: sin enlace de YouTube verificado en 1080p. Buscar el vídeo oficial de la NBA 'Klay Thompson passes Ray Allen' y su reacción posterior.",
+    "grafismos": "1) Contador 2.973→2.974. 2) Tabla top 5 histórica. 3) Cronología de equipos de Klay.",
+    "titulo_yt": "Klay Thompson just passed Ray Allen 🎯",
+    "descripcion": "Klay Thompson moves to 3rd all-time in threes 🔥",
+    "hashtags": "#klaythompson #rayallen #heat #nba #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Fecha y rival exactos NO verificados (resultados contradictorios sobre el rival); no los menciones. Confirmar las cifras de Curry y Harden antes de ponerlas en un gráfico. Sin clip verificado.",
+    "duracion": "20-40",
+    "analizado": "2026-12-04T18:55:00Z"
   }
 }
