@@ -3457,5 +3457,162 @@
     "musica": "Tema de misterio del catálogo del canal",
     "caducidad": "🟢 no caduca",
     "avisos": "No inventar lo del cadáver: ningún medio lo detalla. La multa de 15.000 $ a Pierce viene de una sola fuente: no ponerla. Los medios discrepan sobre si fue su año de novato o el segundo; usar solo «2004». Clip de Hoop Collective pendiente de localizar."
+  },
+  "b3691fd28c": {
+    "titular": "Luka Dončić: quiere retirarse en los Lakers («seré leal al club»)",
+    "formato": "noticia viral",
+    "resumen": "En una entrevista con Malika Andrews (ESPN), grabada en su casa y publicada el martes 1 de diciembre de 2026, Luka Dončić dijo que espera terminar su carrera en los Lakers y que será «leal al club». Firmó una extensión de 3 años y 160 M$ en 2025 y tiene opción de jugador de 57,4 M$ para 2028-29. Los medios subrayan que es un deseo, no un compromiso.",
+    "por_que": "Luka es una de las mayores estrellas de la liga y su futuro es tema constante; una frase corta y clara sobre lealtad a LA engancha desde el segundo 0.",
+    "datos_clave": [
+      "Extensión de 3 años y 160 M$ firmada en 2025 (Yahoo Sports, Hoops Wire)",
+      "Opción de jugador de 57,4 M$ en 2028-29: podría ser agente libre en 2028 (Yahoo Sports)",
+      "Promedia 35,8 puntos, 7,7 asistencias y 6,3 rebotes en 2026-27 (Yahoo Sports)",
+      "Lakers 16-5 según una fuente: dato a confirmar antes de usarlo"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/articles/luka-doncic-says-wants-finish-053012883.html"
+      },
+      {
+        "n": "Sports Illustrated",
+        "u": "https://www.si.com/nba/lakers/onsi/lakers-luka-doncic-on-retiring-in-los-angeles"
+      },
+      {
+        "n": "Hoops Wire",
+        "u": "https://hoopswire.com/lakers-luka-doncic-hopes-to-finish-career-in-la-im-going-to-be-loyal-to-the-club"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-40",
+    "fotograma1": "Plano de Luka en su casa hablando a cámara, con texto grande «I'M GOING TO BE LOYAL TO THE CLUB» y 2028 en el borde",
+    "gancho": "I'm going to be loyal to the club.",
+    "estructura": "1) Frase de lealtad (0-4 s). 2) Contexto: llegó en febrero de 2025 y su extensión de 160 M$ (4-12 s). 3) Pregunta sobre retirarse en LA y su respuesta (12-22 s). 4) Gráfico de la opción de 2028 (22-30 s). 5) Repetición de la frase inicial.",
+    "cierre": "Vuelve a la frase «loyal to the club» con el contador 2028 en pantalla, para enlazar con el inicio.",
+    "clips": "Entrevista Malika Andrews–Luka en ESPN (YouTube): enlace exacto NO localizado; buscar en el canal oficial de ESPN antes de editar y comprobar que hay 1080p. Sin clip verificado, el potencial no debe subir.",
+    "grafismos": "1) Ficha de Luka con sus promedios (s 3-8). 2) Contador 160 M$ (s 8-14). 3) Línea de tiempo 2025-2028 con la opción de 57,4 M$ (s 22-28). 4) Cita en pantalla «Loyal to the club» (s 0-3).",
+    "titulo_yt": "Luka Doncic says he wants to retire a Laker 💛",
+    "descripcion": "Luka Doncic on staying loyal to the Lakers 💜💛",
+    "hashtags": "#lukadoncic #lakers #nba #basketball #shorts",
+    "musica": "Cinderella – Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Es una esperanza, no un compromiso: no decir «se queda para siempre». El 16-5 de los Lakers viene de una sola fuente: no ponerlo. Clip no localizado.",
+    "analizado": "2026-12-04T08:00:00Z"
+  },
+  "fb89287fbc": {
+    "titular": "Nash cuenta el trash talk de Dirk: «mírame jugando en China el año que viene»",
+    "formato": "gracioso",
+    "resumen": "En el podcast Mind the Game (episodio del 1 de diciembre de 2026, con LeBron James, Steve Nash y Dirk Nowitzki) Nash bromeó con que Dirk advertía a sus compañeros de que se espabilaran o lo verían jugando en China al año siguiente. Dirk explicó que de novato era muy tímido y que luego empezó a hacer trash talk para integrarse.",
+    "por_que": "Es una anécdota graciosa contada por los propios protagonistas, con remate claro y dos leyendas juntas.",
+    "datos_clave": [
+      "Cita de Nash: «I don't know how many teammates he told they better figure their shit out or look at me playing in China next year, but it might have been one or two» (Dallas Sports Journal)",
+      "Dirk: «I was actually pretty shy… when I got here» (Dallas Sports Journal)",
+      "Episodio publicado en YouTube el 1 dic 2026 (búsqueda web)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Dallas Sports Journal",
+        "u": "https://dallassportsjournal.com/steve-nash-dirk-nowitzki-locker-room-trash-talk/"
+      },
+      {
+        "n": "Dallas Morning News",
+        "u": "https://www.dallasnews.com/sports/mavericks/article/dirk-nowitzki-steve-nash-lebron-james-nba-podcast-22563503.php"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-35",
+    "fotograma1": "Plano de Nash riéndose en el podcast con texto grande «DIRK'S THREAT: LOOK AT ME IN CHINA 😭»",
+    "gancho": "Look at me playing in China next year.",
+    "estructura": "1) Frase de Nash ya empezada (0-5 s). 2) Dirk explica que era tímido (5-12 s). 3) Nash cuenta lo del trash talk (12-24 s). 4) Reacción de LeBron y risas (24-32 s). Minutos exactos: localizar en el episodio.",
+    "cierre": "Termina con la risa y repite «look at me playing in China» en texto para enlazar con el inicio.",
+    "clips": "Episodio completo en YouTube: https://www.youtube.com/live/JofHdERwbYM (minuto de la anécdota por localizar; comprobar calidad 1080p).",
+    "grafismos": "1) Ficha Dirk vs Nash con año de debut (s 0-4). 2) Cita en pantalla con la frase (s 3-8). 3) Mapa con flecha Dallas→China (s 8-14).",
+    "titulo_yt": "Nash reveals Dirk's funniest trash talk 😭",
+    "descripcion": "Steve Nash on Dirk Nowitzki's locker-room threats 😂",
+    "hashtags": "#dirknowitzki #stevenash #mavericks #nba #shorts",
+    "musica": "Catálogo del canal (tema ligero)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "La frase «you should learn Chinese» es otra cita distinta (ESPN, 2015): no mezclarla. Comprobar el minuto exacto antes de montar. Posible copyright del podcast.",
+    "analizado": "2026-12-04T08:00:00Z"
+  },
+  "0c185e9b4f": {
+    "titular": "Tacko Fall sube a 3 tapones y los Sixers arrasan a Jokic y los Nuggets (119-103)",
+    "formato": "INSANE",
+    "resumen": "El 2 de diciembre de 2026 los 76ers ganaron 119-103 a los Nuggets en el Xfinity Mobile Arena (18-5), sin Embiid por una lesión de pie. Tacko Fall tuvo su mejor noche: 8 puntos récord personal con 4 de 5, 3 tapones (uno a Jokic) y 4 rebotes en 14 minutos.",
+    "por_que": "Tacko, el gigante querido por los fans, taponando al MVP Jokic es un momento viral fácil de entender sin contexto.",
+    "datos_clave": [
+      "Sixers 119-103 Nuggets, 18-5 (Yahoo Sports)",
+      "Tacko: 8 pts (4/5), 3 tapones, 4 reb en 14 min (Yahoo Sports)",
+      "Embiid no jugó por lesión de pie (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/tacko-fall-reacts-big-night-180710583.html"
+      },
+      {
+        "n": "Yardbarker",
+        "u": "https://www.yardbarker.com/nba/articles/watch_tacko_fall_denied_nikola_joki/s1_15653_44655851"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Tacko taponando a Jokic en cámara lenta con texto «TACKO FALL vs JOKIC 😳»",
+    "gancho": "Tacko Fall just sent Jokic's shot away.",
+    "estructura": "1) Tapón a Jokic (0-4 s). 2) Contexto: sin Embiid (4-10 s). 3) Su línea estadística (10-18 s). 4) Mate estilo Wembanyama (18-26 s). 5) Marcador final.",
+    "cierre": "Repite el tapón a Jokic y el resultado 119-103.",
+    "clips": "Jugadas oficiales NBA/Sixers en YouTube: enlaces no localizados; buscar «Tacko Fall block Jokic» en el canal oficial NBA y verificar 1080p.",
+    "grafismos": "1) Ficha de Tacko con altura (s 2-6; confirmar cifra antes). 2) Contador de tapones (s 10-16). 3) Marcador 119-103 (s 24-28).",
+    "titulo_yt": "Tacko Fall BLOCKED Jokic 💀",
+    "descripcion": "Tacko Fall's career night vs Nikola Jokic 😳",
+    "hashtags": "#tackofall #jokic #sixers #nba #shorts",
+    "musica": "Catálogo del canal (tema enérgico)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No decir que Tacko «dominó» a Jokic uno contra uno: fue una victoria de equipo y un tapón. No hay estadísticas de Jokic verificadas. Clip no localizado.",
+    "analizado": "2026-12-04T08:00:00Z"
+  },
+  "b32c18dd72": {
+    "titular": "Los Kings multan a Malik Monk por negarse a volver a jugar contra los Pelicans",
+    "formato": "noticia viral",
+    "resumen": "Según Shams Charania (ESPN), Malik Monk se negó a volver al partido del lunes 30 de noviembre en la derrota 113-105 ante los Pelicans y los Kings le impusieron una multa mínima, sin cifra publicada. Después fue DNP-CD en Phoenix. El jueves 3 de diciembre los Kings despidieron al entrenador Doug Christie con un 2-19 y nombraron interino a Mike Woodson.",
+    "por_que": "Un jugador que se niega a entrar en el partido en el peor inicio de la historia de los Kings es drama puro de actualidad.",
+    "datos_clave": [
+      "Derrota 113-105 ante Pelicans (Bleacher Report/Shams)",
+      "Multa «mínima», importe no revelado (Shams Charania)",
+      "Kings 2-19, peor inicio de su historia; Christie despedido y Mike Woodson interino (NBA.com, Yahoo Sports)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25541046-malik-monk-reportedly-disciplined-kings-after-refusing-check-game-vs-pelicans"
+      },
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/kings-fire-coach-doug-christie-after-2-plus-years-in-sacramento"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/kings-fire-doug-christie-name-171721311.html"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-30",
+    "fotograma1": "Monk sentado en el banquillo con texto grande «MONK REFUSED TO CHECK IN 😳» y «2-19»",
+    "gancho": "The Kings are 2-19 and it just got worse.",
+    "estructura": "1) Titular y récord 2-19 (0-5 s). 2) Monk se niega a entrar vs Pelicans (5-14 s). 3) Multa y DNP en Phoenix (14-22 s). 4) Despido de Christie (22-30 s).",
+    "cierre": "Vuelve al 2-19 con la pregunta de si Monk será traspasado.",
+    "clips": "Sin clip verificado de la negativa; usar el anuncio de Perry/Woodson en rueda de prensa de los Kings (YouTube, enlace por localizar) y jugadas de Monk.",
+    "grafismos": "1) Contador de récord 2-19 (s 0-4). 2) Cronología lunes-miércoles-jueves (s 8-20). 3) Ficha Woodson (68 años, ex-Hawks y Knicks) (s 22-28).",
+    "titulo_yt": "Malik Monk REFUSED to check in 😳",
+    "descripcion": "Kings fine Malik Monk amid a 2-19 start 🚨",
+    "hashtags": "#malikmonk #kings #nba #basketball #shorts",
+    "musica": "Catálogo del canal (tono tenso)",
+    "caducidad": "🔴 publicar antes del próximo partido de los Kings",
+    "avisos": "El motivo de la negativa no está confirmado. No poner importe de multa. Los rumores de traspaso y de Thibodeau no están verificados. Clip no localizado.",
+    "analizado": "2026-12-04T08:00:00Z"
   }
 }
