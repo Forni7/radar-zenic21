@@ -3737,5 +3737,51 @@
     "avisos": "Fecha y rival exactos NO verificados (resultados contradictorios sobre el rival); no los menciones. Confirmar las cifras de Curry y Harden antes de ponerlas en un gráfico. Sin clip verificado.",
     "duracion": "20-40",
     "analizado": "2026-12-04T18:55:00Z"
+  },
+  "8058511690": {
+    "titular": "Wiggins sentencia en el 4.º cuarto y los Hawks eliminan a LeBron y los Sixers de la Copa NBA",
+    "formato": "noticia viral",
+    "resumen": "El 4 de diciembre de 2026, los Hawks remontaron una desventaja de 13 puntos para ganar 107-98 a los 76ers en cuartos de la NBA Cup. LeBron firmó un máximo de temporada con 28 puntos (5 de 7 en triples), pero Aaron Wiggins decidió el partido con 18 puntos, casi todos en el último cuarto. Atlanta pasa a semifinales y sus últimos seis tiros libres cerraron el partido.",
+    "por_que": "Un LeBron enorme que aun así pierde y un secundario que se echa el equipo a la espalda es un remate claro y fácil de entender en 30 s.",
+    "datos_clave": [
+      "Resultado 107-98, 4 dic 2026 (Yahoo Sports, TheScore, ESPN)",
+      "LeBron: 28 puntos, máximo de temporada, 5/7 en triples (Inquirer/AP)",
+      "Los Hawks remontaron 13 puntos y metieron sus últimos 6 tiros libres en los últimos 33 s (Yahoo Sports)",
+      "Wiggins: 18 puntos; las fuentes difieren en cuántos fueron en el 4.º cuarto (14 según Bleacher Report), por eso no se cita el reparto exacto"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/article/hawks-rally-from-13-point-deficit-for-107-98-win-over-76ers-in-nba-cup-quarterfinals-034940526.html"
+      },
+      {
+        "n": "TheScore",
+        "u": "https://www.thescore.com/nba/news/3676023/hawks-beat-76-ers-107-98-to-reach-nba-cup-semis"
+      },
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/recap?gameId=401909450"
+      },
+      {
+        "n": "Inquirer (AP)",
+        "u": "https://sports.inquirer.net/710094/nba-cup-aaron-wiggins-hawks-spoil-lebrons-28-beat-76ers"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano de LeBron mirando el marcador final con texto grande '28 POINTS... AND STILL LOST'",
+    "gancho": "LeBron dropped a season-high 28... and still got sent home.",
+    "estructura": "1) Gancho con LeBron y su máximo de 28. 2) Jugadas de LeBron en triples. 3) Hawks remontando los 13 puntos. 4) Wiggins en el cuarto final. 5) Tiros libres finales y celebración.",
+    "cierre": "Volver al plano de LeBron con el marcador 107-98 y la misma frase del gancho en pantalla para que se reinicie el bucle.",
+    "clips": "PENDIENTE: no se han podido verificar enlaces de YouTube en 1080p+. Buscar resumen oficial en los canales de la NBA y de Bleacher Report/ESPN (jugadas del 4.º cuarto de Wiggins).",
+    "grafismos": "1) Contador de puntos de LeBron hasta 28 (0:02). 2) Gráfico de la remontada -13 a +9 (0:10). 3) Ficha de Wiggins con sus 18 puntos (0:16). 4) Marcador final 107-98 (0:25).",
+    "titulo_yt": "LeBron scored 28 and STILL got eliminated 😳",
+    "descripcion": "Aaron Wiggins and the Hawks knock LeBron James and the 76ers out of the NBA Cup 🏆",
+    "hashtags": "#lebronjames #hawks #nba #basketball #shorts",
+    "musica": "Pendiente de elegir del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No se ha podido verificar el supuesto 'troleo' de los Hawks a LeBron (solo aparece en títulos de vídeo, sin fuente verificable): no mencionarlo. Reparto de puntos de Wiggins por cuartos con discrepancias entre fuentes. Clips sin verificar.",
+    "analizado": "2026-12-05T15:30:00Z"
   }
 }
