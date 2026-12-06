@@ -3783,5 +3783,163 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "No se ha podido verificar el supuesto 'troleo' de los Hawks a LeBron (solo aparece en títulos de vídeo, sin fuente verificable): no mencionarlo. Reparto de puntos de Wiggins por cuartos con discrepancias entre fuentes. Clips sin verificar.",
     "analizado": "2026-12-05T15:30:00Z"
+  },
+  "cdc426c636": {
+    "titular": "Wiggins anota 18 en el último cuarto y arruina los 28 de LeBron en la Copa NBA",
+    "formato": "noticia viral",
+    "resumen": "El 4 de diciembre de 2026, Atlanta venció 107-98 a Filadelfia en cuartos de la Copa NBA tras remontar 13 puntos. Aaron Wiggins no anotó en tres cuartos y metió los 18 puntos de su noche en el cuarto. LeBron hizo 28 (récord de temporada, 5/7 en triples) y Embiid 24.",
+    "por_que": "Un suplente sin un punto durante 3 cuartos que se convierte en verdugo de LeBron es un arco de remontada que se entiende en 5 segundos.",
+    "datos_clave": [
+      "Hawks 107-98 76ers, 4-dic-2026 (ESPN, AP)",
+      "Wiggins: 18 puntos, todos en el cuarto cuarto (AP/ABC News, CBS Atlanta)",
+      "LeBron: 28 puntos, 5 de 7 en triples; Embiid 24 pts, 9 asist., 7 reb. (AP)",
+      "Parcial de 18-4 al inicio del cuarto cuarto; Atlanta llegó a ir 13 abajo (AP, Yahoo)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks"
+      },
+      {
+        "n": "AP (ABC News)",
+        "u": "https://abcnews.com/Sports/wireStory/wiggins-scores-18-fourth-quarter-spoils-lebrons-28-138683636"
+      },
+      {
+        "n": "CBS Atlanta",
+        "u": "https://www.cbsnews.com/atlanta/news/aaron-wiggins-18-point-fourth-quarter-lifts-hawks-past-76ers-107-98-into-nba-cup-semifinals/"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Wiggins celebrando tras un triple, con texto enorme '0 PTS → 18 PTS' y el marcador 107-98",
+    "gancho": "He had zero points… and then the fourth quarter happened.",
+    "estructura": "1) Marcador 0 pts de Wiggins en 3 cuartos (0-5 s). 2) Remontada 18-4 (5-14 s). 3) Triples y robos de Wiggins en el cuarto (14-24 s). 4) LeBron mirando y final 107-98 (24-30 s).",
+    "cierre": "Vuelve al contador '0 PTS' del inicio y lo convierte en '18 PTS' para encadenar con el gancho.",
+    "clips": "Búsqueda en YouTube: canal oficial NBA '76ERS at HAWKS | EMIRATES NBA CUP | FULL GAME HIGHLIGHTS | December 4, 2026' y 'Aaron Wiggins explodes for 18 PTS in the 4th in Hawks NBA Cup Quarterfinal Win vs. 76ers' (enlace exacto y resolución 1080p+ por confirmar).",
+    "grafismos": "1) Contador de puntos de Wiggins por cuarto (0-0-0-18) en el segundo 2. 2) Marcador del parcial 18-4 en el segundo 8. 3) Ficha cara a cara LeBron 28 pts vs Wiggins 18 pts en el segundo 22.",
+    "titulo_yt": "Aaron Wiggins went OFF on LeBron 😳",
+    "descripcion": "Aaron Wiggins scored all 18 in the 4th vs LeBron's Sixers 🔥",
+    "hashtags": "#aaronwiggins #hawks #lebronjames #nba #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🔴 publicar antes de la semifinal de la Copa NBA",
+    "avisos": "Enlace exacto del clip sin verificar; comprobar 1080p. No afirmar nada del discurso de Wiggins sin ver el vídeo.",
+    "analizado": "2026-12-06T07:55:00Z"
+  },
+  "ac0700a240": {
+    "titular": "La NFL multa a Shough con 50.000 $ por arrodillarse tras lesionarse",
+    "formato": "noticia viral",
+    "resumen": "La NFL multó a Tyler Shough, QB de los Saints, con 50.000 $ por arrodillarse en vez de abandonar el campo tras lesionarse el hombro en la derrota 19-9 ante los Bengals. La liga dice que retrasó el juego por indicación de un miembro del staff. También multó a los Saints (350.000 $), a Kellen Moore (100.000 $) y a Doug Nussmeier (50.000 $). Su entorno apela.",
+    "por_que": "Multar a un QB lesionado de verdad indigna y divide a los aficionados; la polémica con la NFLPA genera debate en comentarios.",
+    "datos_clave": [
+      "Multa de 50.000 $ a Shough (ESPN, CBS Sports)",
+      "Saints 350.000 $, Moore 100.000 $, Nussmeier 50.000 $: 550.000 $ en total (The Athletic vía Yahoo)",
+      "Derrota 19-9 ante Cincinnati (CBS/Yahoo)",
+      "Shough apela; JC Tretter (NFLPA) critica la multa (Yahoo/ProFootballNetwork)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals/"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/shough-saints-fined-unnecessary-attempt-231534882.html"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Shough de rodillas con el staff alrededor y texto grande '$50,000 FINE 😳'",
+    "gancho": "The NFL fined him $50,000 for getting hurt.",
+    "estructura": "1) Jugada de la lesión y rodilla en tierra (0-8 s). 2) Carta de la liga y cifras de multas (8-18 s). 3) Reacción de Tretter/agente (18-26 s). 4) Estado de la lesión (26-30 s).",
+    "cierre": "Vuelve al plano de la rodilla con la cifra total de 550.000 $.",
+    "clips": "Pendiente: no se localizó un clip de YouTube verificado en 1080p+ de la jugada; buscar el resumen oficial Saints-Bengals de NFL en YouTube.",
+    "grafismos": "1) Contador $50.000 en el segundo 1. 2) Desglose de multas (Saints/Moore/Nussmeier) en el segundo 10. 3) Cita de Tretter en pantalla, solo tras verificar el texto exacto.",
+    "titulo_yt": "Tyler Shough got FINED for this 😳",
+    "descripcion": "Tyler Shough fined $50K after taking a knee while injured 💀",
+    "hashtags": "#tylershough #saints #nfl #football #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Lesión real: tono sobrio, nada de bromas. Los medios discrepan sobre si la multa se vincula a la orden del staff. Sin clip verificado: potencial limitado.",
+    "analizado": "2026-12-06T07:55:00Z"
+  },
+  "d0bfcad94a": {
+    "titular": "Wembanyama lidera anotación y tapones con 31 y 3,8 y se compara con Wilt",
+    "formato": "INSANE",
+    "resumen": "Victor Wembanyama promedia 31 puntos y 3,8 tapones, líder de la NBA en ambos apartados. El 4 de noviembre firmó 52 puntos, 24 rebotes y 8 tapones (máximos personales) en el 112-111 ante Dallas, y es el único jugador salvo Wilt Chamberlain con 50+ puntos, 20+ rebotes y 8+ tapones en un partido según los reportes. Tras sus 50 puntos ante Nueva Orleans mencionó a Chamberlain.",
+    "por_que": "Wemby + Wilt es una comparación histórica con cifras que se ilustran en segundos.",
+    "datos_clave": [
+      "52 pts, 24 reb, 8 tap. vs Mavericks, 112-111 (NBA.com, NBC DFW)",
+      "Promedia 31 pts y 3,8 tap., líder de la liga (reportes de seguimiento; comprobar en NBA.com antes de usar)",
+      "50 pts, 19 reb. vs Pelicans el 21-nov (Yahoo/Clutchpoints)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/spurs-victor-wembanyama-52-points-mavericks"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/articles/victor-wembanyama-does-best-wilt-163213626.html"
+      }
+    ],
+    "potencial": 8,
+    "duracion": "25-35",
+    "fotograma1": "Wembanyama taponando con texto enorme '52 PTS · 24 REB · 8 BLK' y 'ONLY WILT DID THIS'",
+    "gancho": "Only one other player in NBA history has ever done this.",
+    "estructura": "1) Tapón y línea 52/24/8 (0-6 s). 2) Jugadas clave vs Mavs (6-18 s). 3) Cita sobre Wilt tras los 50 ante Pelicans (18-26 s). 4) Promedios actuales (26-32 s).",
+    "cierre": "Regresa a la línea 52/24/8 con el nombre de Wilt.",
+    "clips": "House of Highlights https://www.youtube.com/watch?v=YMemzGDS1hg ; https://www.youtube.com/watch?v=u0fhNniTgEM (resolución 1080p+ por confirmar).",
+    "grafismos": "1) Contador 52/24/8 en el segundo 1. 2) Cara a cara Wemby vs Wilt en el segundo 12. 3) Promedios 31 pts / 3,8 tap. en el segundo 26.",
+    "titulo_yt": "Wembanyama is doing WILT numbers 💀",
+    "descripcion": "Victor Wembanyama's historic 52-24-8 night 🔥",
+    "hashtags": "#wembanyama #spurs #nba #basketball #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟢 no caduca",
+    "avisos": "Verificar los promedios actuales en NBA.com antes de ponerlos; la frase 'único junto a Wilt' viene de reportes, contrastar.",
+    "analizado": "2026-12-06T07:55:00Z"
+  },
+  "b9880645d0": {
+    "titular": "Curry supera el entrenamiento y se espera su regreso el lunes ante los Pelicans",
+    "formato": "noticia viral",
+    "resumen": "Stephen Curry volvió a entrenar el 4 de diciembre tras desgarrarse el oblicuo el 11 de noviembre y perderse nueve partidos. Hizo scrimmage viernes y sábado; Kerr lo declaró dudoso, y Shams Charania informa de que se espera su regreso el lunes 7 en Nueva Orleans, con límite de unos 30 minutos.",
+    "por_que": "El regreso de la mayor estrella de los Warriors tras casi un mes fuera es de lo más buscado de la semana.",
+    "datos_clave": [
+      "Desgarro de oblicuo el 11-nov; nueve partidos perdidos (Yahoo/NBA.com)",
+      "Regreso esperado lunes 7-dic vs Pelicans (ESPN/Shams, Hoops Rumors)",
+      "Límite de unos 30 min según Kerr (Hoops Rumors)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/curry-returns-to-practice-with-warriors-scrimmages-to-test-torn-abdominal"
+      },
+      {
+        "n": "Hoops Rumors",
+        "u": "https://www.hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Curry con el balón en el calentamiento y texto '9 GAMES OUT → BACK?'",
+    "gancho": "Steph Curry is finally coming back.",
+    "estructura": "1) Plano de Curry entrenando (0-6 s). 2) La lesión y cronología (6-14 s). 3) Palabras de Kerr (14-24 s). 4) Fecha del regreso (24-30 s).",
+    "cierre": "Vuelve al plano inicial con la cuenta atrás hasta el lunes.",
+    "clips": "Pendiente: sin clip YouTube verificado en 1080p+; buscar la rueda de prensa de Kerr/Curry de NBC Sports Bay Area o Warriors.",
+    "grafismos": "1) Contador 9 partidos perdidos en el segundo 2. 2) Cronología 11-nov → 7-dic en el segundo 10. 3) Cita de Kerr en pantalla.",
+    "titulo_yt": "Steph Curry's return is HERE 😳",
+    "descripcion": "Stephen Curry nears his Warriors return 🔥",
+    "hashtags": "#stephencurry #warriors #nba #basketball #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🔴 publicar antes del partido del lunes 7-dic",
+    "avisos": "El regreso no es oficial hasta el parte; actualizar si no juega. Cita de Kerr de otra fuente, verificar texto antes de mostrarla.",
+    "analizado": "2026-12-06T07:55:00Z"
   }
 }
