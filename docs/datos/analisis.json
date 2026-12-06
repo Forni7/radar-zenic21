@@ -3941,5 +3941,50 @@
     "caducidad": "🔴 publicar antes del partido del lunes 7-dic",
     "avisos": "El regreso no es oficial hasta el parte; actualizar si no juega. Cita de Kerr de otra fuente, verificar texto antes de mostrarla.",
     "analizado": "2026-12-06T07:55:00Z"
+  },
+  "98b2b53c8b": {
+    "titular": "Juszczyk acusa a Emmanwori de insultar a su mujer; Thibodeaux dice que rompió el código",
+    "formato": "noticia viral",
+    "resumen": "El 29 de noviembre de 2026 (Semana 12), tras el 49ers 20-17 Seahawks, Kyle Juszczyk dijo ante la prensa que el safety Nick Emmanwori hizo comentarios vulgares sobre su mujer durante el partido. Emmanwori lo negó en X y le acusó de jugar sucio y quejarse a los medios. Esta semana Kayvon Thibodeaux (Giants) dijo que Juszczyk «rompió un código» al contarlo en público. 49ers y Giants se enfrentan el 6 de diciembre en MetLife.",
+    "por_que": "Pelea en el campo, versión contra versión y un cruce esta semana (49ers-Giants): un debate de «¿es válido el trash talk?» que genera comentarios.",
+    "datos_clave": [
+      "49ers 20-17 Seahawks, Semana 12, 29-nov-2026 (NBC Sports Bay Area)",
+      "Emmanwori negó las acusaciones en X; los Seahawks dicen que la bronca empezó por un empujón de Trent Williams (resumen de prensa)",
+      "Thibodeaux: Juszczyk «rompió un código» al sacar el trash talk (TSN/theScore)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25539273-kyle-juszczyk-says-nick-emmanwori-made-comments-about-wife-kristin-video-after-seahawks-vs-49ers"
+      },
+      {
+        "n": "TMZ",
+        "u": "https://www.tmz.com/2026/11/30/kyle-juszczyk-says-nick-emmanwori-talked-about-his-wife/"
+      },
+      {
+        "n": "theScore",
+        "u": "https://thescore.com/nfl/news/3674598"
+      },
+      {
+        "n": "TSN",
+        "u": "https://www.tsn.ca/nfl/article/thibodeaux-49ers-juszczyk-put-a-target-on-his-back-after-seahawks-game-n1-50675017/"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "25-35",
+    "fotograma1": "Juszczyk en la sala de prensa con el texto grande «CROSSED THE LINE?» y el marcador 20-17",
+    "gancho": "He said he crossed the line.",
+    "estructura": "1) Juszczyk acusa en la rueda de prensa (0-10 s). 2) Respuesta de Emmanwori en pantalla como cita (10-18 s). 3) Thibodeaux: «broke a code» (18-26 s). 4) Aviso del cruce 49ers-Giants (26-32 s).",
+    "cierre": "Vuelve al plano inicial con la pregunta «¿Quién tiene razón?» para enlazar con el gancho.",
+    "clips": "NBC Sports Bay Area https://www.youtube.com/watch?v=jsztscQY4Kk ; CBS Sports Bay Area https://www.youtube.com/shorts/nuSFro6rT3M ; ESPN-like presser https://www.youtube.com/watch?v=BLIQLDdpwb8 (resolución y minuto clave SIN comprobar)",
+    "grafismos": "1) Marcador 20-17 en el segundo 2. 2) Cita de Emmanwori en pantalla. 3) Cara a cara Juszczyk vs Emmanwori. 4) Cuenta atrás al 49ers-Giants.",
+    "titulo_yt": "Juszczyk said Emmanwori crossed the line 😳",
+    "descripcion": "Kyle Juszczyk calls out Nick Emmanwori after the 49ers-Seahawks scuffle 🏈",
+    "hashtags": "#juszczyk #49ers #nfl #football #shorts",
+    "musica": "Instrumental tenso del catálogo del canal",
+    "caducidad": "🔴 publicar antes del 49ers-Giants (6-dic) o poco después",
+    "avisos": "No reproducir la frase vulgar atribuida a Emmanwori: solo hay la versión de Juszczyk y él la niega. Presentarlo como acusación, no hecho. Los clips pueden tener copyright; la resolución 1080p no está comprobada.",
+    "analizado": "2026-12-06T18:44:16Z"
   }
 }
