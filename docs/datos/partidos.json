@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T02:27:29.358214+00:00",
+ "actualizado": "2026-12-06T10:45:31.162765+00:00",
  "lista": [
   {
    "id": "nfl-401873098",
@@ -755,40 +755,40 @@
   {
    "id": "nba-401937079",
    "liga": "nba",
-   "nombre": "TBD at TBD",
-   "corto": "TBD @ TBD",
-   "fecha": "2026-12-08T05:00Z",
+   "nombre": "Boston Celtics at Atlanta Hawks",
+   "corto": "BOS @ ATL",
+   "fecha": "2026-12-09T00:00Z",
    "cadenas": [
     "Prime Video"
    ],
    "equipos": [
     {
-     "abr": "TBD",
-     "nombre": "TBD",
-     "logo": "",
+     "abr": "BOS",
+     "nombre": "Boston Celtics",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
      "casa": false,
-     "balance": "",
+     "balance": "15-8",
      "puntos": "0"
     },
     {
-     "abr": "TBD",
-     "nombre": "TBD",
-     "logo": "",
+     "abr": "ATL",
+     "nombre": "Atlanta Hawks",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
      "casa": true,
-     "balance": "",
+     "balance": "14-8",
      "puntos": "0"
     }
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_txt": "TBD",
+   "estado_txt": "12/8 - 7:00 PM EST",
    "grande": true
   },
   {
    "id": "nba-401937080",
    "liga": "nba",
-   "nombre": "San Antonio Spurs at TBD",
-   "corto": "SA @ TBD",
-   "fecha": "2026-12-08T05:00Z",
+   "nombre": "San Antonio Spurs at Memphis Grizzlies",
+   "corto": "SA @ MEM",
+   "fecha": "2026-12-09T02:30Z",
    "cadenas": [
     "Prime Video"
    ],
@@ -802,16 +802,16 @@
      "puntos": "0"
     },
     {
-     "abr": "TBD",
-     "nombre": "TBD",
-     "logo": "",
+     "abr": "MEM",
+     "nombre": "Memphis Grizzlies",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
      "casa": true,
-     "balance": "",
+     "balance": "16-8",
      "puntos": "0"
     }
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_txt": "TBD",
+   "estado_txt": "12/8 - 9:30 PM EST",
    "grande": true
   }
  ]
