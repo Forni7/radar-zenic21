@@ -4151,5 +4151,125 @@
     "avisos": "No se sabe qué dijo el aficionado: no lo inventes. No decir 'expulsado' como hecho: las fuentes discrepan (temporalmente retirado). Cita de George 'wouldn't dare' sin literal confirmado.",
     "duracion": "20-40",
     "analizado": "2026-12-07T01:30:00Z"
+  },
+  "5a000f3d11": {
+    "titular": "Jontay Porter admite en 60 Minutes que apostó unos 500 millones de dólares",
+    "formato": "noticia viral",
+    "resumen": "El 6 de diciembre de 2026, 60 Minutes (CBS) emitió la primera entrevista televisiva de Jontay Porter, exjugador de los Raptors vetado de por vida por la NBA en abril de 2024. Porter dijo a Jon Wertheim que apostó «aproximadamente 500 millones de dólares» entre 2020-21 y su última apuesta el 20 de marzo de 2024. Se declaró culpable de conspiración para fraude electrónico en 2024 y sigue pendiente de sentencia.",
+    "por_que": "La cifra de 500 millones es tan absurda que obliga a quedarse a ver cómo se llega hasta ahí, y el tema de las apuestas en la NBA está muy caliente en EE. UU.",
+    "datos_clave": [
+      "Apostó «roughly $500 million» según sus propias palabras (CBS News/60 Minutes, Yahoo Sports)",
+      "Vetado de por vida por la NBA el 17 de abril de 2024 (CBS News)",
+      "Se declaró culpable de conspiración para fraude electrónico en julio de 2024; máximo de 20 años de cárcel, sin fecha de sentencia (Yahoo Sports/CBS Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "CBS News (transcripción 60 Minutes)",
+        "u": "https://www.cbsnews.com/news/jontay-porter-banned-from-the-nba-for-sports-gambling-speaks-out-60-minutes-transcript/"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/betting/articles/learned-jontay-porter-60-minute-163535748.html"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "25-35",
+    "fotograma1": "Plano de Porter en la entrevista de 60 Minutes con texto enorme '$500,000,000' y contador animado subiendo",
+    "gancho": "Roughly $500 million.",
+    "estructura": "1) Respuesta de Porter con la cifra (0-5 s). 2) Contexto: lifetime ban de la NBA en abril de 2024 (5-13 s). 3) Cómo funcionaba el apaño según la entrevista (13-25 s). 4) Estado legal actual y su advertencia a otros jugadores (25-33 s).",
+    "cierre": "Vuelve a la cifra de 500 millones en pantalla completa, enlazando con la frase de apertura.",
+    "clips": "Clips oficiales de 60 Minutes en el canal de YouTube de CBS News (el artículo de Mediaite enlaza varios, uno sobre salir antes de un partido para ganar una apuesta). URL exacta y resolución 1080p+ SIN verificar: confirmar en el canal antes de editar.",
+    "grafismos": "1) Contador de apuestas hasta $500M en el segundo 0-3. 2) Cronología 2020-21 → 20 mar 2024 → ban 17 abr 2024 → culpable jul 2024. 3) Ficha de jugador (Raptors, forward). 4) Cita en pantalla de la advertencia final.",
+    "titulo_yt": "Jontay Porter admits he bet $500 MILLION before NBA ban 😳",
+    "descripcion": "Jontay Porter reveals the scale of his gambling in his first TV interview 🎙️",
+    "hashtags": "#jontayporter #nba #basketball #nbagambling #shorts",
+    "musica": "Cinderella de Mac Miller (tono sobrio)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Tema serio: sin bromas ni formato 'hilarious'. En la entrevista habla de pensamientos suicidas: no usarlo y, si se menciona, con cuidado y recurso de ayuda. La cifra es su propia estimación. No afirmar vínculos con la mafia más allá de lo que dice él.",
+    "analizado": "2026-12-07T10:30:00Z"
+  },
+  "ba44bae91a": {
+    "titular": "Nabers estalla en la banda contra JJ McCarthy y Callahan en la derrota ante los 49ers",
+    "formato": "noticia viral",
+    "resumen": "En la derrota de los Giants 33-23 ante los 49ers en la semana 13, las cámaras captaron a Malik Nabers gritando con palabrotas a JJ McCarthy y al entrenador de QB Brian Callahan tras una cuarta oportunidad incompleta. Nabers terminó con 2 recepciones para 27 yardas en 6 objetivos. Después dijo «I'm gonna be me»; McCarthy lo defendió y Harbaugh dijo que habría conversaciones.",
+    "por_que": "Un receptor estrella perdiendo los papeles con su QB, con vídeo claro y reacciones de todos, es drama puro que se entiende en 5 segundos.",
+    "datos_clave": [
+      "Giants 33-23 ante 49ers, semana 13 (Yahoo Sports/CBS Sports)",
+      "Nabers: 2 recepciones, 27 yardas, 6 objetivos (CBS Sports)",
+      "Nabers: «I'm gonna be me» (Yahoo Sports)",
+      "McCarthy lo calificó de «ultimate competitor» (resumen de la cobertura, Yahoo/CBS)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-goes-off-213024081.html"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb/"
+      },
+      {
+        "n": "Yahoo Sports (Nabers responde)",
+        "u": "https://sports.yahoo.com/nfl/breaking-news/article/malik-nabers-on-sideline-outburst-at-jj-mccarthy-during-giants-loss-to-49ers--im-gonna-be-me-015926255.html"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Nabers gritando en la banda con texto grande 'NABERS LOSES IT 💀' y '2 catches, 27 yds'",
+    "gancho": "Malik Nabers just lost it on the sideline.",
+    "estructura": "1) Plano del estallido (0-6 s). 2) Contexto: cuarta oportunidad incompleta y línea de estadísticas (6-14 s). 3) Respuesta de Nabers y de McCarthy en rueda de prensa (14-24 s). 4) Postura de Harbaugh (24-30 s).",
+    "cierre": "Vuelve al plano del estallido con la cita «I'm gonna be me» sobreimpresa.",
+    "clips": "Vídeo del estallido solo localizado incrustado en artículos (The Big Lead, Larry Brown Sports, CBS Sports) y en X, no en YouTube. Buscar subida de la NFL o de House of Highlights en YouTube y la rueda de prensa de Nabers/McCarthy; 1080p+ SIN verificar.",
+    "grafismos": "1) Línea de estadísticas de Nabers (2 rec, 27 yds, 6 tgt) en el segundo 3. 2) Marcador 33-23. 3) Cita de Nabers. 4) Cita de McCarthy.",
+    "titulo_yt": "Malik Nabers LOSES IT on the sideline 😳",
+    "descripcion": "Malik Nabers blows up at JJ McCarthy during the Giants loss 🔥",
+    "hashtags": "#maliknabers #giants #nfl #football #shorts",
+    "musica": "Tema de tensión del catálogo del canal (estilo oscuro/trap)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Lo que dijo exactamente es lectura de labios: no ponerlo como cita literal. Algunos medios dicen que se burló de McCarthy y los Giants lo niegan: no afirmarlo. Clip posiblemente protegido por copyright de la NFL.",
+    "analizado": "2026-12-07T10:30:00Z"
+  },
+  "f9ee7bc21d": {
+    "titular": "Edelman: Taylor Swift y Travis Kelce cantaron un dúo en su boda",
+    "formato": "gracioso",
+    "resumen": "En The Gronk & Jules Show (emitido el 3 de diciembre de 2026), Julian Edelman dijo que Kelce y Swift cantaron un dúo en su boda, celebrada el 3 de julio de 2026 en el Madison Square Garden según la cobertura. Edelman cree que era una canción de Barry White, pero no está seguro. La pareja no lo ha confirmado.",
+    "por_que": "Kelce + Swift + un detalle de boda inédito, contado con el tono de Edelman, atrae a público de NFL y de fuera de la NFL.",
+    "datos_clave": [
+      "Cita de Edelman: «Trav and Taylor did a duet» (Yahoo, Bleacher Report)",
+      "Posible canción de Barry White, sin certeza (Yahoo)",
+      "Sin confirmación de Swift ni Kelce (Yahoo)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Yahoo",
+        "u": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-travis-kelce-sang-172656416.html"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25540918-travis-kelce-taylor-swift-wedding-duet-performance-revealed-julian-edelman-new-video"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Edelman en el podcast con texto grande 'KELCE & SWIFT DUET 😭' y foto de la pareja",
+    "gancho": "When I went to that wedding, Trav and Taylor did a duet.",
+    "estructura": "1) Cita de Edelman (0-6 s). 2) Su reacción sobre Kelce (6-16 s). 3) Reacción de Gronk si sale en el clip (16-26 s). 4) Aviso de que no está confirmado (26-30 s).",
+    "cierre": "Vuelve a la cita inicial con el texto 'Not confirmed… yet'.",
+    "clips": "Episodio en el canal de YouTube @gronkandjules (minuto exacto y 1080p+ SIN verificar).",
+    "grafismos": "1) Cita de Edelman en el segundo 0. 2) Ficha 'Kelce & Swift' con fecha de boda. 3) Sello 'UNCONFIRMED' al final.",
+    "titulo_yt": "Edelman reveals what Kelce and Taylor did at their wedding 😭",
+    "descripcion": "Julian Edelman on the Travis Kelce and Taylor Swift wedding duet 🎤",
+    "hashtags": "#julianedelman #traviskelce #nfl #football #shorts",
+    "musica": "Canción ligera del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Es un relato de segunda mano sin confirmar por la pareja: presentarlo como 'según Edelman'. No afirmar la canción. Aparte, las crónicas de dedos dañados de Edelman vienen de otro pódcast; no mezclar.",
+    "analizado": "2026-12-07T10:30:00Z"
   }
 }
