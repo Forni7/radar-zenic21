@@ -3986,5 +3986,170 @@
     "caducidad": "🔴 publicar antes del 49ers-Giants (6-dic) o poco después",
     "avisos": "No reproducir la frase vulgar atribuida a Emmanwori: solo hay la versión de Juszczyk y él la niega. Presentarlo como acusación, no hecho. Los clips pueden tener copyright; la resolución 1080p no está comprobada.",
     "analizado": "2026-12-06T18:44:16Z"
+  },
+  "eae06c75cd": {
+    "titular": "La falta que borró la intercepción de Josh Allen indigna a la NFL en el Bills-Patriots",
+    "formato": "noticia viral",
+    "resumen": "En el Bills-Patriots de la semana 13 (domingo 6 dic 2026), Marcus Jones interceptó a Josh Allen y la devolvió 41 yardas, pero se señaló roughing the passer a Cory Durden y la intercepción se anuló. Buffalo ganó 15 yardas y primer down, y Allen conectó un pase de 7 yardas de touchdown con Dalton Kincaid. Los Patriots acabaron ganando 26-24 y Mike Vrabel discrepó públicamente de la decisión; exjugadores como Terrell Owens la criticaron.",
+    "por_que": "Jugada polémica de árbitros con una estrella (Allen) y un final apretado: el aficionado quiere ver la jugada y opinar en comentarios.",
+    "datos_clave": [
+      "Intercepción de Marcus Jones devuelta 41 yardas hasta la yarda 26 de Buffalo (AOL/Yahoo)",
+      "Flag por roughing the passer a Cory Durden: 15 yardas y primer down automático (varios medios)",
+      "Touchdown de 7 yardas de Allen a Kincaid tras la falta (varios medios)",
+      "Victoria de los Patriots 26-24 en Gillette Stadium; Vrabel discrepó de la decisión (AOL)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/backlash-erupts-nfl-refs-controversial-003920233.html"
+      },
+      {
+        "n": "AOL",
+        "u": "https://www.aol.com/articles/mike-vrabel-publicly-disagrees-nfl-024052000.html"
+      },
+      {
+        "n": "Pro Football Network",
+        "u": "https://www.profootballnetwork.com/terrell-owens-ex-nfl-players-rip-controversial-bills-patriots-call-josh-allen/"
+      }
+    ],
+    "potencial": 7,
+    "fotograma1": "Plano de la devolución de Marcus Jones con el flag amarillo cayendo; texto enorme: «INTERCEPTION… DELETED» y marcador 26-24",
+    "gancho": "Nobody could believe what the refs just did to this pick.",
+    "estructura": "1) Devolución de Jones de 41 yardas. 2) Aparece el flag y la repetición del contacto. 3) Reacción de Vrabel en rueda de prensa. 4) TD de Allen a Kincaid. 5) Marcador final 26-24.",
+    "cierre": "Volver a la intercepción original con el texto «Was it worth 7 points?» para enlazar con el primer fotograma.",
+    "clips": "No he podido verificar enlaces de YouTube ni su calidad (1080p+) en esta ejecución: buscar el clip oficial en el canal de la liga/equipo y comprobar la resolución antes de editar. Candidatos: resumen oficial NFL del Bills-Patriots semana 13 y rueda de prensa de Vrabel.",
+    "grafismos": "1) Contador de yardas 0→41 durante la devolución. 2) Cronología del drive: INT anulada → +15 yardas → TD. 3) Cita de Vrabel en pantalla (solo si se confirma el texto literal). 4) Marcador 26-24 al final.",
+    "titulo_yt": "Refs ERASED Josh Allen's interception vs Patriots 😳",
+    "descripcion": "Josh Allen's pick vs the Patriots got wiped out by a flag 😳",
+    "hashtags": "#joshallen #bills #patriots #nfl #shorts",
+    "musica": "Pista de tensión/trap del catálogo del canal (no emocional)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No afirmar que el arbitraje estuviera 'amañado' (acusación de aficionados, sin pruebas). No he podido leer la explicación oficial del árbitro. Confirmar cita literal de Vrabel antes de ponerla.",
+    "duracion": "20-40",
+    "analizado": "2026-12-07T01:30:00Z"
+  },
+  "3afa0e94bf": {
+    "titular": "Jadarian Price, rookie de los Seahawks, fuera toda la temporada por rotura de ligamento cruzado",
+    "formato": "I feel bad for",
+    "resumen": "El running back novato Jadarian Price (primera ronda, Notre Dame) se rompió el ligamento cruzado anterior en un entrenamiento de jueves, sin contacto, y estará fuera lo que resta de la temporada 2026, según Tom Pelissero y una fuente de AP (5 dic 2026). Mike Macdonald lo calificó de lesión de rodilla «fluke». Zach Charbonnet, que también vuelve de un ACL, pasa a ser el running back principal.",
+    "por_que": "Mala suerte de un novato de primera ronda y golpe al ataque de un candidato; hay interés, pero es noticia triste sin imagen potente.",
+    "datos_clave": [
+      "ACL roto en entrenamiento, sin contacto; fuera la temporada (Pelissero/The Ringer, AP)",
+      "Primera ronda del draft, universidad Notre Dame (Pelissero)",
+      "Siete partidos: 64 acarreos, 235 yardas y 1 TD; 12 recepciones, 98 yardas (resumen ESPN vía búsqueda, no contrastado con box score)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "AP (U.S. News)",
+        "u": "https://www.usnews.com/news/sports/articles/2026-12-05/seahawks-rookie-rb-jadarian-price-is-out-for-the-season-with-a-torn-acl-ap-source-says"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/jadarian-price-tore-acl-thursday-213726555.html"
+      },
+      {
+        "n": "Tom Pelissero (X)",
+        "u": "https://x.com/TomPelissero/status/2129304806606942384"
+      }
+    ],
+    "potencial": 5,
+    "fotograma1": "Mejor jugada de Price en cámara lenta con texto grande «ROOKIE. SEASON OVER.»",
+    "gancho": "Seattle's rookie running back just got the worst news possible.",
+    "estructura": "1) Mejor jugada de Price. 2) Ficha con sus cifras. 3) Anuncio de la lesión. 4) Qué significa para Seattle (Charbonnet).",
+    "cierre": "Repetir la jugada del inicio con el texto «Come back stronger».",
+    "clips": "No he podido verificar enlaces de YouTube ni su calidad (1080p+) en esta ejecución: buscar el clip oficial en el canal de la liga/equipo y comprobar la resolución antes de editar. Buscar highlights de Price con los Seahawks en el canal oficial.",
+    "grafismos": "1) Ficha de jugador (número 32 del draft, Notre Dame). 2) Contador de acarreos/yardas. 3) Cronología de la lesión: jueves → anuncio.",
+    "titulo_yt": "Seahawks rookie Jadarian Price is OUT for the season 💔",
+    "descripcion": "Jadarian Price tore his ACL — brutal news for Seattle 💔",
+    "hashtags": "#jadarianprice #seahawks #nfl #football #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Tema serio: tono sobrio. Fecha exacta del entrenamiento discrepa entre medios (jueves 3 vs 5 dic). Cifras de temporada sin contrastar con box score; no ponerlas en gráfico hasta comprobarlas. Pick exacto (32) sin confirmar.",
+    "duracion": "20-40",
+    "analizado": "2026-12-07T01:30:00Z"
+  },
+  "87021c5382": {
+    "titular": "Wembanyama anota 40 y elimina a los Mavericks de la NBA Cup (129-122)",
+    "formato": "INSANE",
+    "resumen": "Victor Wembanyama firmó 40 puntos (13/21 en tiros, 11/13 en libres), 6 rebotes y 2 tapones en la victoria de los Spurs 129-122 en Dallas, en los cuartos de la NBA Cup (noche del 4 dic local, fechada 5 dic). Cooper Flagg hizo 38 puntos por los Mavs. Un parcial de 17-4 de San Antonio, cerrado con un triple de Wemby, decidió el partido; los Spurs pasan a semifinales.",
+    "por_que": "Wemby contra Cooper Flagg, dos de las grandes estrellas jóvenes, con 40 puntos y eliminatoria: da pie a un Short de highlights con ritmo.",
+    "datos_clave": [
+      "40 puntos, 6 rebotes, 2 tapones; 13/21 en tiros y 11/13 en libres (varios medios)",
+      "Dylan Harper 31 puntos; Flagg 38 puntos (varios medios)",
+      "Su 7.º partido de 40+ de la temporada y el 16.º de su carrera (una fuente; sin contrastar)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://africa.espn.com/nba/recap/_/gameId/401909451"
+      },
+      {
+        "n": "ABC News/AP",
+        "u": "https://abcnews.com/Sports/wireStory/wembanyama-scores-40-lead-spurs-129-122-win-138685687"
+      },
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game"
+      }
+    ],
+    "potencial": 7,
+    "fotograma1": "Mejor mate/triple de Wemby con texto «40 POINTS vs FLAGG» en grande",
+    "gancho": "Wemby just dropped 40 on Dallas and eliminated them.",
+    "estructura": "1) Mejor jugada de Wemby. 2) Cara a cara Wemby 40 vs Flagg 38. 3) Parcial 17-4 en el cuarto cuarto. 4) Triple definitivo. 5) Semifinal.",
+    "cierre": "Terminar con la jugada del inicio y «Semifinals next» para que se repita.",
+    "clips": "No he podido verificar enlaces de YouTube ni su calidad (1080p+) en esta ejecución: buscar el clip oficial en el canal de la liga/equipo y comprobar la resolución antes de editar. Buscar highlights oficiales NBA del Spurs-Mavericks (4 dic 2026).",
+    "grafismos": "1) Cara a cara Wemby 40 vs Flagg 38. 2) Contador de puntos hasta 40. 3) Cronología del parcial 17-4. 4) Cuadro de la NBA Cup.",
+    "titulo_yt": "Wemby dropped 40 and ENDED Dallas 💀",
+    "descripcion": "Victor Wembanyama's 40-point night vs Cooper Flagg 🔥",
+    "hashtags": "#wembanyama #spurs #nba #basketball #shorts",
+    "musica": "Pista trap/hype del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "La 'patada arcoíris' que menciona el radar no la he podido verificar: no la menciones. 'Séptimo 40+ de la temporada' viene de una sola fuente: no ponerlo en gráfico sin confirmar.",
+    "duracion": "20-40",
+    "analizado": "2026-12-07T01:30:00Z"
+  },
+  "1c08cb5d3b": {
+    "titular": "Paul George se encara con un aficionado de los Pistons en la NBA Cup y el espectador es retirado",
+    "formato": "noticia viral",
+    "resumen": "En los cuartos de la NBA Cup, los Celtics ganaron 117-103 a los Pistons en Detroit. Tras una falta en el último cuarto, Paul George cayó cerca de las gradas, se levantó y señaló a un aficionado diciéndole «Watch your mouth». El espectador fue retirado; las fuentes discrepan en si fue expulsado o volvió a su asiento. George dijo que le «chirpeó» todo el partido.",
+    "por_que": "Trash talk estrella-aficionado con la frase exacta en vídeo y un debate claro (¿tenía razón George?).",
+    "datos_clave": [
+      "Celtics 117-103 Pistons en los cuartos de la NBA Cup (varios medios)",
+      "George: «Watch your mouth» (Yahoo Sports)",
+      "Aficionado retirado; según Detroit Free Press pudo volver (resúmenes)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html"
+      },
+      {
+        "n": "Sportando",
+        "u": "https://sportando.basketball/en/paul-george-exchanges-words-with-pistons-fan-during-celtics-pistons-game-spectator-ejected/"
+      },
+      {
+        "n": "ClutchPoints",
+        "u": "https://clutchpoints.com/nba/boston-celtics/celtics-news-paul-george-tells-fan-watch-mouth-before-being-ejected-courtside-seat"
+      }
+    ],
+    "potencial": 7,
+    "fotograma1": "Plano de George señalando al fan con el texto «WATCH YOUR MOUTH» ya en pantalla",
+    "gancho": "Watch your mouth.",
+    "estructura": "1) George señala al fan. 2) La falta previa. 3) El fan es acompañado fuera. 4) Explicación de George. 5) Marcador final.",
+    "cierre": "Volver al plano inicial con el texto «Who was right?» para enlazar.",
+    "clips": "No he podido verificar enlaces de YouTube ni su calidad (1080p+) en esta ejecución: buscar el clip oficial en el canal de la liga/equipo y comprobar la resolución antes de editar. Buscar el vídeo del momento en el canal oficial de la NBA o de los Celtics, y la entrevista con NBC Sports Boston.",
+    "grafismos": "1) Cita «Watch your mouth». 2) Marcador 117-103. 3) Cita de George sobre el fan (comprobar literal).",
+    "titulo_yt": "Paul George SNAPPED at a Pistons fan 😳",
+    "descripcion": "Paul George vs a courtside Pistons fan in the NBA Cup 😳",
+    "hashtags": "#paulgeorge #celtics #nba #basketball #shorts",
+    "musica": "Pista de tensión del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No se sabe qué dijo el aficionado: no lo inventes. No decir 'expulsado' como hecho: las fuentes discrepan (temporalmente retirado). Cita de George 'wouldn't dare' sin literal confirmado.",
+    "duracion": "20-40",
+    "analizado": "2026-12-07T01:30:00Z"
   }
 }
