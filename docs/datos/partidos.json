@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T01:05:02.198006+00:00",
+ "actualizado": "2026-12-07T09:46:46.595016+00:00",
  "lista": [
   {
    "id": "nba-401937103",
@@ -9,6 +9,7 @@
    "fecha": "2026-12-08T00:00Z",
    "cadenas": [
     "NBCSN",
+    "Peacock",
     "DAZN IND"
    ],
    "equipos": [
@@ -31,7 +32,7 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_txt": "12/7 - 7:00 PM EST",
-   "grande": false
+   "grande": true
   },
   {
    "id": "nba-401937104",
@@ -39,7 +40,9 @@
    "nombre": "Charlotte Hornets at Toronto Raptors",
    "corto": "CHA @ TOR",
    "fecha": "2026-12-08T00:30Z",
-   "cadenas": [],
+   "cadenas": [
+    "NBA League Pass"
+   ],
    "equipos": [
     {
      "abr": "CHA",
