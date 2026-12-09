@@ -1,68 +1,6 @@
 {
- "actualizado": "2026-12-08T20:47:41.644194+00:00",
+ "actualizado": "2026-12-09T05:10:33.370912+00:00",
  "lista": [
-  {
-   "id": "nba-401937079",
-   "liga": "nba",
-   "nombre": "Boston Celtics at Atlanta Hawks",
-   "corto": "BOS @ ATL",
-   "fecha": "2026-12-09T00:00Z",
-   "cadenas": [
-    "Prime Video"
-   ],
-   "equipos": [
-    {
-     "abr": "BOS",
-     "nombre": "Boston Celtics",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-     "casa": false,
-     "balance": "15-8",
-     "puntos": "0"
-    },
-    {
-     "abr": "ATL",
-     "nombre": "Atlanta Hawks",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-     "casa": true,
-     "balance": "14-8",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/8 - 7:00 PM EST",
-   "grande": true
-  },
-  {
-   "id": "nba-401937080",
-   "liga": "nba",
-   "nombre": "San Antonio Spurs at Memphis Grizzlies",
-   "corto": "SA @ MEM",
-   "fecha": "2026-12-09T02:30Z",
-   "cadenas": [
-    "Prime Video"
-   ],
-   "equipos": [
-    {
-     "abr": "SA",
-     "nombre": "San Antonio Spurs",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-     "casa": false,
-     "balance": "19-5",
-     "puntos": "0"
-    },
-    {
-     "abr": "MEM",
-     "nombre": "Memphis Grizzlies",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-     "casa": true,
-     "balance": "16-8",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/8 - 9:30 PM EST",
-   "grande": true
-  },
   {
    "id": "nba-401937107",
    "liga": "nba",
@@ -501,6 +439,37 @@
    "estado": "STATUS_SCHEDULED",
    "estado_txt": "12/10 - 10:30 PM EST",
    "grande": false
+  },
+  {
+   "id": "nba-401909456",
+   "liga": "nba",
+   "nombre": "TBD at TBD",
+   "corto": "TBD VS TBD",
+   "fecha": "2026-12-12T01:00Z",
+   "cadenas": [
+    "Prime Video"
+   ],
+   "equipos": [
+    {
+     "abr": "TBD",
+     "nombre": "TBD",
+     "logo": "",
+     "casa": false,
+     "balance": "",
+     "puntos": "0"
+    },
+    {
+     "abr": "TBD",
+     "nombre": "TBD",
+     "logo": "",
+     "casa": true,
+     "balance": "",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/11 - 8:00 PM EST",
+   "grande": true
   }
  ]
 }
