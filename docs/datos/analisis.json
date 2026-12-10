@@ -4313,5 +4313,251 @@
     "caducidad": "🔴 publicar antes de la final de la NBA Cup (11-dic-2026)",
     "avisos": "El récord de torneo del cuarto se apoya en el resumen de NBA.com/Yahoo; no usar 'récord' sin comprobarlo en el artículo. Clips de la NBA: posible copyright. No se han podido abrir NBA.com ni YouTube para confirmar resolución.",
     "analizado": "2026-12-10T00:00:00Z"
+  },
+  "b5adbe93a0": {
+    "titular": "La NFL suspende a Tyreek Hill el resto de 2026 por conducta personal",
+    "formato": "noticia viral",
+    "resumen": "El 9 de diciembre de 2026 la NFL suspendió al agente libre Tyreek Hill durante el resto de la temporada 2026, playoffs incluidos, por violar la política de conducta personal. La sanción llega tras un juicio civil en Miami en octubre, donde fue hallado responsable de dos cargos de agresión contra su exesposa; él lo niega. No podrá volver a jugar hasta 2027 y cualquier nueva infracción podría acarrear la expulsión permanente.",
+    "por_que": "Es una de las estrellas más conocidas de la liga y el tema es tendencia en todos los medios; la gente quiere saber si su carrera ha terminado.",
+    "datos_clave": [
+      "Suspendido el resto de la temporada 2026 y playoffs (ESPN, CBS Sports)",
+      "Es agente libre; fue liberado por los Dolphins en 2026 (ESPN)",
+      "Una nueva infracción podría suponer la expulsión permanente (ESPN)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nfl/news/tyreek-hill-suspended-nfl-for-2026-season-violating-personal-conduct-policy/"
+      },
+      {
+        "n": "NFL.com (The NFL Report)",
+        "u": "https://www.nfl.com/videos/tyreek-hill-suspended-for-remainder-of-2026-season-the-nfl-report"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Hill con el casco en la mano y texto enorme 'SUSPENDED THROUGH 2026'",
+    "gancho": "The NFL just suspended Tyreek Hill for the rest of the season.",
+    "estructura": "1) Titular y plano de Hill (0-3 s). 2) Qué dice el comunicado de la NFL (3-12 s). 3) Cronología: Dolphins, lesión, juicio civil (12-25 s). 4) Qué significa: no vuelve hasta 2027 (25-30 s).",
+    "cierre": "Vuelve al plano inicial con la frase 'not back until 2027'.",
+    "clips": "Pendiente de confirmar 1080p: NFL.com The NFL Report https://www.nfl.com/videos/tyreek-hill-suspended-for-remainder-of-2026-season-the-nfl-report ; jugadas de Hill en archivo oficial de la NFL en YouTube (buscar manualmente).",
+    "grafismos": "1) Ficha de Hill con equipo y estado 'Free agent' (0-3 s). 2) Cita del comunicado (3-10 s). 3) Cronología 2025-2026 (12-25 s). 4) Contador 'Return: 2027' (25-30 s).",
+    "titulo_yt": "Tyreek Hill SUSPENDED for the rest of 2026 😳",
+    "descripcion": "The NFL suspends Tyreek Hill through the 2026 season ⚠️",
+    "hashtags": "#tyreekhill #nfl #football #shorts",
+    "musica": "Tema instrumental sobrio del catálogo (sin bromas)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Tema serio (violencia doméstica): tono sobrio, sin humor. Hill niega las acusaciones; decir 'hallado responsable en un juicio civil', no 'condenado'. Los medios escriben distinto el nombre de la exesposa: no mencionarlo.",
+    "analizado": "2026-12-10T18:55:00Z"
+  },
+  "0c8c29de23": {
+    "titular": "Malik Beasley se declara culpable de manipular su juego para apostadores",
+    "formato": "noticia viral",
+    "resumen": "El 9 de diciembre de 2026 el exjugador de la NBA Malik Beasley se declaró culpable en un tribunal federal de Brooklyn de conspiración para cometer fraude electrónico. Admitió alterar su rendimiento, sobre todo rebotes, en partidos con los Bucks para que apostadores ganasen apuestas sobre sus estadísticas. Se enfrenta a unos 24-30 meses de prisión según Yahoo Sports.",
+    "por_que": "Un escándalo de amaño en la NBA con un jugador real que lo confiesa ante el juez: es noticia grande y se entiende en segundos.",
+    "datos_clave": [
+      "Declarado culpable de conspiración de fraude electrónico, 9 dic 2026 (ESPN)",
+      "Manipuló su juego en varios partidos con los Bucks (ESPN, Yahoo Sports)",
+      "Se enfrenta a 24-30 meses (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/breaking-news/article/ex-nba-guard-malik-beasley-pleads-guilty-after-involvement-in-gambling-scheme-facing-up-to-30-months-in-prison-205711789.html"
+      },
+      {
+        "n": "NBC Sports",
+        "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-beasley-pleads-guilty-in-gambling-case"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Beasley con la camiseta de los Bucks en blanco y negro y texto grande 'GUILTY'",
+    "gancho": "A former NBA player just admitted he changed his game to help gamblers win.",
+    "estructura": "1) Plano de Beasley y texto 'GUILTY' (0-3 s). 2) Qué admitió ante el juez (3-14 s). 3) Cómo funcionan las prop bets (14-24 s). 4) Pena posible y estado del caso (24-30 s).",
+    "cierre": "Vuelve a 'GUILTY' con la pregunta de cuántos más hay.",
+    "clips": "Pendiente: no hay clip de YouTube verificado en 1080p; buscar jugadas de Beasley con los Bucks 2023-24 y coberturas de ESPN/NBA en YouTube.",
+    "grafismos": "1) Ficha de Beasley (0-3 s). 2) Cita de su disculpa 'I am sorry to the game, my teammates, and the Bucks' (Yahoo) (14-20 s). 3) Esquema de apuesta sobre rebotes (14-24 s). 4) Contador 24-30 meses (24-30 s).",
+    "titulo_yt": "Malik Beasley ADMITS rigging his own stats 😳",
+    "descripcion": "Malik Beasley pleads guilty in the NBA betting case ⚖️",
+    "hashtags": "#malikbeasley #nba #basketball #shorts",
+    "musica": "Tema instrumental oscuro del catálogo",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Tema legal serio: tono sobrio. Los medios difieren en si incluyó puntos además de rebotes; decir solo 'su rendimiento'. Cifra de pena: Yahoo da 24-30 meses; otro medio habla de máximo legal de 20 años: usar solo la de Yahoo o no citarla.",
+    "analizado": "2026-12-10T18:55:00Z"
+  },
+  "92d47fa605": {
+    "titular": "Wembanyama destroza a los Grizzlies: 35 puntos y mate del año en la NBA Cup",
+    "formato": "INSANE",
+    "resumen": "El 8 de diciembre de 2026 los Spurs ganaron 109-91 a los Grizzlies en la semifinal de la NBA Cup. Victor Wembanyama hizo 35 puntos, 14 rebotes y 3 tapones, 20 de ellos en el primer cuarto. Su mate tras varios rebotes ofensivos en el segundo cuarto se volvió viral y después atribuyó la jugada al trabajo colectivo para meter en problemas de faltas a Zach Edey. Los Spurs juegan la final contra los Celtics.",
+    "por_que": "Wemby es la estrella del momento, hay jugada viral de 1080p y la final es esta semana, así que la búsqueda es máxima.",
+    "datos_clave": [
+      "Spurs 109-91 Grizzlies, 8 dic 2026 (Yahoo Sports)",
+      "35 puntos, 14 rebotes, 3 tapones (NBA.com)",
+      "20 puntos en el primer cuarto (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Sports Illustrated",
+        "u": "https://www.si.com/nba/spurs/victor-wembanyama-viral-dunk-vs-grizzlies-humble-answer"
+      },
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/spurs-player-ratings-victor-wembanyama-061140375.html"
+      }
+    ],
+    "potencial": 9,
+    "duracion": "25-35",
+    "fotograma1": "El mate de Wemby en el segundo cuarto en pausa en el aire, con texto 'PLAY OF THE YEAR?'",
+    "gancho": "Wemby looks like a man amongst kids.",
+    "estructura": "1) El mate (0-6 s). 2) Rebotes ofensivos previos que lo preparan (6-12 s). 3) Su respuesta humilde tras el partido (12-22 s). 4) Línea final 35-14-3 y la final contra Boston (22-32 s).",
+    "cierre": "Repite el mate a cámara lenta enlazando con el plano inicial.",
+    "clips": "https://www.youtube.com/watch?v=3SMsCLcUA6U (Wemby DOMINATES the Grizzlies with 35 PTS; confirmar 1080p y minuto del mate en el 2.º cuarto); buscar rueda de prensa post-partido de Wembanyama.",
+    "grafismos": "1) Contador de puntos 20 en el 1.er cuarto (0-3 s). 2) Ficha 35 PTS / 14 REB / 3 BLK (22-27 s). 3) Cara a cara Spurs-Celtics con fecha de la final (27-32 s).",
+    "titulo_yt": "Wembanyama's dunk vs the Grizzlies was INSANE 💀",
+    "descripcion": "Victor Wembanyama dominates in the NBA Cup semifinal 🔥",
+    "hashtags": "#wembanyama #spurs #nba #basketball #shorts",
+    "musica": "Tema de hype del catálogo del canal",
+    "caducidad": "🔴 publicar antes de la final de la NBA Cup (viernes)",
+    "avisos": "La cita 'man amongst kids' aparece en titulares de Yahoo/Fox; verificar en el vídeo quién la dice antes de atribuirla. Vigilar copyright del clip de la NBA.",
+    "analizado": "2026-12-10T18:55:00Z"
+  },
+  "abfda8ee28": {
+    "titular": "Isaiah Stewart expulsado y multado con 60.000 $ por encararse con Tony Brothers",
+    "formato": "noticia viral",
+    "resumen": "En la semifinal de NBA Cup del 8 de diciembre de 2026, Isaiah Stewart (Grizzlies) recibió una falta flagrante 1 sobre Stephon Castle y fue expulsado. El árbitro Tony Brothers explicó que fue por gestos y comentarios que cuestionaban la integridad del equipo arbitral. Tras la expulsión Stewart se lanzó hacia Brothers y la NBA lo multó con 60.000 $, según Yahoo Sports.",
+    "por_que": "Expulsión, enfrentamiento con un árbitro y vídeo viral: justo el tipo de momento que la gente comparte.",
+    "datos_clave": [
+      "Flagrant 1 sobre Stephon Castle (Yahoo Sports)",
+      "Expulsado por gestos que cuestionaban la integridad del equipo arbitral, según Brothers (Yahoo Sports)",
+      "Multa de 60.000 $ de la NBA (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports (multa)",
+        "u": "https://sports.yahoo.com/nba/breaking-news/article/nba-fines-grizzlies-isaiah-stewart-60k-for-lunging-at-referee-during-nba-cup-semifinal-174646844.html"
+      },
+      {
+        "n": "Yahoo Sports (explicación de Brothers)",
+        "u": "https://sports.yahoo.com/nba/articles/tony-brothers-explains-why-grizzlies-073857727.html"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25543236-isaiah-stewart-ejected-ref-tony-brothers-after-exchange-video-grizzlies-spurs-nba-cup-game"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Stewart encarándose con Brothers, con texto 'EJECTED 😳' y un rótulo '$60K'",
+    "gancho": "Isaiah Stewart just ran straight at the ref.",
+    "estructura": "1) Plano de la carga hacia Brothers (0-4 s). 2) La flagrant sobre Castle (4-10 s). 3) Qué dijo Brothers (10-20 s). 4) La multa de 60K (20-28 s).",
+    "cierre": "Vuelve al plano de la carga con 'and it cost him $60K'.",
+    "clips": "Pendiente: no se halló clip de YouTube verificado; buscar el vídeo oficial de la NBA/Bleacher Report de la expulsión y el pool report de Brothers (1080p).",
+    "grafismos": "1) Rótulo 'FLAGRANT 1' (4-8 s). 2) Cita de Brothers sobre la 'integridad de la tripulación' (10-18 s). 3) Contador '$60,000' (20-26 s).",
+    "titulo_yt": "Isaiah Stewart got EJECTED for this 😳",
+    "descripcion": "Isaiah Stewart gets tossed and fined after the Tony Brothers confrontation 🚨",
+    "hashtags": "#isaiahstewart #grizzlies #nba #basketball #shorts",
+    "musica": "Tema tenso del catálogo",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Según Brothers, la expulsión fue por gestos/comentarios, no solo por la falta. Un titular habla de posible suspensión pero otro dice que la evitó: no mencionar suspensión. Clip de la NBA puede dar copyright.",
+    "analizado": "2026-12-10T18:55:00Z"
+  },
+  "c4f95499a9": {
+    "titular": "Jalen Brunson, Atleta del Año 2026 de TIME tras el título de los Knicks",
+    "formato": "superación",
+    "resumen": "TIME nombró el 9 de diciembre de 2026 a Jalen Brunson Atleta del Año tras guiar a los Knicks a su primer título en 53 años. Fue MVP de las Finales con 32,6 puntos de media; los Knicks ganaron 4-1 a los Spurs. Es el tercer año seguido que un jugador de baloncesto recibe el premio.",
+    "por_que": "Cuenta la historia de un base 'pequeño' que acabó con una sequía de 53 años, con cifras fáciles de ilustrar.",
+    "datos_clave": [
+      "Atleta del Año de TIME, 9 dic 2026 (NBA.com)",
+      "Primer título de los Knicks en 53 años (Yahoo Sports)",
+      "MVP de las Finales: 32,6 puntos de media (Yahoo Sports)",
+      "Finales 4-1 a los Spurs; 45 puntos en el cierre, 94-90 (Bleacher Report)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/jalen-brunson-named-time-2026-athlete-of-the-year"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/article/jalen-brunson-named-times-2026-athlete-of-the-year-after-helping-knicks-end-53-year-nba-title-drought-151932910.html"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25440298-jalen-brunson-wins-nba-finals-2026-mvp-top-stats-highlights-and-twitter-reaction"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "25-35",
+    "fotograma1": "Brunson levantando el trofeo con texto grande '53 YEARS'",
+    "gancho": "53 years. Jalen Brunson ended it.",
+    "estructura": "1) Trofeo y '53 YEARS' (0-4 s). 2) Portada de TIME (4-10 s). 3) El cierre de 10 puntos seguidos en el último partido (10-22 s). 4) MVP y cifras (22-32 s).",
+    "cierre": "Vuelve a '53 years' con 'and now TIME says he's the athlete of the year'.",
+    "clips": "Pendiente: NBA.com Finals MVP highlights https://www.nba.com/watch/video/jalen-brunson-finals-mvp-highlights (no es YouTube); buscar el cierre del partido 5 en el canal oficial NBA de YouTube en 1080p.",
+    "grafismos": "1) Contador 53 años (0-4 s). 2) Portada de TIME (4-10 s). 3) Ficha 32,6 PPG (22-28 s). 4) Marcador 4-1 (28-32 s).",
+    "titulo_yt": "Jalen Brunson ended a 53-year curse 🏆",
+    "descripcion": "Jalen Brunson is TIME's 2026 Athlete of the Year 🗽",
+    "hashtags": "#jalenbrunson #knicks #nba #basketball #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟢 no caduca",
+    "avisos": "Comprobar el minuto exacto del clip antes de citar los 10 puntos seguidos (Bleacher Report).",
+    "analizado": "2026-12-10T18:55:00Z"
+  },
+  "5fffb9c906": {
+    "titular": "Kelce cuenta cómo reacciona Taylor Swift a los árbitros en los partidos de los Chiefs",
+    "formato": "gracioso",
+    "resumen": "En el episodio de New Heights del 9 de diciembre de 2026, con 50 Cent de invitado, Travis Kelce imitó la reacción de Taylor Swift cuando cree que los árbitros se equivocan, con palabrotas. También contó que ella no sabía qué era un primer down cuando empezaron a hablar. Es una anécdota contada por él, sin que conste que Swift insulte a un árbitro en persona.",
+    "por_que": "Anécdota graciosa de dos famosos contada por el propio Kelce, con un remate fácil de entender.",
+    "datos_clave": [
+      "Episodio de New Heights del 9 dic 2026 con 50 Cent (Fox News/OutKick)",
+      "Cita: 'my wife had no idea what a first down was' (Operation Sports)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Fox News OutKick",
+        "u": "https://www.foxnews.com/outkick-sports/taylor-swift-ripping-refs-like-nfl-fan-travis-kelce-says"
+      },
+      {
+        "n": "Operation Sports",
+        "u": "https://www.operationsports.com/taylor-swift-is-apparently-just-as-frustrated-with-nfl-referees-as-travis-kelce-and-he-reveals-what-happens-inside-the-chiefs-suite"
+      },
+      {
+        "n": "IBTimes",
+        "u": "https://www.ibtimes.co.uk/taylor-swifts-football-knowledge-travis-kelce-imitates-her-f-bomb-reaction-chiefs-ref-calls-1837940"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Kelce haciendo la imitación a cámara con texto 'TAYLOR VS THE REFS 😭'",
+    "gancho": "My wife had no idea what a first down was.",
+    "estructura": "1) Frase inicial de Kelce (0-5 s). 2) La imitación de Swift (5-15 s). 3) Reacción de Jason y de 50 Cent (15-25 s). 4) Remate: 'now she knows everything' (25-30 s).",
+    "cierre": "Vuelve a la frase inicial con el remate 'now she knows everything'.",
+    "clips": "Pendiente: localizar el episodio completo de New Heights con 50 Cent en el canal oficial de YouTube y el minuto de la anécdota (aún no encontrado).",
+    "grafismos": "1) Cita en pantalla (0-5 s). 2) Rótulo '1st DOWN?' (3-8 s). 3) Contador de 'primer down' a 'sabe todo' (25-30 s).",
+    "titulo_yt": "Travis Kelce reveals how Taylor Swift reacts to refs 😭",
+    "descripcion": "Travis Kelce on Taylor Swift and the refs 🏈",
+    "hashtags": "#traviskelce #taylorswift #chiefs #nfl #shorts",
+    "musica": "Tema ligero del catálogo",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No afirmar que Swift insulta a árbitros; es una imitación de Kelce. Las palabrotas varían según el medio: oír el clip original. Sin clip verificado aún.",
+    "analizado": "2026-12-10T18:55:00Z"
   }
 }
