@@ -4271,5 +4271,47 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "Es un relato de segunda mano sin confirmar por la pareja: presentarlo como 'según Edelman'. No afirmar la canción. Aparte, las crónicas de dedos dañados de Edelman vienen de otro pódcast; no mezclar.",
     "analizado": "2026-12-07T10:30:00Z"
+  },
+  "0b3745646b": {
+    "titular": "Wembanyama arrasa a Memphis: 20 puntos en el 1.er cuarto y final de la NBA Cup",
+    "formato": "INSANE",
+    "resumen": "El 8 de diciembre de 2026, los Spurs ganaron 109-91 a los Grizzlies en la semifinal de la NBA Cup. Wembanyama acabó con 35 puntos y 14 rebotes, con 20 puntos solo en el primer cuarto. San Antonio jugará la final contra los Celtics el 11 de diciembre en Indianápolis. Memphis jugó sin Ty Jerome ni Cameron Boozer.",
+    "por_que": "Wemby en modo imparable con una cifra que se entiende en un segundo (20 en un cuarto) y jugadas virales como la secuencia de 'hustle' y el mate, justo antes de la final.",
+    "datos_clave": [
+      "Spurs 109-91 Grizzlies, semifinal NBA Cup, 8-dic-2026 (NBA.com, Yahoo Sports)",
+      "Wembanyama: 35 puntos y 14 rebotes (Yahoo Sports, Bleacher Report)",
+      "20 puntos en el primer cuarto (NBA.com, Yahoo Sports)",
+      "Final: Spurs vs Celtics el 11-dic en Indianápolis (NBA.com)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/4-takeaways-grizzlies-109-91-065815983.html"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25543225-wemby-spurs-eliminate-grizzlies-nba-cup-box-score-stats-highlights-fox-top-players"
+      }
+    ],
+    "potencial": 8,
+    "duracion": "20-30",
+    "fotograma1": "Wembanyama rematando en plancha con texto enorme '20 PTS IN ONE QUARTER 👽' y contador a 20",
+    "gancho": "Wemby scored 20 points in the FIRST quarter.",
+    "estructura": "1) Triple/mate inicial con contador de puntos (0-6 s). 2) Resto del primer cuarto hasta 20 (6-14 s). 3) Secuencia de hustle y mate (14-22 s). 4) Línea final 35 pts/14 reb y la final contra Boston (22-30 s).",
+    "cierre": "Vuelve al contador de 20 puntos del primer cuarto con '35 PTS' tachando el 20 para enlazar con el gancho.",
+    "clips": "Resumen completo https://www.youtube.com/watch?v=3SMsCLcUA6U ; Short secuencia hustle/mate https://www.youtube.com/shorts/SjREglE9fFI (resolución 1080p+ SIN comprobar; buscar el vídeo largo oficial de la NBA con minuto del 1.er cuarto)",
+    "grafismos": "1) Contador de puntos del 1.er cuarto hasta 20 (segundo 0-12). 2) Ficha 35 PTS / 14 REB (segundo 22). 3) Cara a cara Spurs vs Celtics con fecha de la final (segundo 27).",
+    "titulo_yt": "Wembanyama scored 20 in the FIRST QUARTER 👽",
+    "descripcion": "Victor Wembanyama went off vs the Grizzlies in the NBA Cup semis 👽🔥",
+    "hashtags": "#wembanyama #spurs #nba #basketball #shorts",
+    "musica": "Pendiente de elegir del catálogo del canal (tono épico/agresivo)",
+    "caducidad": "🔴 publicar antes de la final de la NBA Cup (11-dic-2026)",
+    "avisos": "El récord de torneo del cuarto se apoya en el resumen de NBA.com/Yahoo; no usar 'récord' sin comprobarlo en el artículo. Clips de la NBA: posible copyright. No se han podido abrir NBA.com ni YouTube para confirmar resolución.",
+    "analizado": "2026-12-10T00:00:00Z"
   }
 }
