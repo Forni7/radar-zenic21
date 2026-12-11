@@ -4559,5 +4559,171 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "No afirmar que Swift insulta a árbitros; es una imitación de Kelce. Las palabrotas varían según el medio: oír el clip original. Sin clip verificado aún.",
     "analizado": "2026-12-10T18:55:00Z"
+  },
+  "2c934cf59c": {
+    "titular": "Wembanyama, 35 puntos y 4 triples en el 1.er cuarto: Spurs a la final de la NBA Cup ante Tatum",
+    "formato": "INSANE",
+    "resumen": "El 8 de diciembre de 2026, Victor Wembanyama firmó 35 puntos, 14 rebotes y 3 tapones en el 109-91 de los Spurs a los Grizzlies en las semifinales de la NBA Cup; anotó 20 puntos en el primer cuarto con cuatro triples. Fue su cuarto partido seguido de 30+. En la otra semifinal, Boston ganó 111-97 a Atlanta con 33 puntos y 10 rebotes de Tatum. La final es el viernes 11 de diciembre a las 8 p. m. ET en Indianapolis (Prime).",
+    "por_que": "Wemby en modo imparable con un duelo de final contra Tatum, y la noticia tiene fecha de caducidad: el partido es hoy. Un 'man amongst kids' se entiende sin contexto.",
+    "datos_clave": [
+      "35 pts, 14 reb, 3 tap de Wembanyama; 20 pts en el 1.er cuarto con 4 triples (NBA.com, Yahoo Sports)",
+      "Spurs 109, Grizzlies 91; cuarto partido seguido de 30+ (Yahoo Sports)",
+      "Tatum: 33 pts y 10 reb en el 111-97 de Boston a Atlanta; primera final de Copa de los Celtics (Yahoo Sports, Japan Times)",
+      "Final: viernes 11-dic, 8 p. m. ET, Hinkle Fieldhouse (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/wembanyama-tatum-set-spurs-celtics-060042145.html"
+      },
+      {
+        "n": "Japan Times (AP)",
+        "u": "https://www.japantimes.co.jp/sports/2026/12/09/basketball/nba/spurs-celtics-nba-cup-semifinals/"
+      }
+    ],
+    "potencial": 8,
+    "duracion": "20-30",
+    "fotograma1": "Wemby clavando un triple en el primer cuarto, con texto enorme '20 PTS IN ONE QUARTER 🤯' y contador a 4 triples",
+    "gancho": "Wemby had 20 points in the first quarter.",
+    "estructura": "1) Triples de Wemby del 1.er cuarto con contador (0-8 s). 2) Su frase 'like a man amongst kids' (8-15 s). 3) Tatum 33 pts vs Atlanta (15-22 s). 4) Cara a cara de la final con hora y fecha (22-30 s).",
+    "cierre": "Vuelve al primer triple con el marcador '20 PTS' y la pregunta 'Can anyone stop him tonight?', que enlaza con el gancho.",
+    "clips": "ESPN https://www.youtube.com/watch?v=3SMsCLcUA6U (Wemby 35 pts); NBA 'EXTENDED: SPURS at GRIZZLIES' https://www.youtube.com/watch?v=8H17RsAP5qU (primer cuarto). Resolución 1080p+ sin comprobar: confirmar antes de usar.",
+    "grafismos": "1) Contador de puntos por cuarto (20 en el 1.º) en el segundo 3. 2) Cita 'like a man amongst kids' en el segundo 10. 3) Cara a cara Wembanyama vs Tatum con sus líneas en el 18. 4) Cartel de la final con fecha y hora al final.",
+    "titulo_yt": "Wemby scored 20 in ONE QUARTER 🤯",
+    "descripcion": "Victor Wembanyama led the Spurs to the NBA Cup final 🔥",
+    "hashtags": "#wembanyama #spurs #nba #basketball #shorts",
+    "musica": "Catálogo del canal: tema de ritmo alto y agresivo (trap/hype)",
+    "caducidad": "🔴 publicar antes de la final de hoy, 11-dic, 8 p. m. ET",
+    "avisos": "No dar resultado de la final. Las fuentes de clips son de ESPN/NBA: riesgo de copyright, usar fragmentos cortos. Estado de Dylan Harper (tobillo, day-to-day) sin confirmar.",
+    "analizado": "2026-12-11T12:00:00+00:00"
+  },
+  "ecd50de6f8": {
+    "titular": "Josh Allen admite: «No he sido yo mismo» tras la racha de pérdidas de los Bills",
+    "formato": "I feel bad for",
+    "resumen": "Josh Allen dijo en rueda de prensa el miércoles que «no he sido yo mismo» y que debe «volver a divertirse» jugando. Rechazó que el entrenador Joe Brady cargue con la culpa del ataque y apuntó a sus propias pérdidas de balón. Llega tras caer 26-24 ante los Patriots (18/31, 217 yardas, 2 TD y 1 intercepción). Los Bills visitan a los Packers.",
+    "por_que": "Un MVP admitiendo públicamente su bajón, con cifras claras de antes y después, funciona como historia de caída y redención.",
+    "datos_clave": [
+      "«I haven't been myself» (NBC Sports/PFT, Yahoo, AP)",
+      "Derrota 26-24 ante Patriots: 18/31, 217 yd, 2 TD, 1 INT (Bleacher Report)",
+      "Primeros 6 partidos: 14 TD pase, 8 TD correr, 3 INT; últimos 6: 7 TD pase, 3 TD correr, 8 INT (Bleacher Report)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBC Sports (PFT)",
+        "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-takes-the-blame-for-bills-struggles-i-havent-been-myself"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/josh-allen-takes-blame-bills-034220153.html"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25543518-bills-josh-allen-says-he-hasnt-been-myself-amid-struggles-needs-get-back-having-fun"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "25-35",
+    "fotograma1": "Allen en la rueda de prensa con texto grande 'I HAVEN'T BEEN MYSELF' y su gráfico de TD vs INT",
+    "gancho": "I haven't been myself, if you will.",
+    "estructura": "1) La frase en rueda de prensa (0-6 s). 2) Gráfico de sus primeros 6 partidos vs los últimos 6 (6-16 s). 3) Jugadas de intercepciones/derrota ante Patriots (16-26 s). 4) Su compromiso de 'volver a divertirse' (26-33 s).",
+    "cierre": "Vuelve a la frase inicial con la pregunta 'Does the MVP come back?', que enlaza con el gancho.",
+    "clips": "No se ha localizado el vídeo de la rueda de prensa en YouTube; buscar el canal oficial de los Bills (o WKBW) y comprobar 1080p+ antes de usar.",
+    "grafismos": "1) Comparativa TD/INT de los dos tramos de 6 partidos en el segundo 8. 2) Cita en pantalla en el 2. 3) Línea de la derrota 26-24 en el 18.",
+    "titulo_yt": "Josh Allen: 'I haven't been myself' 💔",
+    "descripcion": "Josh Allen opens up about the Bills' struggles 🏈",
+    "hashtags": "#joshallen #bills #nfl #football #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Sin clip localizado: potencial limitado. Evitar atribuir a Allen la cita de Tom Brady. Tono sobrio.",
+    "analizado": "2026-12-11T12:00:00+00:00"
+  },
+  "7fe5339ab5": {
+    "titular": "Mendoza arregla su traje enorme tras la burla de Maxx Crosby",
+    "formato": "gracioso",
+    "resumen": "El rookie Fernando Mendoza llevó un traje demasiado grande a la victoria 16-13 de los Raiders sobre los Browns el 29 de noviembre. Maxx Crosby bromeó con ello ante NBC y prometió regalarle un traje a medida por Navidad. Mendoza ha contado que lo hizo ajustar en la semana de descanso con ayuda de Crosby y que ha perdido unos 10 libras.",
+    "por_que": "Historia ligera, viral y con remate entre compañeros; encaja con el formato de anécdota graciosa contada por el propio jugador.",
+    "datos_clave": [
+      "Raiders ganaron 16-13 a Browns el 29-nov (HITC, WiseVoter)",
+      "Crosby prometió un traje a medida por Navidad (Newsweek)",
+      "El entrenador de QB Mike Sullivan le pidió llevar traje (Yahoo Sports)",
+      "Mendoza dice haber perdido unas 10 libras (HITC)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/fernando-mendoza-opens-getting-viral-120000792.html"
+      },
+      {
+        "n": "Newsweek",
+        "u": "https://www.newsweek.com/sports/nfl/maxx-crosby-roasts-raiders-qb-fernando-mendozas-suit-after-first-win-12778738"
+      },
+      {
+        "n": "HITC",
+        "u": "https://www.hitc.com/fernando-mendoza-opens-up-on-getting-his-viral-raiders-pre-game-suit-tailored-with-maxx-crosby/"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano del traje enorme de Mendoza con texto 'WAY TOO BIG 😭' y flecha al hombro",
+    "gancho": "Maxx Crosby roasted Mendoza's suit.",
+    "estructura": "1) Foto del traje y burla de Crosby (0-8 s). 2) Promesa del traje de Navidad (8-15 s). 3) Mendoza cuenta el arreglo (15-25 s). 4) Imagen del traje ya ajustado (25-30 s).",
+    "cierre": "Vuelve a la foto del traje grande con un 'Before / After', que enlaza con el gancho.",
+    "clips": "Sin clip de YouTube verificado; buscar entrevista de NBC (Crosby) y de Mendoza con los Raiders en 1080p+ antes de usarlo.",
+    "grafismos": "1) Comparativa 'Before / After' del traje en el segundo 5. 2) Cita de Crosby en el 10. 3) Contador de libras perdidas en el 20.",
+    "titulo_yt": "Maxx Crosby ROASTED Mendoza's suit 😭",
+    "descripcion": "Fernando Mendoza fixes his oversized suit after Maxx Crosby's joke 😂",
+    "hashtags": "#fernandomendoza #maxxcrosby #raiders #nfl #shorts",
+    "musica": "Catálogo del canal: tema ligero y divertido",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Sin clip localizado. La semana del partido varía entre fuentes (12 o 13); usar solo la fecha 29-nov.",
+    "analizado": "2026-12-11T12:00:00+00:00"
+  },
+  "5c5697b880": {
+    "titular": "Luka Doncic, baja ante Jazz por contusión en la pantorrilla derecha",
+    "formato": "noticia viral",
+    "resumen": "Los Lakers descartaron a Luka Doncic para el jueves ante los Jazz por una contusión en la pantorrilla derecha tras un rodillazo en el partido del domingo contra Oklahoma City. Es su tercera baja de la temporada. Redick dice que no lo ven grave. Los Lakers no juegan de nuevo hasta el lunes.",
+    "por_que": "Es una estrella con mucha búsqueda y la noticia es de esta semana, aunque hay poco material visual.",
+    "datos_clave": [
+      "Rodillazo en la pantorrilla derecha en el primer tiempo del partido vs OKC (Yahoo, Silver Screen & Roll)",
+      "Tercer partido perdido de la temporada (Silver Screen & Roll)",
+      "Redick: 'no lo consideramos grave' (ABC7)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/luka-don-calf-contusion-continues-020655262.html"
+      },
+      {
+        "n": "ABC7 Los Angeles",
+        "u": "https://abc7.com/post/lakers-rule-luka-doncic-jazz-due-calf-contusion/20139630/"
+      },
+      {
+        "n": "Silver Screen and Roll",
+        "u": "https://www.silverscreenandroll.com/lakers-injury-report/129899/lakers-injury-report-luka-doncic-calf-status-update-jazz-adou-thiero"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-25",
+    "fotograma1": "Luka cojeando saliendo de la pista con texto 'LUKA OUT vs JAZZ'",
+    "gancho": "Luka Doncic is OUT tonight.",
+    "estructura": "1) Jugada del golpe contra OKC (0-8 s). 2) Luka saliendo cojeando (8-14 s). 3) Frase de Redick (14-22 s). 4) Calendario hasta el lunes (22-25 s).",
+    "cierre": "Vuelve al plano de la pista con 'Back Monday?' sin afirmarlo; solo se sabe que no juegan hasta el lunes.",
+    "clips": "No se ha localizado clip de YouTube; buscar la jugada del rodillazo vs OKC en el canal oficial NBA y comprobar 1080p+.",
+    "grafismos": "1) Cartel 'OUT' con la lesión en el segundo 2. 2) Cita de Redick en el 14. 3) Calendario de los Lakers en el 20.",
+    "titulo_yt": "Luka Doncic OUT vs Jazz 💔",
+    "descripcion": "Luka Doncic sits with a calf contusion 🏀",
+    "hashtags": "#lukadoncic #lakers #nba #basketball #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🔴 publicar antes del siguiente partido de los Lakers (lunes)",
+    "avisos": "Tono sobrio. No dar fecha de regreso: no confirmada. Algunos medios la llaman 'preocupante', el equipo la minimiza.",
+    "analizado": "2026-12-11T12:00:00+00:00"
   }
 }
