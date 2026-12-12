@@ -4725,5 +4725,172 @@
     "caducidad": "🔴 publicar antes del siguiente partido de los Lakers (lunes)",
     "avisos": "Tono sobrio. No dar fecha de regreso: no confirmada. Algunos medios la llaman 'preocupante', el equipo la minimiza.",
     "analizado": "2026-12-11T12:00:00+00:00"
+  },
+  "4f6452abfb": {
+    "titular": "Keyonte George hunde a los Lakers con un triple ganador a 0,2 s del final",
+    "formato": "noticia viral",
+    "resumen": "El 10 de diciembre de 2026, los Jazz ganaron 120-119 a unos Lakers sin Luka Dončić gracias a un triple en step-back de Keyonte George con 0,2 segundos en el reloj, sobre Jake LaRavia. Los Lakers desperdiciaron una ventaja de seis puntos en los últimos 30 segundos. George acabó con 26 puntos y 13 asistencias, su récord personal.",
+    "por_que": "Un buzzer beater con colapso del rival y estrella ausente se entiende en 3 segundos y es justo el tipo de momento viral de la semana.",
+    "datos_clave": [
+      "Triple de 26 pies con 0,2 s restantes; 120-119 (Yahoo Sports, AP)",
+      "26 puntos, 13 asistencias (récord personal) (Yahoo Sports)",
+      "Segundo ganador de su carrera (Yahoo Sports)",
+      "Lakers fallaron 14 tiros libres (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/breaking-news/article/jazzs-keyonte-george-hits-game-winning-3-pointer-as-lakers-blow-6-point-lead-in-30-seconds-061438848.html"
+      },
+      {
+        "n": "Lakers Nation",
+        "u": "https://lakersnation.com/recap-keyonte-george-hits-game-winner-as-lakers-choke-game-away/"
+      },
+      {
+        "n": "Basketnews",
+        "u": "https://basketnews.com/news-261057-keyonte-george-game-winner-lakers-utah-jazz-teammate-praise.html"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Plano del balón en el aire con el reloj en 0.2 y texto enorme 'GAME WINNER 🤯' con marcador 120-119",
+    "gancho": "Lakers led by six with 30 seconds left… and lost.",
+    "estructura": "1) Reloj a 0.2 y el tiro (0-5 s). 2) Marcador y cuenta atrás de los últimos 30 s (5-15 s). 3) Reacción de George y del banquillo (15-22 s). 4) Línea de estadísticas (22-28 s).",
+    "cierre": "Vuelve al balón entrando con el reloj en 0.2, enlazando con el primer fotograma.",
+    "clips": "Sin enlace de YouTube verificado: buscar el clip en el canal oficial (NBA/ESPN/House of Highlights) y confirmar 1080p+ antes de editar.",
+    "grafismos": "1) Marcador con ventaja de 6 que se desploma en la cuenta atrás de 30 s. 2) Ficha de George: 26 pts / 13 ast (récord). 3) Contador de tiros libres fallados: 14. 4) Distancia del tiro: 26 pies.",
+    "titulo_yt": "Keyonte George STUNS the Lakers with a game-winner 😳",
+    "descripcion": "Keyonte George hits the step-back three to beat the Lakers 🤯",
+    "hashtags": "#keyontegeorge #jazz #nba #basketball #shorts",
+    "musica": "Tema de tensión/épico del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Fuentes difieren en el tiempo exacto (0,2 s según AP; otra dice 9,2 s): usar 0,2 s solo tras verlo en el vídeo. Sin clip 1080p verificado.",
+    "analizado": "2026-12-12T00:00:00Z"
+  },
+  "165ac3ccc7": {
+    "titular": "La NBA multa con 60.000 $ a Isaiah Stewart por lanzarse hacia el árbitro Tony Brothers",
+    "formato": "noticia viral",
+    "resumen": "La NBA multó el 10 de diciembre de 2026 con 60.000 dólares a Isaiah Stewart, de los Grizzlies, sin suspensión, por su conducta con el árbitro Tony Brothers en la semifinal de la Copa NBA ante los Spurs (109-91). Tras una flagrante sobre Stephon Castle, Stewart recibió una técnica, fue expulsado y se abalanzó hacia Brothers. Brothers dijo que hizo gestos y comentarios cuestionando la integridad del equipo arbitral.",
+    "por_que": "Pelea con un árbitro, expulsión y multa: drama puro con imagen clara y debate fácil en comentarios.",
+    "datos_clave": [
+      "Multa de 60.000 $, sin suspensión (Yahoo Sports, RealGM)",
+      "Sanción de James Jones, responsable de operaciones de baloncesto (Yahoo Sports)",
+      "Semifinal: Spurs 109-Grizzlies 91 (Yahoo Sports)",
+      "Expulsado con 3:15 por jugar (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/breaking-news/article/nba-fines-grizzlies-isaiah-stewart-60k-for-lunging-at-referee-during-nba-cup-semifinal-174646844.html"
+      },
+      {
+        "n": "RealGM",
+        "u": "https://basketball.realgm.com/wiretap/288688/Isaiah-Stewart-Avoids-Suspension-Fined-$60K-For-Lunging-At-Tony-Brothers"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25543236-isaiah-stewart-ejected-ref-tony-brothers-after-exchange-video-grizzlies-spurs-nba-cup-game"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Stewart yendo hacia Brothers, texto enorme '$60,000 FINE 💀'",
+    "gancho": "Isaiah Stewart just got fined $60,000 for this.",
+    "estructura": "1) Plano de la carga hacia Brothers (0-6 s). 2) Flagrante a Castle y técnica (6-14 s). 3) Explicación de Brothers (14-22 s). 4) Multa y sin suspensión (22-28 s).",
+    "cierre": "Vuelve al plano de la carga con el contador de 60.000 $.",
+    "clips": "Sin enlace de YouTube verificado: buscar el clip en el canal oficial (NBA/ESPN/House of Highlights) y confirmar 1080p+ antes de editar.",
+    "grafismos": "1) Contador de multa 60.000 $. 2) Marcador 109-91 y minuto 3:15. 3) Cita de Brothers sobre la 'integridad del equipo arbitral'. 4) Cronología flagrante-técnica-expulsión.",
+    "titulo_yt": "Isaiah Stewart FINED $60K for lunging at the ref 😳",
+    "descripcion": "Isaiah Stewart gets fined after the Tony Brothers blowup 💀",
+    "hashtags": "#isaiahstewart #grizzlies #nba #basketball #shorts",
+    "musica": "Tema agresivo/trap del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No afirmar que tocó al árbitro: las fuentes hablan de 'lunge'/'confront'. Un medio da mal la fecha del partido (8 dic es la correcta). Sin clip 1080p verificado.",
+    "analizado": "2026-12-12T00:00:00Z"
+  },
+  "9901fd9e6f": {
+    "titular": "Borregales clava un gol de campo de 60 yardas, el más largo en la historia de Gillette",
+    "formato": "INSANE",
+    "resumen": "El 10 de diciembre de 2026, en el Vikings 10-Patriots 9 de Thursday Night Football (Semana 14), el pateador Andy Borregales convirtió un gol de campo de 60 yardas al inicio del cuarto periodo. Es el más largo en un partido de temporada regular en el Gillette Stadium y su récord personal. Anotó los 9 puntos de New England en la derrota.",
+    "por_que": "Un récord con cifra clara, patada espectacular y final dramático por un punto, ideal para gráficos.",
+    "datos_clave": [
+      "60 yardas, Q4, 7-6 (Fox Sports)",
+      "Más largo en la historia de Gillette (Yahoo Sports); NESN lo matiza como regular season, igualando el de Gostkowski en pretemporada 2014",
+      "Récord anterior propio: 59 yardas (4 ene 2026 vs Dolphins) (Yahoo Sports)",
+      "Vikings ganaron 10-9 (Boston Globe)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/articles/patriots-loss-included-cool-history-100151663.html"
+      },
+      {
+        "n": "NESN",
+        "u": "https://nesn.com/new-england-patriots/news/andy-borregales-longest-field-goal-gillette-stadium-history/0c346f50d7674b7fc458b693"
+      },
+      {
+        "n": "NFL.com",
+        "u": "https://www.nfl.com/videos/can-t-miss-play-longest-field-goal-in-history-of-gillette-stadium-is-drilled-by-borregales-from-60-yards-out"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-30",
+    "fotograma1": "Plano de la patada en el aire con texto '60 YARDS 🎯' enorme",
+    "gancho": "This kick is the longest in Gillette Stadium history.",
+    "estructura": "1) La patada (0-6 s). 2) Contexto 7-6 en Q4 (6-14 s). 3) Récord anterior de 59 yardas (14-22 s). 4) Derrota 10-9 (22-28 s).",
+    "cierre": "Vuelve a la patada con el contador de 60 yardas.",
+    "clips": "Vídeo oficial NFL.com 'Can't-Miss Play' (https://www.nfl.com/videos/can-t-miss-play-longest-field-goal-in-history-of-gillette-stadium-is-drilled-by-borregales-from-60-yards-out); buscar subida equivalente en YouTube del canal NFL y confirmar 1080p+.",
+    "grafismos": "1) Contador de yardas hasta 60. 2) Comparativa 59 vs 60. 3) Marcador 10-9. 4) Ficha de Borregales.",
+    "titulo_yt": "Borregales hits a 60-yarder for the Patriots 🎯",
+    "descripcion": "Andy Borregales drills the longest kick in Gillette history 🎯",
+    "hashtags": "#andyborregales #patriots #nfl #football #shorts",
+    "musica": "Tema épico del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Decir 'más largo en temporada regular en Gillette': NESN indica que iguala el de 60 yardas de Gostkowski en pretemporada 2014.",
+    "analizado": "2026-12-12T00:00:00Z"
+  },
+  "d6eaa3dc71": {
+    "titular": "Lendeborg a Santa: «Cuatro Steph Currys más» para los Warriors",
+    "formato": "gracioso",
+    "resumen": "El novato de los Warriors Yaxel Lendeborg pidió a Santa Claus, interpretado por Larry Beil de ABC7, «unos cuatro Steph Currys más». Santa respondió que eso podía estar «más allá de las capacidades de Santa» y pidió él un Rolls-Royce y un jet privado. El vídeo se volvió viral tras volver Curry de una lesión de oblicuo, con Golden State 3-7 durante su ausencia.",
+    "por_que": "Humor con remate y la estrella como protagonista indirecto: se entiende en 10 segundos.",
+    "datos_clave": [
+      "Cita: «If we could get about four more Steph Currys, that would be great» (NBC Bay Area, Yahoo)",
+      "Curry volvió tras lesión de oblicuo derecho (Yahoo Sports)",
+      "Warriors 3-7 sin Curry; 12-10 (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-hilarious-150557347.html"
+      },
+      {
+        "n": "NBC Bay Area",
+        "u": "https://www.nbcbayarea.com/nba/golden-state-warriors/steph-curry-yaxel-lendeborg-christmas/4189778/"
+      },
+      {
+        "n": "Golden State of Mind",
+        "u": "https://www.goldenstateofmind.com/warriors-news/113969/yaxel-lendeborg-has-big-ask-for-santa-claus"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Lendeborg sentado en el regazo de Santa, texto enorme '4 MORE STEPH CURRYS 😭'",
+    "gancho": "If we could get about four more Steph Currys, that would be great.",
+    "estructura": "1) La petición (0-8 s). 2) Respuesta de Santa (8-16 s). 3) Contexto 3-7 sin Curry (16-24 s). 4) Regreso de Curry (24-30 s).",
+    "cierre": "Termina con Santa pidiendo el Rolls-Royce y vuelve a la petición inicial.",
+    "clips": "Origen: publicación de ABC7 Bay Area (Larry Beil); Sin enlace de YouTube verificado: buscar el clip en el canal oficial (NBA/ESPN/House of Highlights) y confirmar 1080p+ antes de editar.",
+    "grafismos": "1) Cita en pantalla. 2) Contador 3-7 sin Curry. 3) Ficha de Lendeborg (novato, 6'9\"). 4) Lista de Santa: Rolls-Royce y jet.",
+    "titulo_yt": "Lendeborg asked Santa for 4 more Steph Currys 😭",
+    "descripcion": "Yaxel Lendeborg's Christmas wish for the Warriors 🎅😭",
+    "hashtags": "#yaxellendeborg #warriors #stephcurry #nba #shorts",
+    "musica": "Tema ligero/festivo del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Las fuentes discrepan sobre el lugar (Thrive City vs colegio Mission Bay). No mencionarlo. Copyright de ABC7: revisar licencia.",
+    "analizado": "2026-12-12T00:00:00Z"
   }
 }
