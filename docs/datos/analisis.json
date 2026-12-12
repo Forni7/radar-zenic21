@@ -4892,5 +4892,51 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "Las fuentes discrepan sobre el lugar (Thrive City vs colegio Mission Bay). No mencionarlo. Copyright de ABC7: revisar licencia.",
     "analizado": "2026-12-12T00:00:00Z"
+  },
+  "4cd24a2190": {
+    "titular": "Los Celtics ganan la primera NBA Cup al frenar a Wembanyama (94-84)",
+    "formato": "INSANE",
+    "resumen": "El 11 de diciembre de 2026, en el Hinkle Fieldhouse de Indianápolis, los Celtics derrotaron 94-84 a los Spurs y ganaron su primera NBA Cup. Paul George lideró a Boston con 22 puntos y Jayson Tatum fue nombrado MVP del torneo. Victor Wembanyama anotó 30 puntos, pero San Antonio perdió su segunda final consecutiva. Boston ganó pese a acertar solo en torno al 34,7 % de sus tiros, gracias a su defensa.",
+    "por_que": "Final con Wemby, Tatum y la sede histórica de Hinkle: es noticia fresca, se entiende en una frase y tiene un contraste claro (defensa vs. estrella).",
+    "datos_clave": [
+      "Marcador final 94-84, Celtics sobre Spurs, 11-dic-2026 en Hinkle Fieldhouse (Eastern Herald, Stadium Rant, SI)",
+      "Paul George 22 puntos; Wembanyama 30 puntos (resumen de Eastern Herald/ClutchPoints)",
+      "Jayson Tatum, MVP del torneo (Yahoo Sports, Eastern Herald)",
+      "Primera NBA Cup de los Celtics; segunda final perdida seguida por los Spurs (Stadium Rant; los Spurs perdieron la de 2025 ante los Knicks, 124-113, NBC News)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Sports Illustrated",
+        "u": "https://www.si.com/nba/live-nba-cup-updates-hinkle-fieldhouse-celtics-spurs"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/celtics-down-spurs-win-nba-035259253.html"
+      },
+      {
+        "n": "ClutchPoints",
+        "u": "https://clutchpoints.com/nba/boston-celtics/paul-george-3-top-stars-celtics-nba-cup-win-spurs"
+      },
+      {
+        "n": "Stadium Rant",
+        "u": "https://www.stadiumrant.com/celtics-beat-spurs-to-win-2026-nba-cup-final/"
+      }
+    ],
+    "potencial": 6,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Wembanyama mirando el marcador 94-84 con texto enorme 'STOPPED AGAIN 💀' y contador '30 PTS... still lost'",
+    "gancho": "Wemby dropped 30 and still lost the Cup.",
+    "estructura": "1) Jugada de Wemby anotando (0-6 s). 2) Defensa de Boston y marcador 94-84 (6-14 s). 3) Paul George y Tatum con el trofeo MVP (14-24 s). 4) Vuelta al plano de Wemby con el 30 sobre el marcador. Segundos exactos: pendientes de ver los vídeos.",
+    "cierre": "Vuelve al plano inicial de Wemby con el contador de 30 puntos y la palabra 'again', que enlaza con el gancho.",
+    "clips": "PENDIENTE: no se han podido verificar enlaces de YouTube en 1080p+ (sesión sin acceso a YouTube). Buscar el resumen oficial NBA ('The Moment Celtics Won the 2026 NBA Cup Finals') y el de ESPN/SportsCenter citados por el radar, y comprobar la resolución.",
+    "grafismos": "1) Marcador 94-84 al inicio. 2) Ficha de Wembanyama: 30 pts. 3) Ficha de Paul George: 22 pts. 4) Cronología: Spurs perdieron la final de 2025 (Knicks) y la de 2026.",
+    "titulo_yt": "Wemby scored 30 and STILL lost the NBA Cup 😳",
+    "descripcion": "Celtics beat Wembanyama's Spurs 94-84 to win the NBA Cup 🏆",
+    "hashtags": "#wembanyama #celtics #nba #basketball #shorts",
+    "musica": "Cinderella de Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No afirmar que Hugo González es el primer español campeón de la Copa ni citar su papel: la prensa española lo dice pero no se pudo contrastar con medios de EE. UU. Sin clips confirmados: potencial limitado hasta comprobar calidad. Copyright NBA: usar fragmentos cortos.",
+    "analizado": "2026-12-12T18:45:00Z"
   }
 }
