@@ -4938,5 +4938,210 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "No afirmar que Hugo González es el primer español campeón de la Copa ni citar su papel: la prensa española lo dice pero no se pudo contrastar con medios de EE. UU. Sin clips confirmados: potencial limitado hasta comprobar calidad. Copyright NBA: usar fragmentos cortos.",
     "analizado": "2026-12-12T18:45:00Z"
+  },
+  "720346b70f": {
+    "titular": "Tatum y Ron Harper Jr. bailan el «He wanna pay full price» tras ganar la Copa NBA",
+    "formato": "gracioso",
+    "resumen": "Tras ganar la Copa NBA (Celtics 94-84 Spurs, 11-dic-2026, Indianápolis), Tatum, MVP del torneo, repitió sobre el podio la frase «He wanna pay full price», del sketch «Bubu Mobile» de Druski en SNL (7-nov). Yahoo y ClutchPoints lo atribuyen a Tatum y Ron Harper Jr.; otra fuente cita a Mike Conley, así que la alineación exacta no está clara.",
+    "por_que": "Mezcla de celebración de título, meme de SNL y Tatum soltándose: se entiende en 3 segundos y tiene remate.",
+    "datos_clave": [
+      "Celtics 94-84 Spurs en la final de la Copa NBA (Yahoo, NBA.com, NBC Sports)",
+      "Tatum, MVP con 17 de 20 votos de medios (Yahoo); 14 pts y 18 reb en la final",
+      "El gag viene del sketch «Bubu Mobile» de Druski en SNL (Yahoo/ClutchPoints)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/celtics-stars-jayson-tatum-ron-065051789.html"
+      },
+      {
+        "n": "ClutchPoints",
+        "u": "https://clutchpoints.com/nba/celtics-news-jayson-tatum-ron-harper-jr-hit-druski-snl-celly-winning-nba-cup"
+      },
+      {
+        "n": "NBC Sports",
+        "u": "https://www.nbcsports.com/nba/news/celtics-take-nba-cup-championship-with-paul-george-outdueling-spurs-wembanyama-down-stretch"
+      }
+    ],
+    "potencial": 7,
+    "fotograma1": "Tatum en el podio con la toalla gritando la frase; texto grande «HE WANNA PAY FULL PRICE 😭» y el MVP debajo.",
+    "gancho": "He wanna pay full price!",
+    "estructura": "1) Tatum gritando la frase en el podio (0-3 s). 2) Corte al sketch original de SNL, solo 4-5 s. 3) Final de la Copa y trofeo con el marcador 94-84. 4) Tatum MVP con sus números. 5) Vuelta a la frase.",
+    "cierre": "Se cierra otra vez con Tatum repitiendo la frase, igual que en el primer segundo, para provocar el bucle.",
+    "clips": "Solo hay Shorts verticales (https://www.youtube.com/shorts/W2aQO_ApC2A y https://www.youtube.com/shorts/1xVVRURZ3GU), que no valen por calidad. Falta un clip 1080p de la retransmisión o la rueda de prensa de la Copa NBA; hay que buscarlo y no está verificado.",
+    "grafismos": "1) Ficha de Tatum MVP con 14 pts, 18 reb y 17/20 votos al empezar la celebración. 2) Cartela «SNL · Bubu Mobile» sobre el sketch. 3) Marcador 94-84 en la secuencia del trofeo.",
+    "titulo_yt": "Tatum did Druski's SNL line after winning the NBA Cup 😭",
+    "descripcion": "Jayson Tatum and the Celtics celebrate the NBA Cup with a viral SNL bit 😭🏆",
+    "hashtags": "#tatum #celtics #nba #basketball #shorts",
+    "musica": "Algo ligero del catálogo del canal; no Cinderella, que es para los emocionales.",
+    "caducidad": "🔴 publicar antes del 15-dic-2026 (el meme caduca rápido)",
+    "avisos": "No afirmar quién más baila: las fuentes discrepan (Harper Jr. vs. Conley). El audio de SNL y el de la NBA pueden dar copyright. Falta clip en 1080p.",
+    "analizado": "2026-12-13T07:50:00Z",
+    "duracion": "20-40"
+  },
+  "c72058c636": {
+    "titular": "Nabers niega haberse burlado de JJ McCarthy: «Yo sé lo que pasó»",
+    "formato": "noticia viral",
+    "resumen": "Las cámaras de Fox captaron a Malik Nabers en el banquillo de los Giants durante la derrota 33-23 ante los 49ers. Parecía imitar a McCarthy tras una cuarta oportunidad fallida. Nabers lo niega: dice que hablaba con la gente de su alrededor sobre las terceras oportunidades y que las cámaras montan su propia narrativa. McCarthy dijo que solo quiere el balón, y Harbaugh calificó el momento de «meaningless».",
+    "por_que": "Polémica de vestuario con un receptor estrella y su QB, con vídeo viral y dos versiones enfrentadas; invita a opinar.",
+    "datos_clave": [
+      "Derrota de los Giants 33-23 ante los 49ers (Yahoo, ESPN)",
+      "McCarthy: «Just get him the ball as many times as possible» (Yahoo)",
+      "Harbaugh lo llamó «meaningless»; cenaron juntos esa semana (ESPN)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday"
+      },
+      {
+        "n": "NBC Sports",
+        "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-downplay-sideline-interaction-between-malik-nabers-j-j-mccarthy"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nfl/article/giants-wr-malik-nabers-insists-sideline-tirade-captured-on-camera-was-not-directed-at-qb-jj-mccarthy-012228458.html"
+      }
+    ],
+    "potencial": 5,
+    "fotograma1": "Plano de Nabers en el banquillo en el momento del gesto, con el texto «DID NABERS MOCK HIS QB? 👀».",
+    "gancho": "The cameras can stay off me.",
+    "estructura": "1) Plano de Fox con el gesto (0-4 s). 2) Marcador y contexto de la derrota. 3) Nabers negándolo en rueda de prensa. 4) McCarthy y Harbaugh quitándole hierro. 5) Pregunta final.",
+    "cierre": "Se vuelve al plano del banquillo con la pregunta del primer fotograma.",
+    "clips": "Sin clip de YouTube verificado en 1080p. Hay que buscar la rueda de prensa de Nabers y la de McCarthy en los canales de los Giants o de la NFL.",
+    "grafismos": "1) Cara a cara Nabers/McCarthy con sus cifras de la temporada, si se verifican. 2) Cita de Nabers en pantalla. 3) Marcador 33-23.",
+    "titulo_yt": "Malik Nabers responds to the JJ McCarthy sideline clip 👀",
+    "descripcion": "Malik Nabers says the cameras got it wrong 👀",
+    "hashtags": "#malikNabers #giants #nfl #football #shorts",
+    "musica": "Algo tenso del catálogo del canal.",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No afirmar que se burló: él lo niega y los medios dicen «appeared to». Ojo con el copyright del vídeo de Fox. No se ha encontrado clip 1080p.",
+    "analizado": "2026-12-13T07:50:00Z",
+    "duracion": "20-40"
+  },
+  "ab6e2428c6": {
+    "titular": "La NBA admite que los árbitros se dejaron una violación clave en la derrota de los Lakers",
+    "formato": "noticia viral",
+    "resumen": "El informe L2M de la NBA reconoce que debió pitarse retraso de juego a Nurkic en la derrota de los Lakers 120-119 ante los Jazz. Nurkic tocó el balón antes de que Thybulle lo sacara. Keyonte George metió después un triple en step-back a 0,2 s para ganar. Los Lakers jugaban sin Luka. El jefe de árbitros, Bill Kennedy, dijo que no lo vieron en directo.",
+    "por_que": "Final de infarto, remontada de 18 puntos y la liga admitiendo el error: justo lo que se comparte con rabia o con risa.",
+    "datos_clave": [
+      "Lakers 119, Jazz 120 (Yahoo, Bleacher Report)",
+      "George, triple de 26 pies con 0,2 s; remontada desde -18 (Yahoo)",
+      "L2M: delay of game incorrectamente no pitado a Nurkic; el minuto es 8,9 s en el informe, y otros medios dan 6,8 s (Yahoo)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/nba-says-refs-missed-key-005452920.html"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25544196-nbas-l2m-report-reveals-missed-call-lakers-narrow-loss-vs-jazz-luka-doncic-sidelined"
+      },
+      {
+        "n": "Yahoo Sports (partido)",
+        "u": "https://sports.yahoo.com/nba/articles/luka-less-lakers-stunned-jazz-162544816.html"
+      }
+    ],
+    "potencial": 6,
+    "fotograma1": "La jugada de Nurkic desviando el saque con texto grande «NBA ADMITS THE REFS MISSED THIS 😳».",
+    "gancho": "Who cares?",
+    "estructura": "1) Jugada del saque con Thybulle y Nurkic (0-5 s). 2) Informe L2M en pantalla. 3) Triple de George. 4) Respuesta de Redick y de Kennedy. 5) Cierre con la jugada otra vez.",
+    "cierre": "Se repite la jugada al final con el marcador 120-119 sobreimpreso.",
+    "clips": "Sin clip de YouTube verificado en 1080p. Buscar el resumen oficial de la NBA o de los Lakers, minutos finales del partido, y la rueda de prensa de Redick.",
+    "grafismos": "1) Reloj en cuenta atrás con 8,9 s. 2) Recuadro del informe L2M. 3) Marcador final 120-119.",
+    "titulo_yt": "NBA ADMITS refs missed this call in Lakers vs Jazz 😳",
+    "descripcion": "Nurkic, Thybulle and Keyonte George in a wild Lakers-Jazz finish 😳",
+    "hashtags": "#lakers #jazz #nba #basketball #shorts",
+    "musica": "Algo de tensión del catálogo del canal.",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No decir que el resultado cambia: la liga solo admite el error. Hay que fijar el minuto del informe (8,9 s o 6,8 s) antes de ponerlo en un gráfico. Falta clip 1080p.",
+    "analizado": "2026-12-13T07:50:00Z",
+    "duracion": "20-40"
+  },
+  "92604113c4": {
+    "titular": "Rashee Rice explica por qué se declaró en bancarrota",
+    "formato": "noticia viral",
+    "resumen": "El 11-dic-2026, en una audiencia por Zoom, Rashee Rice dijo que está demandado por mucho dinero que no podrá pagar. Presentó el Capítulo 7 el 4 de noviembre en Texas, con más de 3,45 millones en deudas, y más de 2,1 millones ligados a casos civiles de su accidente de 2024 en Dallas. Dijo que no ha hablado con los Chiefs de su contrato, que acaba en marzo. La audiencia seguirá en enero.",
+    "por_que": "Un receptor estrella del campeón en bancarrota choca y cuenta con cifras claras, aunque el tema es serio.",
+    "datos_clave": [
+      "Capítulo 7 el 4-nov, deudas de más de 3,45 M$, más de 2,1 M$ en casos civiles (ESPN, Yahoo)",
+      "Acuerdo de 1 M$ más intereses: ha pagado 45.000 $ (ESPN)",
+      "Contrato con los Chiefs hasta marzo; sin conversaciones personales (ESPN)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing"
+      },
+      {
+        "n": "NBC Sports",
+        "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rashee-rice-explains-decision-to-file-for-bankruptcy"
+      },
+      {
+        "n": "TSN",
+        "u": "https://www.tsn.ca/nfl/article/chiefs-star-wr-rice-wont-be-able-to-afford-to-pay-debts-from-lawsuits-n1-50754040/"
+      }
+    ],
+    "potencial": 4,
+    "fotograma1": "Foto de Rice con el contador «$3.45M IN DEBT» en grande.",
+    "gancho": "I have to figure out a way to take care of my kids.",
+    "estructura": "1) Cifra de deuda (0-3 s). 2) Contexto del accidente de 2024, con tono sobrio. 3) La declaración de Rice. 4) Su contrato y las fechas. 5) Cierre con la cifra.",
+    "cierre": "Se vuelve a la cifra del primer fotograma.",
+    "clips": "No hay vídeo de la audiencia (fue por Zoom). Hay que buscar clips de YouTube de Rice en Chiefs en 1080p; no hay ninguno verificado.",
+    "grafismos": "1) Contador de deuda 3,45 M$. 2) Cronología accidente-suspensión-bancarrota-audiencia. 3) Cita de Rice.",
+    "titulo_yt": "Rashee Rice explains why he filed for bankruptcy",
+    "descripcion": "Rashee Rice speaks on his bankruptcy filing 🏈",
+    "hashtags": "#rasheerice #chiefs #nfl #football #shorts",
+    "musica": "Cinderella de Mac Miller.",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Tema legal serio: tono sobrio, sin bromas. No poner el valor del anillo: Rice lo tasó él mismo. No hay clip utilizable.",
+    "analizado": "2026-12-13T07:50:00Z",
+    "duracion": "20-40"
+  },
+  "5be12c5f56": {
+    "titular": "Kyrie Irving se fractura el pulgar izquierdo y jugará con férula",
+    "formato": "noticia viral",
+    "resumen": "Kyrie se fracturó el pulgar izquierdo en la victoria de los Mavericks 129-95 ante Portland el 10-dic. Dusty May anunció el sábado que no necesita cirugía, que es dudoso día a día y que jugará con férula. Es su mano no dominante y ya entrenó con ella. May no confirmó si jugará contra Milwaukee el lunes.",
+    "por_que": "Lesión de una estrella con una decisión de «aguantar con férula»; es informativa pero poco visual.",
+    "datos_clave": [
+      "Fractura del pulgar izquierdo en el 129-95 ante Portland, 10-dic (Yahoo, RealGM)",
+      "Sin cirugía, día a día, con férula (Yahoo)",
+      "Es su mano no dominante; sin confirmar el partido del lunes (Yahoo)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/mavericks-kyrie-irving-plans-play-193257043.html"
+      },
+      {
+        "n": "RealGM",
+        "u": "https://basketball.realgm.com/wiretap/288794/Kyrie-Irving-To-Play-Through-Fractured-Left-Thumb"
+      },
+      {
+        "n": "Dallas News",
+        "u": "https://www.dallasnews.com/sports/mavericks/article/kyrie-irving-thumb-fracture-mavericks-dusty-may-22577863.php"
+      }
+    ],
+    "potencial": 4,
+    "fotograma1": "Kyrie con la mano vendada y el texto «KYRIE FRACTURED HIS THUMB 😳».",
+    "gancho": "He's going to play through it.",
+    "estructura": "1) Titular con la lesión. 2) La jugada de la lesión, si se encuentra. 3) Anuncio de Dusty May. 4) Su regreso tras el ACL. 5) El partido del lunes.",
+    "cierre": "Pregunta sobre si jugará el lunes.",
+    "clips": "Sin clip de YouTube verificado en 1080p. Buscar la rueda de prensa de Dusty May y la jugada ante Portland.",
+    "grafismos": "1) Ficha de Kyrie con la lesión. 2) Cronología de la lesión y del ACL. 3) Fecha del partido contra Milwaukee.",
+    "titulo_yt": "Kyrie Irving fractured his thumb but plans to play 😳",
+    "descripcion": "Kyrie Irving will play through a fractured thumb with a splint 🏀",
+    "hashtags": "#kyrieirving #mavericks #nba #basketball #shorts",
+    "musica": "Cinderella de Mac Miller.",
+    "caducidad": "🔴 publicar antes del partido del lunes 14-dic-2026",
+    "avisos": "Tono sobrio. No afirmar que jugará el lunes: no está confirmado. Falta clip en 1080p.",
+    "analizado": "2026-12-13T07:50:00Z",
+    "duracion": "20-40"
   }
 }
