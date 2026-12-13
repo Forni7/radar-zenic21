@@ -5143,5 +5143,162 @@
     "avisos": "Tono sobrio. No afirmar que jugará el lunes: no está confirmado. Falta clip en 1080p.",
     "analizado": "2026-12-13T07:50:00Z",
     "duracion": "20-40"
+  },
+  "6f8cf96db4": {
+    "titular": "Tatum, MVP de la NBA Cup con Boston: «Aún no estoy del todo» tras la rotura de Aquiles",
+    "formato": "superación",
+    "resumen": "El 11 de diciembre de 2026, en Indianápolis, los Celtics ganaron su primera NBA Cup al derrotar 94-84 a los Spurs de Wembanyama. Jayson Tatum fue nombrado MVP pese a anotar 14 puntos (5 de 21) con 18 rebotes y 7 asistencias. Después admitió que aún no está del todo recuperado de la lesión de Aquiles de 2025 y que lo mental es ahora el mayor obstáculo. Lo llamó un «momento de círculo completo» porque rehabilitó en el mismo Hinkle Fieldhouse un año antes.",
+    "por_que": "Una estrella que vuelve de una lesión grave y gana un trofeo en el mismo pabellón donde rehabilitó es una historia de superación fácil de entender en 30 s, con Wembanyama de rival.",
+    "datos_clave": [
+      "Celtics 94-84 Spurs en la final de la NBA Cup, 11-dic-2026, Hinkle Fieldhouse (Yahoo Sports, CBS Sports, NBA.com)",
+      "Tatum: 14 pts (5/21), 18 reb, 7 ast y MVP; Paul George 22 pts (Yahoo/ESPN)",
+      "Wembanyama: 30 pts y 14 reb en la derrota (resúmenes de Yahoo/CBS)",
+      "Tatum: la parte mental de la recuperación del Aquiles es el mayor obstáculo (ESPN/Yahoo)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "NBA.com",
+        "u": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/live/spurs-celtics-score-live-updates-2026-nba-cup-championship-victor-wembanyama-jayson-tatum-000745756.html"
+      },
+      {
+        "n": "ESPN",
+        "u": "https://espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nba/news/nba-cup-final-spurs-celtics/live/"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "25-35",
+    "fotograma1": "Tatum con el trofeo de MVP en plano cerrado y texto enorme 'MVP… on 5/21 shooting 😳' con su línea de estadísticas",
+    "gancho": "I'm not quite there yet.",
+    "estructura": "1) Frase de Tatum de la rueda de prensa (0-5 s). 2) Jugadas de la final y entrega del MVP (5-14 s). 3) Su explicación sobre lo mental de la lesión (14-24 s). 4) Imágenes del 'círculo completo' en Hinkle (24-32 s).",
+    "cierre": "Vuelve a la frase 'not quite there' con el contador 'NBA Cup MVP', para que el final enlace con el gancho.",
+    "clips": "Pendiente: rueda de prensa de Tatum y highlights de la final en el canal oficial de la NBA y NBA on ESPN (YouTube). Sin enlace comprobado en 1080p+.",
+    "grafismos": "1) Ficha de Tatum con 14 pts/18 reb/7 ast en el segundo 2. 2) Marcador 94-84 con escudos. 3) Cronología Aquiles 2025 → MVP 2026. 4) Cita en pantalla en inglés al final.",
+    "titulo_yt": "Tatum won MVP… but admits he's NOT back yet 😳",
+    "descripcion": "Jayson Tatum opens up after winning NBA Cup MVP with the Celtics 💚🏆",
+    "hashtags": "#jaysontatum #celtics #nba #basketball #shorts",
+    "musica": "Cinderella – Mac Miller",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Clips: no he podido comprobar la resolución de ningún vídeo de YouTube desde el entorno; buscar el enlace concreto en 1080p+ antes de editar. Tono sobrio: es una lesión grave. No dar plazos de recuperación que no dijo él. Evitar decir que 'jugó mal' sin contexto: ganó MVP.",
+    "analizado": "2026-12-13T18:50:00Z"
+  },
+  "658e099aef": {
+    "titular": "Shaq anuncia en broma que deja a los Cowboys por los Raiders en la inauguración de su complejo",
+    "formato": "gracioso",
+    "resumen": "El 11 de diciembre de 2026, Shaquille O'Neal inauguró en el este de Las Vegas su complejo juvenil de 24 millones de dólares. Allí dijo que ahora es aficionado de los Raiders, en tono de broma, y lo atribuyó a su relación con el dueño, Mark Davis. Los Raiders financian un campo de 54.000 pies cuadrados dentro del proyecto. Es lifelong fan de los Cowboys.",
+    "por_que": "Shaq renegando de su equipo de toda la vida es un remate gracioso y se entiende sin contexto; encaja con el estilo de historias de Shaq que mejor funcionan.",
+    "datos_clave": [
+      "Complejo juvenil de 24 M$ en el este de Las Vegas, inaugurado el 11-dic-2026 (Las Vegas Review-Journal)",
+      "Los Raiders financian un campo de 54.000 pies cuadrados (Review-Journal/SI)",
+      "Shaq dijo ser ahora fan de los Raiders en tono ligero; no hay cambio formal (SI, Yahoo)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "Las Vegas Review-Journal",
+        "u": "https://www.reviewjournal.com/local/east-valley/return-the-favor-shaq-opens-24m-youth-complex-in-east-las-vegas-3925983/"
+      },
+      {
+        "n": "Sports Illustrated",
+        "u": "https://www.si.com/nfl/cowboys/onsi/shaq-publicly-gives-up-lifelong-dallas-cowboys-fandom-kids"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Shaq hablando al micrófono con texto enorme 'SHAQ QUITS THE COWBOYS 💀'",
+    "gancho": "I'm a Raider now.",
+    "estructura": "1) Frase de Shaq (0-4 s). 2) Contexto: lifelong Cowboys fan (4-12 s). 3) La inauguración y la cifra de 24 M$ (12-22 s). 4) Remate y reacciones (22-30 s).",
+    "cierre": "Termina con la misma frase de Shaq sobre una imagen de camiseta de los Cowboys, para que se vuelva a ver.",
+    "clips": "Pendiente: vídeo del acto en canales de los Raiders/KTNV/Review-Journal en YouTube y entrevistas de Shaq. Sin enlace comprobado en 1080p+.",
+    "grafismos": "1) Ficha Shaq: Cowboys → Raiders. 2) Contador 24 M$ en el segundo 12. 3) Cita en pantalla. 4) Mapa de Las Vegas con el complejo.",
+    "titulo_yt": "Shaq just DITCHED the Cowboys 💀",
+    "descripcion": "Shaquille O'Neal says he's a Raiders fan now 😭🔥",
+    "hashtags": "#shaq #raiders #cowboys #nfl #shorts",
+    "musica": "Tema ligero/humor del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Clips: no he podido comprobar la resolución de ningún vídeo de YouTube desde el entorno; buscar el enlace concreto en 1080p+ antes de editar. Fue una declaración en broma: no decir que ha cortado oficialmente con los Cowboys. Titulares de otros medios exageran ('cuts ties').",
+    "analizado": "2026-12-13T18:50:00Z"
+  },
+  "28c7ca7753": {
+    "titular": "Adelman, entrenador de los Nuggets, expulsado en Utah y Denver gana igualmente 137-123",
+    "formato": "noticia viral",
+    "resumen": "El 12 de diciembre de 2026, en Salt Lake City, DeMar DeRozan recibió una técnica por lanzar el balón contra el soporte tras una canasta que daba a Denver el 47-39. En el tiempo muerto siguiente, David Adelman recibió dos técnicas y fue expulsado, y Aaron Gordon otra. Los Nuggets ganaron 137-123 con 31 puntos de Jamal Murray.",
+    "por_que": "Expulsión con remontada de equipo y Jokic de fondo; se cuenta rápido, pero sin una jugada espectacular que ver.",
+    "datos_clave": [
+      "Nuggets 137-123 Jazz, 12-dic-2026 (ESPN, AP)",
+      "Murray 31 pts con cinco triples; Jokic 19 pts y 10 ast (AP)",
+      "Denver 13-10; Utah 7-19 (AP)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nba/recap/_/gameId/401910096"
+      },
+      {
+        "n": "AP (WRAL)",
+        "u": "https://www.wral.com/news/ap/57e95-murray-scores-31-points-and-nuggets-race-past-jazz-after-adelmans-ejection/"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-30",
+    "fotograma1": "Adelman señalando a un árbitro con texto 'COACH EJECTED 😳'",
+    "gancho": "The coach got tossed… and Denver still won by 14.",
+    "estructura": "1) Plano de la expulsión (0-6 s). 2) La técnica de DeRozan (6-12 s). 3) Resultado y Murray (12-25 s).",
+    "cierre": "Vuelve al plano de la expulsión con el marcador final 137-123.",
+    "clips": "Pendiente: highlights de Nuggets-Jazz en NBA/House of Highlights (YouTube). Sin enlace comprobado en 1080p+.",
+    "grafismos": "1) Contador de técnicas. 2) Marcador final. 3) Ficha de Murray 31 pts.",
+    "titulo_yt": "Adelman got EJECTED and Denver still won 😳",
+    "descripcion": "Nuggets coach David Adelman gets ejected in Utah 😳🏀",
+    "hashtags": "#davidadelman #nuggets #nba #basketball #shorts",
+    "musica": "Tema agresivo/trap del catálogo del canal",
+    "caducidad": "🔴 publicar antes del 15 de diciembre",
+    "avisos": "Clips: no he podido comprobar la resolución de ningún vídeo de YouTube desde el entorno; buscar el enlace concreto en 1080p+ antes de editar. Las fuentes difieren ligeramente en la secuencia exacta de técnicas; no precisar el minuto. No confundir con la expulsión de dic-2025 contra Houston. Posible multa de la NBA aún no anunciada.",
+    "analizado": "2026-12-13T18:50:00Z"
+  },
+  "d148015166": {
+    "titular": "Sophie Cunningham aclara la foto viral con Brock Bowers y su prometida",
+    "formato": "noticia viral",
+    "resumen": "Una foto de Sophie Cunningham con Brock Bowers en Las Vegas se hizo viral y generó rumores. Cunningham explicó en su podcast 'No Hesitation' que el chef del restaurante les presentó y que Bowers estaba con su prometida, Cameron Newell. Bowers dijo que era una cena en pareja y que ella «estaba allí». Newell dio like a la publicación de Instagram.",
+    "por_que": "Cotilleo viral con una jugadora de la WNBA y una estrella de la NFL, pero es tema personal y difícil de ilustrar.",
+    "datos_clave": [
+      "Encuentro casual presentado por el chef del restaurante (Cunningham, vía Yahoo)",
+      "Bowers estaba de cita con su prometida Cameron Newell (SI)",
+      "Bowers pidió matrimonio en julio (Yahoo)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo",
+        "u": "https://www.yahoo.com/entertainment/celebrity/articles/sophie-cunningham-clarifies-viral-photo-072502805.html"
+      },
+      {
+        "n": "Sports Illustrated",
+        "u": "https://www.si.com/onsi/athlete-lifestyle/brock-bowers-sets-record-straight-on-viral-sophie-cunningham-photo"
+      }
+    ],
+    "potencial": 4,
+    "duracion": "20-30",
+    "fotograma1": "La foto viral con texto 'THE TRUTH ABOUT THE PHOTO 👀'",
+    "gancho": "I am not a homewrecker.",
+    "estructura": "1) La foto (0-5 s). 2) Su explicación (5-15 s). 3) Respuesta de Bowers (15-24 s).",
+    "cierre": "Vuelve a la foto con el veredicto 'just a meeting'.",
+    "clips": "Pendiente: episodio de 'No Hesitation' en YouTube y declaraciones de Bowers. Sin enlace comprobado en 1080p+.",
+    "grafismos": "1) Cita en pantalla. 2) Cronología de la foto y las respuestas.",
+    "titulo_yt": "Sophie Cunningham sets the record straight on Bowers photo 👀",
+    "descripcion": "Sophie Cunningham clears up the viral Brock Bowers photo 👀",
+    "hashtags": "#sophiecunningham #brockbowers #raiders #nfl #shorts",
+    "musica": "Tema ligero del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Clips: no he podido comprobar la resolución de ningún vídeo de YouTube desde el entorno; buscar el enlace concreto en 1080p+ antes de editar. Tema de vida privada: no insinuar nada; limitarse a lo dicho por ambos. Algunos medios discrepan en si la foto fue en la cocina o en la mesa.",
+    "analizado": "2026-12-13T18:50:00Z"
   }
 }
