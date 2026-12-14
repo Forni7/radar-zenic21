@@ -5300,5 +5300,177 @@
     "caducidad": "🟡 publicar esta semana",
     "avisos": "Clips: no he podido comprobar la resolución de ningún vídeo de YouTube desde el entorno; buscar el enlace concreto en 1080p+ antes de editar. Tema de vida privada: no insinuar nada; limitarse a lo dicho por ambos. Algunos medios discrepan en si la foto fue en la cocina o en la mesa.",
     "analizado": "2026-12-13T18:50:00Z"
+  },
+  "c060249a54": {
+    "titular": "Chuck Clark (Lions), expulsado por pegar a JC Latham y volver al campo",
+    "formato": "noticia viral",
+    "resumen": "El 13 de diciembre de 2026, en el Lions-Titans (31-24), el safety Chuck Clark fue expulsado en el segundo cuarto tras golpear a JC Latham, de los Titans, cuando este tenía el casco quitado. Ambos recibieron falta por conducta antideportiva, pero solo Clark fue expulsado. Después intentó volver al campo y los Lions fueron sancionados con 15 yardas más. A la hora de escribir esto, la NFL no ha anunciado multa ni sanción.",
+    "por_que": "Pelea con puñetazos, expulsión y un jugador que intenta volver al campo: es noticia de este fin de semana y se entiende en un segundo sin contexto.",
+    "datos_clave": [
+      "Partido Lions 31-24 Titans, 13-12-2026 (ESPN, Fox Sports)",
+      "Clark golpea a Latham con el casco de este ya quitado; faltas compensadas, solo Clark expulsado (Yahoo Sports, CBS Sports)",
+      "Penalización de 15 yardas por volver al campo tras la expulsión (NBC Sports, ESPN)",
+      "Sin sanción oficial anunciada todavía; se habla de multa y posible suspensión (Bleacher Report)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches"
+      },
+      {
+        "n": "CBS Sports",
+        "u": "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/"
+      },
+      {
+        "n": "NBC Sports (PFT)",
+        "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuck-clark-ejected-after-throwing-punches-lions-lead-titans-14-7"
+      },
+      {
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25544840-chuck-clark-punches-latham-ejected-wild-videos-after-fight-lions-game-vs-titans"
+      }
+    ],
+    "potencial": 8,
+    "duracion": "20-30",
+    "fotograma1": "Plano del puñetazo de Clark a Latham, ya empezado, con texto enorme 'EJECTED 💀' y debajo 'then he tried to come back'",
+    "gancho": "Chuck Clark just got ejected… and then tried to run back onto the field.",
+    "estructura": "1) Plano del golpe a Latham (0-6 s). 2) Las dos faltas y la expulsión anunciada (6-12 s). 3) Clark corriendo al campo y Bobby Wagner placándolo (12-20 s). 4) Penalización de 15 yardas y primer down para los Titans (20-27 s).",
+    "cierre": "Vuelve al plano del golpe con el contador '+15 yards' y la pregunta 'Suspension or just a fine?', que enlaza con el principio.",
+    "clips": "Jugada y reacción: https://www.youtube.com/watch?v=HxjJ6N_7BEk (resolución 1080p+ sin comprobar; buscar también el resumen oficial NFL del Lions-Titans en YouTube)",
+    "grafismos": "1) Marcador y minuto del segundo cuarto (0-3 s). 2) Ficha Clark vs Latham (puesto, equipo) en el segundo 6. 3) Contador de yardas 14-0 → penalización +15 en el segundo 20. 4) Cita/pregunta de sanción al final.",
+    "titulo_yt": "Chuck Clark got EJECTED for this 😳",
+    "descripcion": "Lions safety Chuck Clark ejected after throwing punches at JC Latham 🥊",
+    "hashtags": "#chuckclark #lions #nfl #football #shorts",
+    "musica": "Canción de tensión/rap del catálogo del canal (tono agresivo)",
+    "caducidad": "🔴 publicar antes de que la NFL anuncie multa o sanción (previsiblemente esta semana)",
+    "avisos": "No afirmar que habrá suspensión: no está anunciada. Clips de la NFL/Fox con riesgo de copyright; usar tramos cortos.",
+    "analizado": "2026-12-14T07:45:00Z"
+  },
+  "660d2dfedf": {
+    "titular": "Tristan da Silva deja a LeBron a cuatro patas y ESPN borra el clip",
+    "formato": "gracioso",
+    "resumen": "El 12 de diciembre de 2026, en el Magic-76ers (118-100), Tristan da Silva hizo un giro que dejó a LeBron James a cuatro patas y asistió en un alley-oop a Wendell Carter Jr. NBA on ESPN publicó el clip en X y luego lo borró; ESPN no ha dado motivo y la teoría de que fue cosa de Klutch no está confirmada. Los aficionados discuten si fue un ankle breaker o un resbalón tras el contacto.",
+    "por_que": "LeBron humillado por un jugador poco conocido, más el misterio del clip borrado, es material viral puro de comentarios y repeticiones.",
+    "datos_clave": [
+      "Magic 118-100 76ers (ESPN)",
+      "Giro de da Silva, LeBron cae sobre manos y rodillas y el balón acaba en alley-oop de Carter Jr. (TSN, Yahoo Sports)",
+      "Clip borrado de la cuenta de NBA on ESPN en X; sin motivo oficial (Yahoo Sports)",
+      "Hubo contacto antes del giro: el debate sobre si fue ankle breaker sigue abierto (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "ESPN",
+        "u": "https://espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic"
+      },
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/nba-espn-removes-humiliating-lebron-150508064.html"
+      },
+      {
+        "n": "TSN",
+        "u": "https://www.tsn.ca/nba/video/2026/12/13/lebron-dropped-to-the-floor-by-tristan-da-silva-who-sets-up-magic-bucket/"
+      }
+    ],
+    "potencial": 8,
+    "duracion": "20-30",
+    "fotograma1": "Plano de LeBron en el suelo a cuatro patas con da Silva pasando el balón, texto enorme 'LEBRON DROPPED 😬'",
+    "gancho": "Tristan da Silva just dropped LeBron James… and ESPN deleted it.",
+    "estructura": "1) La jugada a cámara lenta (0-7 s). 2) Alley-oop de Carter Jr. y reacción del banquillo (7-14 s). 3) Repetición para ver el contacto previo (14-21 s). 4) El post borrado de ESPN y el debate (21-28 s).",
+    "cierre": "Termina con la jugada otra vez y la pregunta 'Ankle breaker or slip?', enlazando con el principio.",
+    "clips": "Bleacher Report: https://www.youtube.com/watch?v=TQ07OG1IUPY ; Short: https://www.youtube.com/shorts/XLqkZBz_HV4 (resolución 1080p+ sin comprobar)",
+    "grafismos": "1) Marcador final 118-100 en el segundo 1. 2) Ficha de da Silva (puesto, equipo) en el segundo 5. 3) Captura del post borrado en el segundo 21 con etiqueta 'deleted'. 4) Marcador de votos 'ankle breaker vs slip' al final.",
+    "titulo_yt": "Tristan da Silva dropped LeBron 😬",
+    "descripcion": "Tristan da Silva leaves LeBron James on the floor in Magic vs 76ers 😳",
+    "hashtags": "#tristandasilva #lebronjames #nba #basketball #shorts",
+    "musica": "Tema trap ligero del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No decir que Klutch pidió borrar el clip: no está confirmado. No afirmar que fue un ankle breaker limpio: hubo contacto.",
+    "analizado": "2026-12-14T07:45:00Z"
+  },
+  "ca4fdcfdb1": {
+    "titular": "Desmond Bane señala a LeBron y al banquillo de los 76ers tras dos triples",
+    "formato": "noticia viral",
+    "resumen": "El 12 de diciembre de 2026, en el Magic-76ers (118-100), Desmond Bane metió triples consecutivos y se giró hacia el banquillo de los 76ers, riéndose y señalando. LeBron y varios compañeros se levantaron y los compañeros de Bane lo apartaron. Tras el partido, LeBron dijo: «Nah, he ain't point at me». Bane acabó con 20 puntos.",
+    "por_que": "Un jugador provocando a LeBron en directo, con LeBron levantándose del banquillo, es un momento de trash talk que los aficionados repiten y comentan.",
+    "datos_clave": [
+      "Magic 118-100 76ers (ESPN)",
+      "Bane anotó 20 puntos y encadenó tres triples en 67 s (Yahoo Sports)",
+      "LeBron: «Nah, he ain't point at me» (Yahoo Sports)",
+      "Los dos equipos se vuelven a ver pronto en Orlando (Yahoo Sports)"
+    ],
+    "verificacion": "confirmado",
+    "fuentes": [
+      {
+        "n": "Yahoo Sports",
+        "u": "https://sports.yahoo.com/nba/articles/lebron-james-addresses-desmond-bane-143501407.html"
+      },
+      {
+        "n": "ESPN",
+        "u": "https://espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic"
+      },
+      {
+        "n": "EssentiallySports",
+        "u": "https://www.essentiallysports.com/nba-active-basketball-news-lebron-james-addresses-desmond-banes-viral-taunt-as-his-earlier-warning-about-seventy-sixers-resurfaces/"
+      }
+    ],
+    "potencial": 7,
+    "duracion": "20-30",
+    "fotograma1": "Bane señalando al banquillo con LeBron levantándose al fondo, texto 'BANE WANTED SMOKE 😳'",
+    "gancho": "Desmond Bane just pointed at LeBron's bench… and LeBron stood up.",
+    "estructura": "1) Triples de Bane y gesto al banquillo (0-8 s). 2) LeBron y compañeros se levantan (8-15 s). 3) Bane apartado por los suyos (15-20 s). 4) La respuesta de LeBron en zona mixta (20-27 s).",
+    "cierre": "Vuelve al gesto de Bane con la pregunta 'Was he pointing at LeBron?'.",
+    "clips": "ESPN/Bleacher: https://www.youtube.com/shorts/LVoykFCm0Vo (resolución 1080p+ sin comprobar; buscar el vídeo original 'Desmond Bane wanted smoke with the 76ers' bench' y la rueda de prensa de LeBron)",
+    "grafismos": "1) Contador de triples 3 en 67 s en el segundo 2. 2) Cara a cara Bane vs LeBron con equipo en el segundo 8. 3) Cita de LeBron en pantalla en el segundo 22.",
+    "titulo_yt": "Desmond Bane wanted smoke with LeBron 😳",
+    "descripcion": "Desmond Bane taunts the 76ers bench and LeBron James stands up 🔥",
+    "hashtags": "#desmondbane #lebronjames #magic #nba #shorts",
+    "musica": "Tema trap agresivo del catálogo del canal",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "No afirmar que apuntaba a LeBron: él lo niega y hay coberturas que dicen que fue al banquillo entero. Descartar la cita «That's your last time disrespecting me» (una sola fuente dudosa).",
+    "analizado": "2026-12-14T07:45:00Z"
+  },
+  "dd6ed49b41": {
+    "titular": "Stafford juega con un esguince de UCL en el codo y podría operarse",
+    "formato": "noticia viral",
+    "resumen": "Según Ian Rapoport (NFL Network), Matthew Stafford juega con un esguince del ligamento colateral cubital en el codo derecho y podría necesitar cirugía tras la temporada si empeora. Está en el informe de lesiones desde la Semana 9 y no se ha perdido ningún partido. Tras perder ante los 49ers (27-12) no quiso dar detalles y dijo: «anything, I guess, is possible». McVay habló solo de molestias.",
+    "por_que": "Una estrella lesionada que sigue jugando y el futuro de su carrera en el aire; interesa a cualquier aficionado de la NFL.",
+    "datos_clave": [
+      "Esguince de UCL en el codo derecho, según Rapoport (NFL.com)",
+      "En el informe de lesiones desde la Semana 9 sin perderse partidos (Yahoo Sports)",
+      "Derrota 27-12 ante los 49ers en la Semana 14 (Yahoo Sports)",
+      "McVay: «soreness in his elbow» (Yahoo Sports)"
+    ],
+    "verificacion": "anunciado",
+    "fuentes": [
+      {
+        "n": "NFL.com",
+        "u": "https://www.nfl.com/news/rams-qb-matthew-stafford-ucl-sprain-right-elbow-may-need-surgery"
+      },
+      {
+        "n": "NBC Sports (PFT)",
+        "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matthew-stafford-is-playing-through-a-ucl-sprain-may-need-surgery-after-season"
+      },
+      {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50776564/rams-matthew-stafford-eases-worries-ailing-elbow"
+      }
+    ],
+    "potencial": 5,
+    "duracion": "20-30",
+    "fotograma1": "Plano de Stafford lanzando con texto grande 'PLAYING THROUGH A UCL SPRAIN'",
+    "gancho": "Matthew Stafford has been playing through a torn-up elbow.",
+    "estructura": "1) Lanzamiento reciente de Stafford (0-6 s). 2) El informe de Rapoport en pantalla (6-14 s). 3) Su respuesta en rueda de prensa (14-22 s). 4) Su temporada en cifras (22-28 s).",
+    "cierre": "Vuelve al lanzamiento inicial con la pregunta 'Surgery in the offseason?'.",
+    "clips": "No he encontrado un clip de YouTube verificado; buscar la rueda de prensa de Stafford tras el Rams-49ers y los highlights oficiales NFL.",
+    "grafismos": "1) Diagrama simple del codo con 'UCL' en el segundo 5. 2) Línea de tiempo 'Semana 9 → Semana 14' en el segundo 12. 3) Cita de Stafford en el segundo 16.",
+    "titulo_yt": "Matthew Stafford is playing through a UCL sprain 😳",
+    "descripcion": "Rams QB Matthew Stafford playing through an elbow injury 🏈",
+    "hashtags": "#matthewstafford #rams #nfl #football #shorts",
+    "musica": "Cinderella de Mac Miller (tono sobrio)",
+    "caducidad": "🟡 publicar esta semana",
+    "avisos": "Tema de lesión: tono sobrio. No decir que operará: es una posibilidad. ESPN indica que él dice que el codo está bien. No hay clip verificado.",
+    "analizado": "2026-12-14T07:45:00Z"
   }
 }
