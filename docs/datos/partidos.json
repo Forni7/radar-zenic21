@@ -1,382 +1,6 @@
 {
- "actualizado": "2026-12-14T22:12:00.091585+00:00",
+ "actualizado": "2026-12-15T16:02:25.919980+00:00",
  "lista": [
-  {
-   "id": "nba-401910104",
-   "liga": "nba",
-   "nombre": "Toronto Raptors at Charlotte Hornets",
-   "corto": "TOR @ CHA",
-   "fecha": "2026-12-15T00:00Z",
-   "cadenas": [],
-   "equipos": [
-    {
-     "abr": "TOR",
-     "nombre": "Toronto Raptors",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-     "casa": false,
-     "balance": "10-14",
-     "puntos": "0"
-    },
-    {
-     "abr": "CHA",
-     "nombre": "Charlotte Hornets",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-     "casa": true,
-     "balance": "6-17",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 7:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910105",
-   "liga": "nba",
-   "nombre": "Brooklyn Nets at Detroit Pistons",
-   "corto": "BKN @ DET",
-   "fecha": "2026-12-15T00:00Z",
-   "cadenas": [
-    "DAZN (YES)"
-   ],
-   "equipos": [
-    {
-     "abr": "BKN",
-     "nombre": "Brooklyn Nets",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-     "casa": false,
-     "balance": "8-16",
-     "puntos": "0"
-    },
-    {
-     "abr": "DET",
-     "nombre": "Detroit Pistons",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-     "casa": true,
-     "balance": "15-9",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 7:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910106",
-   "liga": "nba",
-   "nombre": "Philadelphia 76ers at Orlando Magic",
-   "corto": "PHI @ ORL",
-   "fecha": "2026-12-15T00:00Z",
-   "cadenas": [
-    "NBCSN"
-   ],
-   "equipos": [
-    {
-     "abr": "PHI",
-     "nombre": "Philadelphia 76ers",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-     "casa": false,
-     "balance": "18-8",
-     "puntos": "0"
-    },
-    {
-     "abr": "ORL",
-     "nombre": "Orlando Magic",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-     "casa": true,
-     "balance": "12-11",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 7:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910107",
-   "liga": "nba",
-   "nombre": "Washington Wizards at Boston Celtics",
-   "corto": "WSH @ BOS",
-   "fecha": "2026-12-15T00:30Z",
-   "cadenas": [
-    "MNMT"
-   ],
-   "equipos": [
-    {
-     "abr": "WSH",
-     "nombre": "Washington Wizards",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-     "casa": false,
-     "balance": "9-16",
-     "puntos": "0"
-    },
-    {
-     "abr": "BOS",
-     "nombre": "Boston Celtics",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-     "casa": true,
-     "balance": "17-8",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 7:30 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910108",
-   "liga": "nba",
-   "nombre": "Miami Heat at Chicago Bulls",
-   "corto": "MIA @ CHI",
-   "fecha": "2026-12-15T01:00Z",
-   "cadenas": [],
-   "equipos": [
-    {
-     "abr": "MIA",
-     "nombre": "Miami Heat",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-     "casa": false,
-     "balance": "16-8",
-     "puntos": "0"
-    },
-    {
-     "abr": "CHI",
-     "nombre": "Chicago Bulls",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-     "casa": true,
-     "balance": "10-14",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 8:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910109",
-   "liga": "nba",
-   "nombre": "Milwaukee Bucks at Dallas Mavericks",
-   "corto": "MIL @ DAL",
-   "fecha": "2026-12-15T01:00Z",
-   "cadenas": [
-    "KFAA-TV",
-    "MavsTV",
-    "MyMi",
-    "Bucks App"
-   ],
-   "equipos": [
-    {
-     "abr": "MIL",
-     "nombre": "Milwaukee Bucks",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-     "casa": false,
-     "balance": "5-21",
-     "puntos": "0"
-    },
-    {
-     "abr": "DAL",
-     "nombre": "Dallas Mavericks",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-     "casa": true,
-     "balance": "13-10",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 8:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910110",
-   "liga": "nba",
-   "nombre": "Golden State Warriors at Memphis Grizzlies",
-   "corto": "GS @ MEM",
-   "fecha": "2026-12-15T01:00Z",
-   "cadenas": [
-    "DAZN MEM"
-   ],
-   "equipos": [
-    {
-     "abr": "GS",
-     "nombre": "Golden State Warriors",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-     "casa": false,
-     "balance": "14-10",
-     "puntos": "0"
-    },
-    {
-     "abr": "MEM",
-     "nombre": "Memphis Grizzlies",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-     "casa": true,
-     "balance": "17-9",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 8:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nfl-401873123",
-   "liga": "nfl",
-   "nombre": "Pittsburgh Steelers at Jacksonville Jaguars",
-   "corto": "PIT @ JAX",
-   "fecha": "2026-12-15T01:15Z",
-   "cadenas": [
-    "ESPN"
-   ],
-   "equipos": [
-    {
-     "abr": "PIT",
-     "nombre": "Pittsburgh Steelers",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-     "casa": false,
-     "balance": "8-4",
-     "puntos": "0"
-    },
-    {
-     "abr": "JAX",
-     "nombre": "Jacksonville Jaguars",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-     "casa": true,
-     "balance": "8-4",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 8:15 PM EST",
-   "grande": true
-  },
-  {
-   "id": "nba-401910111",
-   "liga": "nba",
-   "nombre": "New York Knicks at Houston Rockets",
-   "corto": "NY @ HOU",
-   "fecha": "2026-12-15T01:30Z",
-   "cadenas": [],
-   "equipos": [
-    {
-     "abr": "NY",
-     "nombre": "New York Knicks",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-     "casa": false,
-     "balance": "13-12",
-     "puntos": "0"
-    },
-    {
-     "abr": "HOU",
-     "nombre": "Houston Rockets",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-     "casa": true,
-     "balance": "19-6",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 8:30 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910112",
-   "liga": "nba",
-   "nombre": "Atlanta Hawks at Phoenix Suns",
-   "corto": "ATL @ PHX",
-   "fecha": "2026-12-15T02:00Z",
-   "cadenas": [
-    "Suns Live",
-    "Arizona's Family 3TV"
-   ],
-   "equipos": [
-    {
-     "abr": "ATL",
-     "nombre": "Atlanta Hawks",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-     "casa": false,
-     "balance": "15-9",
-     "puntos": "0"
-    },
-    {
-     "abr": "PHX",
-     "nombre": "Phoenix Suns",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-     "casa": true,
-     "balance": "10-14",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 9:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910113",
-   "liga": "nba",
-   "nombre": "Minnesota Timberwolves at Utah Jazz",
-   "corto": "MIN @ UTAH",
-   "fecha": "2026-12-15T02:00Z",
-   "cadenas": [
-    "KJZZ-TV",
-    "Jazz+",
-    "DAZN MIN"
-   ],
-   "equipos": [
-    {
-     "abr": "MIN",
-     "nombre": "Minnesota Timberwolves",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-     "casa": false,
-     "balance": "19-7",
-     "puntos": "0"
-    },
-    {
-     "abr": "UTAH",
-     "nombre": "Utah Jazz",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-     "casa": true,
-     "balance": "7-19",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 9:00 PM EST",
-   "grande": false
-  },
-  {
-   "id": "nba-401910114",
-   "liga": "nba",
-   "nombre": "New Orleans Pelicans at Los Angeles Lakers",
-   "corto": "NO @ LAL",
-   "fecha": "2026-12-15T03:00Z",
-   "cadenas": [
-    "NBA TV",
-    "Spectrum Sports Net",
-    "Spectrum Sports Net +",
-    "GCSEN",
-    "Pelicans.com"
-   ],
-   "equipos": [
-    {
-     "abr": "NO",
-     "nombre": "New Orleans Pelicans",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-     "casa": false,
-     "balance": "8-18",
-     "puntos": "0"
-    },
-    {
-     "abr": "LAL",
-     "nombre": "Los Angeles Lakers",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-     "casa": true,
-     "balance": "18-6",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/14 - 10:00 PM EST",
-   "grande": true
-  },
   {
    "id": "nba-401910115",
    "liga": "nba",
@@ -455,7 +79,7 @@
      "nombre": "Washington Wizards",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
      "casa": false,
-     "balance": "9-16",
+     "balance": "9-17",
      "puntos": "0"
     },
     {
@@ -463,7 +87,7 @@
      "nombre": "Boston Celtics",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
      "casa": true,
-     "balance": "17-8",
+     "balance": "18-8",
      "puntos": "0"
     }
    ],
@@ -494,7 +118,7 @@
      "nombre": "Charlotte Hornets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
      "casa": true,
-     "balance": "6-17",
+     "balance": "7-17",
      "puntos": "0"
     }
    ],
@@ -518,7 +142,7 @@
      "nombre": "Phoenix Suns",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
      "casa": false,
-     "balance": "10-14",
+     "balance": "11-14",
      "puntos": "0"
     },
     {
@@ -526,7 +150,7 @@
      "nombre": "Detroit Pistons",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
      "casa": true,
-     "balance": "15-9",
+     "balance": "15-10",
      "puntos": "0"
     }
    ],
@@ -549,7 +173,7 @@
      "nombre": "Golden State Warriors",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
      "casa": false,
-     "balance": "14-10",
+     "balance": "14-11",
      "puntos": "0"
     },
     {
@@ -588,7 +212,7 @@
      "nombre": "Orlando Magic",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
      "casa": true,
-     "balance": "12-11",
+     "balance": "13-11",
      "puntos": "0"
     }
    ],
@@ -613,7 +237,7 @@
      "nombre": "Dallas Mavericks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
      "casa": false,
-     "balance": "13-10",
+     "balance": "14-10",
      "puntos": "0"
     },
     {
@@ -621,7 +245,7 @@
      "nombre": "Brooklyn Nets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
      "casa": true,
-     "balance": "8-16",
+     "balance": "9-16",
      "puntos": "0"
     }
    ],
@@ -652,7 +276,7 @@
      "nombre": "Toronto Raptors",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
      "casa": true,
-     "balance": "10-14",
+     "balance": "10-15",
      "puntos": "0"
     }
    ],
@@ -676,7 +300,7 @@
      "nombre": "Utah Jazz",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
      "casa": false,
-     "balance": "7-19",
+     "balance": "7-20",
      "puntos": "0"
     },
     {
@@ -684,7 +308,7 @@
      "nombre": "Chicago Bulls",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
      "casa": true,
-     "balance": "10-14",
+     "balance": "10-15",
      "puntos": "0"
     }
    ],
@@ -705,7 +329,7 @@
      "nombre": "Miami Heat",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
      "casa": false,
-     "balance": "16-8",
+     "balance": "17-8",
      "puntos": "0"
     },
     {
@@ -713,7 +337,7 @@
      "nombre": "Memphis Grizzlies",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
      "casa": true,
-     "balance": "17-9",
+     "balance": "18-9",
      "puntos": "0"
     }
    ],
@@ -737,7 +361,7 @@
      "nombre": "New York Knicks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
      "casa": false,
-     "balance": "13-12",
+     "balance": "14-12",
      "puntos": "0"
     },
     {
@@ -745,7 +369,7 @@
      "nombre": "New Orleans Pelicans",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "casa": true,
-     "balance": "8-18",
+     "balance": "8-19",
      "puntos": "0"
     }
    ],
@@ -801,7 +425,7 @@
      "nombre": "Milwaukee Bucks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "casa": false,
-     "balance": "5-21",
+     "balance": "5-22",
      "puntos": "0"
     },
     {
@@ -809,7 +433,7 @@
      "nombre": "Houston Rockets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
      "casa": true,
-     "balance": "19-6",
+     "balance": "19-7",
      "puntos": "0"
     }
    ],
@@ -835,7 +459,7 @@
      "nombre": "Los Angeles Lakers",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
      "casa": false,
-     "balance": "18-6",
+     "balance": "19-6",
      "puntos": "0"
     },
     {
@@ -843,13 +467,137 @@
      "nombre": "Minnesota Timberwolves",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
      "casa": true,
-     "balance": "19-7",
+     "balance": "20-7",
      "puntos": "0"
     }
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_txt": "12/16 - 9:30 PM EST",
    "grande": true
+  },
+  {
+   "id": "nba-401910130",
+   "liga": "nba",
+   "nombre": "Portland Trail Blazers at Indiana Pacers",
+   "corto": "POR @ IND",
+   "fecha": "2026-12-18T00:00Z",
+   "cadenas": [
+    "BlazerVision"
+   ],
+   "equipos": [
+    {
+     "abr": "POR",
+     "nombre": "Portland Trail Blazers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+     "casa": false,
+     "balance": "15-10",
+     "puntos": "0"
+    },
+    {
+     "abr": "IND",
+     "nombre": "Indiana Pacers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+     "casa": true,
+     "balance": "10-15",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/17 - 7:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910131",
+   "liga": "nba",
+   "nombre": "Dallas Mavericks at Philadelphia 76ers",
+   "corto": "DAL @ PHI",
+   "fecha": "2026-12-18T00:00Z",
+   "cadenas": [
+    "NBA TV",
+    "KFAA-TV",
+    "MavsTV"
+   ],
+   "equipos": [
+    {
+     "abr": "DAL",
+     "nombre": "Dallas Mavericks",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+     "casa": false,
+     "balance": "14-10",
+     "puntos": "0"
+    },
+    {
+     "abr": "PHI",
+     "nombre": "Philadelphia 76ers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+     "casa": true,
+     "balance": "18-9",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/17 - 7:00 PM EST",
+   "grande": true
+  },
+  {
+   "id": "nfl-401873124",
+   "liga": "nfl",
+   "nombre": "San Francisco 49ers at Los Angeles Chargers",
+   "corto": "SF @ LAC",
+   "fecha": "2026-12-18T01:15Z",
+   "cadenas": [
+    "Prime Video"
+   ],
+   "equipos": [
+    {
+     "abr": "SF",
+     "nombre": "San Francisco 49ers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+     "casa": false,
+     "balance": "12-1",
+     "puntos": "0"
+    },
+    {
+     "abr": "LAC",
+     "nombre": "Los Angeles Chargers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+     "casa": true,
+     "balance": "2-11",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/17 - 8:15 PM EST",
+   "grande": true
+  },
+  {
+   "id": "nba-401910132",
+   "liga": "nba",
+   "nombre": "Atlanta Hawks at Denver Nuggets",
+   "corto": "ATL @ DEN",
+   "fecha": "2026-12-18T02:00Z",
+   "cadenas": [],
+   "equipos": [
+    {
+     "abr": "ATL",
+     "nombre": "Atlanta Hawks",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+     "casa": false,
+     "balance": "15-10",
+     "puntos": "0"
+    },
+    {
+     "abr": "DEN",
+     "nombre": "Denver Nuggets",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+     "casa": true,
+     "balance": "13-10",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/17 - 9:00 PM EST",
+   "grande": false
   }
  ]
 }
