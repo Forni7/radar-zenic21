@@ -5757,5 +5757,160 @@
   "caducidad": "🔴 publicar antes de la actualización oficial del miércoles 16 de diciembre",
   "avisos": "Aún no confirmado oficialmente por los Colts. Tono sobrio, sin bromas. No hay clip verificado.",
   "analizado": "2026-12-16T07:45:00Z"
+ },
+ "85f842d57f": {
+  "titular": "Jokić y Ja Morant, expulsados tras una pelea cerca del banquillo de Portland",
+  "formato": "noticia viral",
+  "resumen": "El 15 de diciembre de 2026, en Portland, Nikola Jokić y Ja Morant fueron expulsados con 2:45 por jugar en el último cuarto del 120-111 de Denver sobre los Blazers. Jokić llevaba 30 puntos. Ambos recibieron técnicas tras revisar la jugada; antes hubo un contacto de la pierna de Jokić con Morant. El entrenador Adelman espera la revisión de la liga.",
+  "por_que": "Dos estrellas expulsadas por una pelea real, con una jugada que cada aficionado querrá juzgar en los comentarios.",
+  "datos_clave": [
+   "Nuggets 120-111 Blazers, 15-12-2026 (ESPN/TSN)",
+   "Jokić: 30 puntos antes de la expulsión (TSN/theScore)",
+   "Expulsados con 2:45 por jugar, ambos con técnica (ESPN/UPI)",
+   "Jamal Murray 20 pts y Deni Avdija 25 pts (ESPN)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.co.uk/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
+   },
+   {
+    "n": "UPI",
+    "u": "https://www.upi.com/Sports_News/NBA/2026/12/16/Nuggets-Nikola-Jokic-ejected-Blazers-Ja-Morant/2621797422239/"
+   },
+   {
+    "n": "TSN",
+    "u": "https://www.tsn.ca/nba/article/jokic-scores-30-points-before-getting-ejected-from-nuggets-win-over-trail-blazers/"
+   }
+  ],
+  "potencial": 6,
+  "fotograma1": "Plano de Jokić y Morant enredados junto al banquillo con texto grande 'BOTH EJECTED' y el marcador 120-111",
+  "gancho": "Jokic and Ja Morant just got ejected together.",
+  "estructura": "1) Plano de la tangana (segundo 0). 2) Contexto: el contacto previo ~45 s antes. 3) Reacción de Jokić ('what did I do?') y de Morant. 4) Postura de Adelman y revisión pendiente. 5) Pregunta final: ¿quién tiene razón?",
+  "cierre": "Volver al plano de la tangana con la pregunta 'Who started it?' para reforzar el bucle.",
+  "clips": "Sin enlace verificado: YouTube no era accesible en esta ejecución. Buscar en el canal oficial de la NBA el vídeo en 1080p+ antes de editar.",
+  "grafismos": "1) Ficha de Jokić (30 pts) en el segundo 0-3. 2) Cronología 3:45 / 2:45 con 'contacto' y 'expulsión'. 3) Cita de Jokić tras el partido. 4) Marcador final 120-111.",
+  "titulo_yt": "Jokic & Ja Morant got EJECTED after this scuffle 😳",
+  "descripcion": "Nikola Jokic and Ja Morant ejected in Nuggets vs Blazers 😳🔥",
+  "hashtags": "#jokic #jamorant #nba #basketball #shorts",
+  "musica": "Tema de tensión del catálogo del canal",
+  "caducidad": "🔴 publicar antes de que la NBA anuncie la decisión sobre las técnicas",
+  "avisos": "No decir quién empezó: los medios discrepan sobre si el contacto fue involuntario. No afirmar sanciones: aún no hay decisión de la liga.",
+  "duracion": "20-40",
+  "analizado": "2026-12-16T18:45:00Z"
+ },
+ "8117e2f184": {
+  "titular": "Lillard niega tener un nuevo coágulo tras el informe de Shams Charania",
+  "formato": "noticia viral",
+  "resumen": "Shams Charania informó el 15-12-2026 de que el panel de aptitud de la NBA revisa un posible nuevo coágulo en la pantorrilla derecha de Damian Lillard. Lillard respondió ante la prensa: 'I don't have a clot' y dijo que varios especialistas le han dado el visto bueno. No jugó ese martes y sigue de baja indefinida. La NBA no ha emitido resolución.",
+  "por_que": "Un choque directo entre una estrella y el reportero más influyente de la NBA, sobre un asunto de salud serio.",
+  "datos_clave": [
+   "Informe de Charania: revisión de un posible coágulo en la pantorrilla derecha (ESPN/NBC Sports)",
+   "Lillard: 'I don't have a clot' (Yahoo Sports)",
+   "Sufrió trombosis venosa profunda en marzo de 2025 con Milwaukee (Yahoo Sports)"
+  ],
+  "verificacion": "anunciado",
+  "fuentes": [
+   {
+    "n": "NBC Sports",
+    "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/damian-lillard-potentially-dealing-with-blood-clot"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/dont-clot-damian-lillard-pushes-053233512.html"
+   }
+  ],
+  "potencial": 5,
+  "fotograma1": "Lillard hablando ante la prensa con texto grande 'I DON'T HAVE A CLOT'",
+  "gancho": "I don't have a clot.",
+  "estructura": "1) Cita de Lillard (segundo 0). 2) Qué dijo Shams. 3) Respuesta de Lillard y los especialistas. 4) Historial de 2025. 5) La NBA aún no decide.",
+  "cierre": "Volver a la cita inicial y dejar abierta la decisión del panel.",
+  "clips": "Vídeo de la declaración de Lillard (4,5 min) publicado por KOIN/Brenna Greene en X; no verificado en YouTube. Sin enlace verificado: YouTube no era accesible en esta ejecución. Buscar en el canal oficial de la NBA el vídeo en 1080p+ antes de editar.",
+  "grafismos": "1) Cita en grande. 2) Cronología 2025 → 2026. 3) Tarjeta 'Informe vs. respuesta'.",
+  "titulo_yt": "Damian Lillard responds to blood clot report 😳",
+  "descripcion": "Damian Lillard pushes back on the Shams Charania report 🏀",
+  "hashtags": "#damianlillard #trailblazers #nba #basketball #shorts",
+  "musica": "Cinderella – Mac Miller (tono sobrio)",
+  "caducidad": "🔴 publicar antes de que la NBA resuelva",
+  "avisos": "Tema de salud: tono sobrio, sin bromas. No afirmar que tiene o no coágulo: la revisión sigue abierta. Clip de rueda de prensa posiblemente de otro medio (copyright).",
+  "duracion": "20-40",
+  "analizado": "2026-12-16T18:45:00Z"
+ },
+ "3f69795d97": {
+  "titular": "Wembanyama anota 15 de los últimos 16 puntos de los Spurs y tumba a los Cavs",
+  "formato": "INSANE",
+  "resumen": "El 15-12-2026 los Spurs ganaron 117-113 en Cleveland. Wembanyama acabó con 39 puntos y 12 rebotes, 19 de ellos en el último cuarto, y anotó 15 de los últimos 16 de San Antonio. Con Cleveland 111-107 arriba a 3:28, los Spurs cerraron con un 10-2. Fue su quinta victoria seguida y Cleveland encadenó su cuarta derrota.",
+  "por_que": "Un cierre de partido dominante de la estrella más comentada de la liga, fácil de ilustrar con números.",
+  "datos_clave": [
+   "39 pts y 12 reb, 14/27 en tiros (Yahoo/TalkBasket)",
+   "19 pts en el cuarto, 15 de los últimos 16 de los Spurs (ESPN/AP)",
+   "Parcial 10-2 desde el 111-107 a 3:28 (AP/mySA)",
+   "Spurs 22-5 (AP)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
+   },
+   {
+    "n": "AP / Washington Post",
+    "u": "https://www.washingtonpost.com/sports/nba/2026/12/15/spurs-cavaliers-score/8afd3298-f906-11f1-bec4-04625276562d_story.html"
+   }
+  ],
+  "potencial": 6,
+  "fotograma1": "Wembanyama anotando en el último minuto con texto grande '15 OF THE LAST 16'",
+  "gancho": "Wemby just scored 15 of the last 16 points.",
+  "estructura": "1) Canasta final con el texto (segundo 0). 2) Cleveland 111-107 a 3:28. 3) Tres jugadas clave del 10-2. 4) Línea de 39 pts. 5) Cierre con el marcador.",
+  "cierre": "Volver al plano inicial con '39 AND THE WIN'.",
+  "clips": "Sin enlace verificado: YouTube no era accesible en esta ejecución. Buscar en el canal oficial de la NBA el vídeo en 1080p+ antes de editar.",
+  "grafismos": "1) Contador de puntos del cuarto (0→19). 2) Línea estadística 39/12. 3) Marcador 111-107 → 113-117.",
+  "titulo_yt": "Wembanyama took over the 4th quarter 💀",
+  "descripcion": "Victor Wembanyama drops 39 as the Spurs beat the Cavs 🔥",
+  "hashtags": "#wembanyama #spurs #nba #basketball #shorts",
+  "musica": "Tema épico del catálogo del canal",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Usar 19 puntos en el cuarto (AP/ESPN); algunos medios dicen 29, es un error. Imágenes de la NBA: riesgo de copyright.",
+  "duracion": "20-40",
+  "analizado": "2026-12-16T18:45:00Z"
+ },
+ "ac2b35115e": {
+  "titular": "Deion Sanders, emocionado por el partido de Shedeur y las críticas previas al draft",
+  "formato": "superación",
+  "resumen": "En The Pivot Podcast (emitido el 14-12-2026) Deion Sanders dijo que casi se le saltan las lágrimas viendo a Shedeur liderar a los Browns a un 27-13 sobre los Falcons. Shedeur completó 30 de 33 pases para 235 yardas y un touchdown, con 16 aciertos seguidos al empezar. Deion recordó las críticas previas al draft, que le dolieron.",
+  "por_que": "Una historia de superación padre-hijo con un partido récord, muy compartible.",
+  "datos_clave": [
+   "Browns 27-13 Falcons (ESPN)",
+   "30/33, 235 yardas, 1 TD (ESPN/Yahoo)",
+   "16 pases completos seguidos al inicio, récord de la franquicia (Yahoo)",
+   "Elegido en la quinta ronda del draft 2025 (Yahoo)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nfl/articles/deion-sanders-gets-emotional-over-052112857.html"
+   }
+  ],
+  "potencial": 6,
+  "fotograma1": "Deion con gesto emocionado y texto grande '30/33 · 235 YDS'",
+  "gancho": "That hurt because we understand what was put into this.",
+  "estructura": "1) Frase de Deion (segundo 0). 2) Estadística de Shedeur. 3) Draft: quinta ronda. 4) Abrazo tras el partido. 5) Cierre con la frase.",
+  "cierre": "Terminar con la misma frase y el marcador 27-13.",
+  "clips": "Episodio de The Pivot Podcast del 14-12-2026. Sin enlace verificado: YouTube no era accesible en esta ejecución. Buscar en el canal oficial de la NBA el vídeo en 1080p+ antes de editar.",
+  "grafismos": "1) Línea 30/33. 2) Contador de 16 pases seguidos. 3) Ronda del draft 2025. 4) Cita de Deion.",
+  "titulo_yt": "Deion Sanders gets EMOTIONAL over Shedeur 💔",
+  "descripcion": "Deion Sanders on Shedeur's big game 🏈",
+  "hashtags": "#deionsanders #shedeursanders #browns #nfl #football",
+  "musica": "Cinderella – Mac Miller",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "No repetir el insulto racial citado por algunos medios sin contexto. Confirmar la cita exacta en el vídeo; algunos medios dicen 'almost brought to tears'.",
+  "duracion": "20-40",
+  "analizado": "2026-12-16T18:45:00Z"
  }
 }
