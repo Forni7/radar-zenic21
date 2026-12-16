@@ -5678,5 +5678,84 @@
   "avisos": "La cita exacta del insulto varía según medios; no la escribas literal. Sanción de la NBA no confirmada. Clip de House of Highlights: riesgo de copyright.",
   "analizado": "2026-12-15T07:50:00Z",
   "duracion": "20-30"
+ },
+ "523942104c": {
+  "titular": "Rollins y P.J. Washington, expulsados tras una pelea que acaba en primera fila",
+  "formato": "noticia viral",
+  "resumen": "El lunes 14 de diciembre de 2026, en el Mavericks-Bucks (119-104) en Dallas, Ryan Rollins y P.J. Washington pelearon por un rebote a algo más de tres minutos del final. Tras revisar la jugada, ambos recibieron técnicas dobles y fueron expulsados; el forcejeo acabó en la primera fila del American Airlines Center. Rollins terminó con 24 puntos y Washington con 14; Washington se sacudía la mano izquierda, pero la radiografía fue negativa según Dusty May.",
+  "por_que": "Pelea con jugadores que acaban entre el público es un momento viral inmediato y se entiende sin contexto en un segundo.",
+  "datos_clave": [
+   "Marcador final Mavericks 119, Bucks 104 (ESPN/Yahoo/AP)",
+   "Técnicas dobles y expulsión de ambos tras revisión (Yahoo Sports/AP)",
+   "Rollins 24 puntos, Washington 14; radiografía de la mano de Washington negativa según Dusty May (Yahoo Sports)",
+   "Cuarta derrota seguida de Milwaukee (Yahoo Sports)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com/nba/story/_/id/50786748/rollins-washington-ejected-altercation-bucks-mavs"
+   },
+   {
+    "n": "NBC Sports",
+    "u": "https://www.nbcsports.com/nba/news/p-j-washington-ryan-rollins-ejected-after-scuffle-spills-into-first-row"
+   },
+   {
+    "n": "Yahoo Sports (AP)",
+    "u": "https://sports.yahoo.com/nba/articles/bucks-rollins-mavericks-washington-ejected-054127535.html"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Plano del forcejeo entre Rollins y Washington llegando a la primera fila, con texto enorme 'BOTH EJECTED 😳'",
+  "gancho": "This fight ended up in the front row.",
+  "estructura": "1) Plano del rebote y el primer empujón (0-6 s). 2) El forcejeo llegando a la grada (6-14 s). 3) Revisión y expulsión de ambos (14-22 s). 4) Marcador final y la mano de Washington (22-30 s).",
+  "cierre": "Vuelve al plano de la grada con el texto 'Both ejected' para enlazar con el gancho.",
+  "clips": "House of Highlights https://www.youtube.com/watch?v=93POKhms6yk (resolución 1080p+ NO verificada; comprobarla y buscar el vídeo oficial de la NBA)",
+  "grafismos": "1) Ficha doble Rollins vs Washington con puntos (24 y 14) en el segundo 3. 2) Cronología '3:00 left, double technicals' en 14-18 s. 3) Marcador 119-104 al final. 4) Mapa de la pista con el punto del rebote.",
+  "titulo_yt": "PJ Washington and Ryan Rollins got EJECTED after this 😳",
+  "descripcion": "PJ Washington and Ryan Rollins ejected as the scuffle spills into the front row 🏀😳",
+  "hashtags": "#pjwashington #ryanrollins #nba #basketball #shorts",
+  "musica": "Canción de tono agresivo del catálogo del canal",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "No se han confirmado multas ni sanciones de la liga. No decir que la lesión de mano de Washington es grave (radiografía negativa). Clip: posibles reclamaciones de copyright de la NBA.",
+  "analizado": "2026-12-16T07:45:00Z"
+ },
+ "f7b57dcc07": {
+  "titular": "Sauce Gardner, fuera el resto de la temporada por una lesión de cuello, según fuentes",
+  "formato": "noticia viral",
+  "resumen": "Sauce Gardner se lesionó el cuello en la segunda parte de la victoria 27-0 de los Colts ante los Eagles (semana 14) y no volvió al partido. Según NFL Network (Ian Rapoport) y otros medios, se perderá los cuatro últimos partidos, sin cirugía prevista y con recuperación total esperada. Steichen dijo el lunes que aún reunían información y prometió una actualización oficial el miércoles.",
+  "por_que": "Es una estrella defensiva traspasada esta temporada; tema serio con búsqueda alta, pero sin remate narrativo ni vídeo claro.",
+  "datos_clave": [
+   "Lesión de cuello en el 27-0 ante los Eagles, semana 14 (Yahoo Sports/NBC Sports)",
+   "Se perdería los 4 últimos partidos, sin cirugía (Rapoport, NFL Network)",
+   "0 intercepciones en 15 partidos desde el traspaso de los Jets (Yahoo Sports)"
+  ],
+  "verificacion": "rumor",
+  "fuentes": [
+   {
+    "n": "NBC Sports",
+    "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/colts-lose-sauce-gardner-neck-for-season"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nfl/breaking-news/article/sauce-gardner-reportedly-out-for-season-with-neck-injury-cb-has-0-interceptions-in-15-games-since-trade-from-jets-221637709.html"
+   }
+  ],
+  "potencial": 4,
+  "duracion": "20-30",
+  "fotograma1": "Plano de Gardner saliendo del campo con texto grande 'SEASON OVER?' y sin emojis de broma",
+  "gancho": "Sauce Gardner's season might be over.",
+  "estructura": "1) Plano de la lesión en el fumble (0-8 s). 2) Salida del campo (8-15 s). 3) Informe de Rapoport en pantalla (15-24 s). 4) Qué falta por confirmar (24-30 s).",
+  "cierre": "Termina con la pregunta '¿Qué dirá Steichen el miércoles?'.",
+  "clips": "Sin clip verificado: buscar los highlights oficiales Colts-Eagles de la NFL en YouTube (1080p+)",
+  "grafismos": "1) Ficha de Gardner con equipo y número. 2) Cita de Rapoport. 3) Contador '4 games left'.",
+  "titulo_yt": "Sauce Gardner reportedly OUT for the season 💔",
+  "descripcion": "Sauce Gardner reportedly out for the season with a neck injury 🏈",
+  "hashtags": "#saucegardner #colts #nfl #football #shorts",
+  "musica": "Tono sobrio del catálogo del canal",
+  "caducidad": "🔴 publicar antes de la actualización oficial del miércoles 16 de diciembre",
+  "avisos": "Aún no confirmado oficialmente por los Colts. Tono sobrio, sin bromas. No hay clip verificado.",
+  "analizado": "2026-12-16T07:45:00Z"
  }
 }
