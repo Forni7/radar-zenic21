@@ -5912,5 +5912,159 @@
   "avisos": "No repetir el insulto racial citado por algunos medios sin contexto. Confirmar la cita exacta en el vídeo; algunos medios dicen 'almost brought to tears'.",
   "duracion": "20-40",
   "analizado": "2026-12-16T18:45:00Z"
+ },
+ "106b22c707": {
+  "titular": "Jokic y Morant, expulsados tras una pelea por una patada en la ingle",
+  "formato": "noticia viral",
+  "resumen": "El 15 de diciembre de 2026, en Portland, Nikola Jokic y Ja Morant fueron expulsados con 2:45 por jugar en el Nuggets-Blazers (120-111). Tras una pantalla de Morant, Jokic cayó y lanzó la pierna hacia atrás, golpeando a Morant por debajo de la cintura; Morant fue a encararse y hubo rifirrafe. Tras revisar la jugada, los árbitros señalaron doble falta personal y doble técnica. Jokic había anotado 30 puntos. La liga aún no había anunciado sanciones.",
+  "por_que": "Dos estrellas expulsadas por una pelea con una patada de por medio: el vídeo se entiende en un segundo y todo el mundo opina.",
+  "datos_clave": [
+   "Nuggets 120-111 Blazers, 15/12/2026 (Yahoo Sports, TSN)",
+   "Jokic 30 puntos antes de ser expulsado; Morant 21 (Yahoo Sports)",
+   "Expulsión con 2:45 por doble técnica tras revisión (NBC Sports)",
+   "Morant: «We got tangled up» (Yahoo Sports)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "NBC Sports",
+    "u": "https://www.nbcsports.com/nba/news/nikola-jokic-ja-morant-both-ejected-after-late-game-fight-in-nuggets-win"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/nikola-jokic-scores-30-points-071345870.html"
+   },
+   {
+    "n": "TSN",
+    "u": "https://www.tsn.ca/nba/article/jokic-scores-30-points-before-getting-ejected-from-nuggets-win-over-trail-blazers/"
+   }
+  ],
+  "potencial": 8,
+  "duracion": "20-30",
+  "fotograma1": "Plano de la tangana con Jokic y Morant cara a cara; texto enorme: «JOKIC vs MORANT 😳 EJECTED»",
+  "gancho": "Nikola Jokic and Ja Morant just got thrown out of the same game.",
+  "estructura": "1) Plano de la tangana (0-4 s). 2) Contexto: la pantalla y la patada, en cámara lenta (4-12 s). 3) Revisión y expulsión doble (12-20 s). 4) Reacciones de Morant y Jokic en rueda de prensa (20-30 s).",
+  "cierre": "Vuelve al plano de los dos cara a cara con la pregunta de Jokic «What did I do?», que enlaza con el gancho.",
+  "clips": "https://www.youtube.com/watch?v=J72S9aBFvTQ (jugada y expulsión); https://www.youtube.com/watch?v=iFT882rQWKM (repetición). Resolución sin comprobar: revisar que sean 1080p+ antes de editar.",
+  "grafismos": "1) Cara a cara Jokic vs Morant con sus puntos (0-3 s). 2) Contador 2:45 en el reloj en el momento de la expulsión. 3) Cita de Morant «We got tangled up». 4) Marcador final 120-111.",
+  "titulo_yt": "Jokic & Ja Morant got EJECTED for this 😳",
+  "descripcion": "Nikola Jokic and Ja Morant both ejected after a late scuffle 😳🔥",
+  "hashtags": "#jokic #jamorant #nba #basketball #shorts",
+  "musica": "Sugerida: tema agresivo del catálogo del canal (no emocional).",
+  "caducidad": "🔴 publicar antes de que la NBA anuncie sanciones",
+  "avisos": "Las versiones difieren sobre quién provocó la patada: no afirmar intención. Sin sanciones confirmadas. Clips de la NBA/medios: riesgo de copyright.",
+  "analizado": "2026-12-17T07:50:00Z"
+ },
+ "c81085809e": {
+  "titular": "Wembanyama anota 15 de los últimos 16 puntos y los Spurs ganan en Cleveland",
+  "formato": "INSANE",
+  "resumen": "El 15 de diciembre de 2026, los Spurs ganaron 117-113 en Cleveland. Wembanyama firmó 39 puntos y 12 rebotes, 19 de ellos en el último cuarto, y anotó 15 de los últimos 16 de San Antonio tras irse los Cavs 111-107 con 3:28. Fue su primera victoria ante Cleveland y la primera de los Spurs contra ellos desde diciembre de 2022. Los Spurs son 22-5, el mejor balance de la NBA.",
+  "por_que": "Un jugador generacional liquidando el partido en solitario, con cifras claras para ilustrar.",
+  "datos_clave": [
+   "39 puntos y 12 rebotes (ESPN, Yahoo)",
+   "15 de los últimos 16 puntos de San Antonio (ESPN)",
+   "Primera victoria de Wembanyama ante los Cavs (Yahoo)",
+   "Spurs 22-5, mejor balance de la NBA (Yahoo)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/victor-wembanyama-gets-first-win-051128311.html"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-35",
+  "fotograma1": "Wembanyama anotando sobre la defensa de los Cavs; texto grande «15 OF THE LAST 16 💀»",
+  "gancho": "Wemby scored 15 of the last 16 points.",
+  "estructura": "1) Canasta decisiva (0-4 s). 2) Cavs ganan 111-107 con 3:28 (4-10 s). 3) Secuencia de canastas de Wemby (10-25 s). 4) Final y reacción (25-32 s).",
+  "cierre": "Vuelve a la primera canasta con el marcador 117-113, que enlaza con el gancho.",
+  "clips": "https://www.youtube.com/watch?v=RXpGVLk3wGU (resumen 4.º cuarto); https://youtu.be/OlmPqM5pL4g (resumen del partido de los Spurs). Resolución sin comprobar: verificar 1080p+.",
+  "grafismos": "1) Ficha de Wembanyama 39 pts/12 reb (0-3 s). 2) Contador 15 de 16 puntos. 3) Marcador 111-107 → 117-113. 4) Balance 22-5 de los Spurs.",
+  "titulo_yt": "Wembanyama scored 15 of the LAST 16 points 💀",
+  "descripcion": "Victor Wembanyama closes out the Cavs with a monster fourth quarter 🔥",
+  "hashtags": "#wembanyama #spurs #nba #basketball #shorts",
+  "musica": "Sugerida: tema épico/trap del catálogo del canal.",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "No decir que fue su primera derrota contra Cleveland; es la primera victoria. Clips de la NBA: riesgo de copyright.",
+  "analizado": "2026-12-17T07:50:00Z"
+ },
+ "a01bc3003e": {
+  "titular": "Kelce iguala el récord de TDs de Gronkowski entre ala cerrados",
+  "formato": "noticia viral",
+  "resumen": "El 13 de diciembre de 2026, Travis Kelce anotó un TD de 21 yardas, el 107.º de su carrera, que lo iguala con Rob Gronkowski en el tercer puesto histórico de ala cerrados. Los Chiefs perdieron 30-20 ante los Bengals; Kelce acabó con 7 recepciones y 100 yardas. Gronkowski lo felicitó y Kelce le respondió en New Heights el 16 de diciembre. Puede superarlo ante los Patriots el lunes.",
+  "por_que": "Récord con una leyenda de por medio, rivalidad amistosa Kelce-Gronk y un próximo partido que puede completar la historia.",
+  "datos_clave": [
+   "107.º TD de Kelce, de 21 yardas (Yahoo Sports)",
+   "Chiefs 20-30 Bengals, 13/12/2026 (Yahoo Sports)",
+   "7 recepciones y 100 yardas (Yahoo Sports)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nfl/articles/chiefs-travis-kelce-shows-love-045928899.html"
+   },
+   {
+    "n": "ClutchPoints",
+    "u": "https://clutchpoints.com/nfl/kansas-city-chiefs/chiefs-news-rob-gronkowski-congratulates-travis-kelce-tying-receiving-td-total"
+   }
+  ],
+  "potencial": 6,
+  "duracion": "20-35",
+  "fotograma1": "Kelce celebrando el TD; texto grande «KELCE = GRONK 107 TDs»",
+  "gancho": "Travis Kelce just tied Gronk.",
+  "estructura": "1) TD de 21 yardas (0-5 s). 2) Mensaje de Gronk (5-15 s). 3) Respuesta de Kelce en New Heights (15-27 s). 4) Aviso del partido ante los Patriots.",
+  "cierre": "Pregunta: ¿lo supera el lunes? Vuelve a la celebración del TD.",
+  "clips": "Sin enlace de YouTube verificado: buscar la jugada en el canal oficial de la NFL y el episodio del 16/12 de New Heights. No he podido comprobar 1080p.",
+  "grafismos": "1) Cara a cara Kelce vs Gronk 107 TDs. 2) Contador de TDs. 3) Cita «There will never be another guy like Gronkowski».",
+  "titulo_yt": "Kelce just TIED Gronk 😳🏈",
+  "descripcion": "Travis Kelce ties Rob Gronkowski's TE touchdown mark 🏈🔥",
+  "hashtags": "#traviskelce #chiefs #gronk #nfl #football",
+  "musica": "Sugerida: tema de superación del catálogo.",
+  "caducidad": "🔴 publicar antes del Monday Night Football Chiefs-Patriots",
+  "avisos": "Sin clip verificado en YouTube: potencial reducido. No afirmar que ya lo ha superado.",
+  "analizado": "2026-12-17T07:50:00Z"
+ },
+ "e5eb497694": {
+  "titular": "Brady rechazó operarse la ingle y, según él, se curó en 3 días",
+  "formato": "gracioso",
+  "resumen": "Tom Brady contó en el podcast Stick to Football que, tras la temporada 2006, el médico del equipo le propuso operar los aductores. Llamó a Alex Guerrero, que le dijo que volara a Los Ángeles tres días. Según Brady, tres días después no tenía dolor. Es su propio relato; un perfil del New York Times de 2015 confirmó que la operación estuvo programada y que Guerrero lo convenció de no hacerla. Brady fue MVP en 2007 y jugó hasta los 45.",
+  "por_que": "Historia contada por el propio Brady con remate: ignoró al médico y funcionó.",
+  "datos_clave": [
+   "Cirugía de aductores propuesta tras 2006 (relato de Brady, Sportskeeda)",
+   "3 días con Guerrero y «no more pain» (relato de Brady)",
+   "Operación programada, según NYT Magazine 2015 (vía Sportsfountain)"
+  ],
+  "verificacion": "anunciado",
+  "fuentes": [
+   {
+    "n": "Sportskeeda",
+    "u": "https://www.sportskeeda.com/nfl/news-we-re-going-cut-adductor-tendon-tom-brady-reveals-rejecting-team-doctor-s-advice-alarming-groin-diagnosis"
+   },
+   {
+    "n": "Heavy",
+    "u": "https://heavy.com/sports/nfl/tom-brady-refused-surgery-still-played/"
+   }
+  ],
+  "potencial": 6,
+  "duracion": "25-40",
+  "fotograma1": "Brady contando la historia en el podcast; texto: «DOCTOR: WE CUT THE TENDON»",
+  "gancho": "He says, we're going to cut the adductor tendon.",
+  "estructura": "1) Brady cita al médico (0-6 s). 2) Llamada a Guerrero (6-15 s). 3) «3 days later, no more pain» (15-25 s). 4) Su carrera hasta los 45 (25-35 s).",
+  "cierre": "Vuelve a la frase del médico con la cifra de siete Super Bowls.",
+  "clips": "Buscar el episodio de Stick to Football en YouTube; no he localizado enlace ni resolución verificados.",
+  "grafismos": "1) Cita del médico. 2) Contador 3 días. 3) Línea temporal 2006-2007 MVP-45 años.",
+  "titulo_yt": "Brady REFUSED the surgery... and this happened 😭",
+  "descripcion": "Tom Brady on the groin surgery he said no to 🐐",
+  "hashtags": "#tombrady #patriots #nfl #football #shorts",
+  "musica": "Cinderella de Mac Miller para el cierre de superación.",
+  "caducidad": "🟢 no caduca",
+  "avisos": "Es solo el relato de Brady: decir «according to Brady». No afirmar que la operación habría acabado su carrera ni citar el «99 %». Sin clip verificado.",
+  "analizado": "2026-12-17T07:50:00Z"
  }
 }
