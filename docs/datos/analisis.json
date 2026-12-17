@@ -6066,5 +6066,88 @@
   "caducidad": "🟢 no caduca",
   "avisos": "Es solo el relato de Brady: decir «according to Brady». No afirmar que la operación habría acabado su carrera ni citar el «99 %». Sin clip verificado.",
   "analizado": "2026-12-17T07:50:00Z"
+ },
+ "27cc28af14": {
+  "titular": "Luka anota 31 puntos en un cuarto y rompe el récord de Kobe en los Lakers",
+  "formato": "INSANE",
+  "resumen": "El 16 de diciembre de 2026, en su primer partido tras una lesión de gemelo, Luka Dončić anotó 31 puntos en el primer cuarto ante los Timberwolves en Minneapolis, la mayor cifra de un jugador de los Lakers en un cuarto. Superó los 30 de Kobe Bryant (dos veces, diciembre de 2005). Acabó con 42 puntos en la victoria 121-118, tras desperdiciar los Lakers una ventaja de 20.",
+  "por_que": "Récord de Kobe roto por Luka con un cuarto imposible: se entiende en un segundo y el clip es pura adrenalina.",
+  "datos_clave": [
+   "31 puntos en el 1.er cuarto, récord de los Lakers; el anterior eran 30 de Kobe (ESPN, Yahoo)",
+   "11 de 15 en tiros y 7 de 10 en triples en el cuarto (ESPN)",
+   "Triple de 27 pies a 4,7 s para el 49-30 (ESPN)",
+   "42 puntos finales; Lakers 121-118 y balance 20-6 (ESPN)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/luka-doncic-record-breaking-31-130134289.html"
+   },
+   {
+    "n": "Yardbarker",
+    "u": "https://www.yardbarker.com/nba/articles/luka_doncic_breaks_kobe_bryants_lakers_record_for_most_points_in_a_quarter/s1_13132_44723790"
+   }
+  ],
+  "potencial": 9,
+  "duracion": "20-30",
+  "fotograma1": "Luka armando el triple con la mirada fija; texto enorme '31 IN ONE QUARTER' y un contador en 31.",
+  "gancho": "Luka just scored 31 points in ONE quarter.",
+  "estructura": "1) Gancho con el último triple (4,7 s) y contador. 2) Contexto: vuelve de lesión de gemelo. 3) Ráfaga de triples del primer cuarto. 4) Cara a cara: Kobe 30 vs Luka 31. 5) Reacción final y 42 puntos.",
+  "cierre": "Vuelve al triple del inicio con el contador a 31 para que se repita.",
+  "clips": "https://www.youtube.com/watch?v=UPM-auigrdg (ESPN) y https://www.youtube.com/watch?v=hnPCnT93foI (NBA); minutos clave: el primer cuarto completo. Resolución sin comprobar.",
+  "grafismos": "1) Contador de puntos 0→31 durante la ráfaga. 2) Cara a cara Kobe 30 vs Luka 31. 3) Mapa de tiros 7/10 triples. 4) Ficha 42 PTS al final.",
+  "titulo_yt": "Luka scored 31 in ONE quarter and broke Kobe's record 🤯",
+  "descripcion": "Luka Doncic breaks Kobe Bryant's Lakers single-quarter record 🔥",
+  "hashtags": "#lukadoncic #lakers #nba #basketball #shorts",
+  "musica": "Un tema épico del catálogo del canal",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Hay que confirmar la resolución de los clips (no comprobada). No decir récord de la NBA: es de los Lakers.",
+  "analizado": "2026-12-17T18:50:00Z"
+ },
+ "0cea27e25f": {
+  "titular": "Jokić y Morant expulsados tras una pelea por una patada en la ingle",
+  "formato": "noticia viral",
+  "resumen": "El 15 de diciembre de 2026, en el Nuggets-Trail Blazers (120-111 para Denver), Nikola Jokić y Ja Morant fueron expulsados con 2:45 por jugar en el último cuarto, tras un forcejeo que llegó cerca del banquillo de Portland. Antes, una patada de Jokić alcanzó a Morant en la ingle y Morant le había empujado por detrás. Jokić llevaba 30 puntos; fue su décima expulsión, la sexta de Morant.",
+  "por_que": "Dos estrellas, pelea y una patada que se entiende al instante: justo el tipo de noticia que se comparte.",
+  "datos_clave": [
+   "Expulsados con 2:45 por jugar; Denver 120-111 (ESPN, Yahoo)",
+   "Jokić: 30 puntos, 10.ª expulsión; Morant: 6.ª (ESPN/UPI)",
+   "Multa de 25.000 $ a cada uno, sin suspensión (Yahoo, ClutchPoints; no hay comunicado oficial)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.co.uk/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/breaking-news/article/nikola-jokic-ja-morant-ejected-for-fighting-late-after-errant-groin-kick-in-nuggets-win-over-trail-blazers-065607017.html"
+   },
+   {
+    "n": "UPI",
+    "u": "https://www.upi.com/Sports_News/NBA/2026/12/16/Nuggets-Nikola-Jokic-ejected-Blazers-Ja-Morant/2621797422239/"
+   }
+  ],
+  "potencial": 8,
+  "duracion": "20-30",
+  "fotograma1": "Plano del forcejeo Jokić-Morant con texto grande 'BOTH EJECTED 😳'.",
+  "gancho": "Jokic and Ja Morant just got EJECTED.",
+  "estructura": "1) Gancho con el forcejeo. 2) Empujón de Morant por detrás. 3) Patada de Jokić. 4) Pelea hacia el banquillo. 5) Salida de ambos y reacciones.",
+  "cierre": "Vuelve al plano del forcejeo con un 'who started it?' para que se repita.",
+  "clips": "Buscar en YouTube el highlight oficial NBA y la cobertura de ESPN del partido del 15-12-2026 (1080p+); enlaces exactos sin verificar.",
+  "grafismos": "1) Cronología del incidente con el reloj 2:45. 2) Contador de expulsiones: Jokić 10, Morant 6. 3) Marcador final 120-111.",
+  "titulo_yt": "Jokic and Ja Morant got EJECTED for this 😳",
+  "descripcion": "Nikola Jokic and Ja Morant ejected after a heated scuffle 😳",
+  "hashtags": "#jokic #jamorant #nuggets #nba #shorts",
+  "musica": "Un tema intenso del catálogo del canal",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Multas y ausencia de suspensión vienen de medios secundarios: no ponerlas como oficiales. Verificar la fecha del partido en los clips. Clips sin comprobar.",
+  "analizado": "2026-12-17T18:50:00Z"
  }
 }
