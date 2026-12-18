@@ -6149,5 +6149,169 @@
   "caducidad": "🟡 publicar esta semana",
   "avisos": "Multas y ausencia de suspensión vienen de medios secundarios: no ponerlas como oficiales. Verificar la fecha del partido en los clips. Clips sin comprobar.",
   "analizado": "2026-12-17T18:50:00Z"
+ },
+ "470b96d32a": {
+  "titular": "Cooper Flagg firma su primer triple-doble a los 19 años, pero con 10 pérdidas",
+  "formato": "INSANE",
+  "resumen": "El 17 de diciembre de 2026, Cooper Flagg firmó su primer triple-doble en la NBA (19 puntos, 13 rebotes y 13 asistencias) en la derrota de los Mavericks por 111-108 en Filadelfia. Completó los 10 rebotes con un rebote ofensivo a 5:24 del final. Es el sexto adolescente de la historia con un triple-doble, pero también sumó 10 pérdidas.",
+  "por_que": "Flagg es la gran cara de la nueva generación y la combinación récord + dato negativo (10 pérdidas) da un remate natural.",
+  "datos_clave": [
+   "19 pts, 13 reb, 13 ast, 10 pérdidas (Yahoo Sports, SI)",
+   "Sexto adolescente con triple-doble: Giddey, Boozer, LaMelo, Fultz y Dončić antes (Bleacher Report/Yahoo)",
+   "Dallas perdió 111-108 en Filadelfia (15-11) (Yahoo)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/mavericks-cooper-flagg-finally-records-033053935.html"
+   },
+   {
+    "n": "Sports Illustrated",
+    "u": "https://www.si.com/nba/mavericks/onsi/3-eye-catching-numbers-dallas-mavericks-loss-philadelphia-76ers-cooper-flagg-first-triple-double-"
+   },
+   {
+    "n": "Bleacher Report",
+    "u": "https://bleacherreport.com/articles/25546561-mavs-cooper-flagg-joins-luka-exclusive-nba-club-1st-career-triple-double-vs-lebron-76ers"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Flagg capturando el rebote ofensivo del triple-doble, con el texto grande «6th TEENAGER EVER» y un contador 19-13-13",
+  "gancho": "Cooper Flagg just did something only Luka had done... but look at the turnovers.",
+  "estructura": "1) Rebote del triple-doble (min 5:24 del 4.º) con gráfico 19-13-13. 2) Lista de los 5 adolescentes anteriores. 3) Mejores asistencias. 4) Las 10 pérdidas como remate. 5) Vuelta al rebote inicial.",
+  "cierre": "Termina con el contador de pérdidas llegando a 10 y vuelve al rebote del principio.",
+  "clips": "Resumen oficial del partido (NBC Sports Philadelphia): https://www.nbcphiladelphia.com/video/nba/nba-highlights-76ers-mavericks-dec-17/4514429/ . Pendiente localizar en YouTube un clip 1080p+ de las jugadas de Flagg (no verificado desde esta ejecución).",
+  "grafismos": "Contador 19-13-13 en el rebote 10; ficha de los seis adolescentes con triple-doble; contador de 10 pérdidas al final.",
+  "titulo_yt": "Cooper Flagg just made NBA history at 19 😳",
+  "descripcion": "Cooper Flagg's first career triple-double came with a catch 👀",
+  "hashtags": "#cooperflagg #mavericks #nba #basketball #shorts",
+  "musica": "Catálogo del canal: tema enérgico tipo hype",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "No hay confirmación propia de la resolución de los clips en YouTube. Cuidado con copyright de la NBA en el vídeo del partido.",
+  "analizado": "2026-12-18T07:50:00Z"
+ },
+ "89f408d6cc": {
+  "titular": "Kawhi Leonard se opera la rodilla izquierda: baja de al menos dos meses",
+  "formato": "noticia viral",
+  "resumen": "Los Raptors anunciaron el 17 de diciembre de 2026 que Kawhi Leonard se ha sometido a una cirugía artroscópica en la rodilla izquierda y estará de baja al menos dos meses. La operación llega tras un periodo de tratamiento conservador por hinchazón persistente; solo jugó los dos primeros partidos de la temporada. El equipo no dará más información hasta después del All-Star (19-21 de febrero) y espera que vuelva antes del final de la temporada.",
+  "por_que": "Estrella de primer nivel, noticia fresca y una polémica jugosa (la opinión de Kendrick Perkins sobre el traspaso).",
+  "datos_clave": [
+   "Cirugía artroscópica en la rodilla izquierda, baja de al menos 2 meses (ESPN, Yahoo)",
+   "Solo jugó 2 partidos; fuera desde el 23 de octubre (Yahoo)",
+   "Próxima actualización tras el All-Star de febrero (ESPN)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/breaking-news/article/raptors-announce-kawhi-leonard-undergoes-left-knee-surgery-out-at-least-two-months-202649049.html"
+   },
+   {
+    "n": "CBS Sports",
+    "u": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/"
+   }
+  ],
+  "potencial": 6,
+  "duracion": "20-30",
+  "fotograma1": "Kawhi con el texto grande «SURGERY: OUT 2+ MONTHS» sobre un fondo rojo de los Raptors",
+  "gancho": "Kawhi Leonard played two games this season... and now he's having surgery.",
+  "estructura": "1) Titular de la operación. 2) Cronología: 2 partidos, fuera desde el 23 oct. 3) Comunicado del equipo. 4) Reacción de Perkins (solo si se localiza el clip). 5) Cierre.",
+  "cierre": "Vuelve al contador de partidos jugados (2) del principio.",
+  "clips": "Pendiente: buscar en YouTube la intervención de Perkins en ESPN NBA Today y jugadas de Kawhi en 1080p+ (no localizado/verificado).",
+  "grafismos": "Cronología de la temporada; contador de partidos (2); cita del comunicado de los Raptors.",
+  "titulo_yt": "Kawhi Leonard needs SURGERY again 💔",
+  "descripcion": "Kawhi Leonard is out at least two months after knee surgery 🏀",
+  "hashtags": "#kawhileonard #raptors #nba #basketball #shorts",
+  "musica": "Cinderella de Mac Miller (tono sobrio)",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Tono sobrio, sin bromas (lesión). CBS habla de baja indefinida; el comunicado oficial dice al menos dos meses. Los comentarios de Perkins son opinión, no hechos.",
+  "analizado": "2026-12-18T07:50:00Z"
+ },
+ "3fec18de1c": {
+  "titular": "DK Metcalf y Travis Hunter se encaran en el Steelers-Jaguars de Monday Night",
+  "formato": "noticia viral",
+  "resumen": "Durante la victoria de los Jaguars por 27-9 en Monday Night Football (14 de diciembre de 2026), DK Metcalf y Travis Hunter se agarraron y empujaron en el último cuarto sin falta señalada. Hubo además un cruce verbal tras el partido. Hunter dijo que Metcalf estaba «talking mad s--t»; Metcalf se negó a ampliar y dijo que lo deja en el campo.",
+  "por_que": "Pelea/trash talk entre dos nombres muy conocidos con vídeo oficial claro y reacción de ambos.",
+  "datos_clave": [
+   "Jaguars 27-9 Steelers, MNF 14 dic 2026 (Seattle Times/CBS)",
+   "Metcalf: lo deja «on the field» (Bleacher Report)",
+   "Hunter: Metcalf «was talking mad s--t» (Bleacher Report)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "NFL.com",
+    "u": "https://www.nfl.com/videos/dk-metcalf-and-travis-hunter-have-an-intense-exchange-in-fourth-quarter-of-mnf"
+   },
+   {
+    "n": "CBS Sports",
+    "u": "https://www.cbssports.com/nfl/news/dk-metcalf-travis-hunter-confrontation-steelers-jaguars-2026/"
+   },
+   {
+    "n": "Bleacher Report",
+    "u": "https://bleacherreport.com/articles/25545421-travis-hunter-says-dk-metcalf-was-talking-mad-s-t-after-altercation-video-steelers-jaguars"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Plano de Metcalf agarrando a Hunter por las hombreras con texto «METCALF vs HUNTER»",
+  "gancho": "Travis Hunter said DK Metcalf was talking mad s***.",
+  "estructura": "1) Jugada del agarrón (NFL/ESPN). 2) Marcador 27-9. 3) Cita de Hunter. 4) Respuesta de Metcalf. 5) Repite el agarrón.",
+  "cierre": "Termina en la cita de Metcalf «leave that on the field» y vuelve al agarrón inicial.",
+  "clips": "Vídeo oficial: https://www.nfl.com/videos/dk-metcalf-and-travis-hunter-have-an-intense-exchange-in-fourth-quarter-of-mnf ; ESPN: https://www.espn.com/video/clip/_/id/50786409/dk-metcalf-travis-hunter-get-chippy-fourth-quarter ; YouTube (calidad sin verificar): https://www.youtube.com/watch?v=pa8ixOaM1zU",
+  "grafismos": "Cara a cara Metcalf vs Hunter; marcador final 27-9; citas de ambos.",
+  "titulo_yt": "DK Metcalf got HEATED with Travis Hunter 😳",
+  "descripcion": "DK Metcalf and Travis Hunter clashed on Monday Night Football 🔥",
+  "hashtags": "#dkmetcalf #travishunter #steelers #jaguars #nfl",
+  "musica": "Catálogo del canal: tema agresivo/trap",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Fuentes difieren en el momento exacto (4.º cuarto vs final). Lenguaje explícito: censurar. Resolución de YouTube no verificada; cuidado con copyright de la NFL.",
+  "analizado": "2026-12-18T07:50:00Z"
+ },
+ "901a82c24e": {
+  "titular": "Curry, con inflamación en el codo derecho: jugaría con dolor, dudoso ante Toronto",
+  "formato": "noticia viral",
+  "resumen": "Stephen Curry se perdió el partido ante los Pacers (derrota 129-106) por inflamación en el codo derecho de tiro. La resonancia no mostró daño estructural pero hay hinchazón y Kerr lo define como día a día. Shams Charania informa de que el plan es que juegue con molestias; está dudoso para el viernes en Toronto.",
+  "por_que": "Cualquier noticia sobre Curry es tendencia inmediata y es la duda de cara al siguiente partido.",
+  "datos_clave": [
+   "Resonancia sin daño estructural (Basketnews)",
+   "Dudoso para el viernes en Toronto (Newsy Today)",
+   "Era su 12.º partido perdido; antes, 9 seguidos por oblicuo, regresó el 7 dic (Basketnews)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Basketnews",
+    "u": "https://basketnews.com/news-261461-warriors-receive-concerning-steph-curry-injury-update-plan-revealed.html"
+   },
+   {
+    "n": "NBC Sports",
+    "u": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/shams-stephen-curry-elbow-to-play-through-pain"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/general/videos/steve-kerr-rules-steph-curry-073451092.html"
+   }
+  ],
+  "potencial": 5,
+  "duracion": "20-30",
+  "fotograma1": "Curry agarrándose el codo/tirando, con el texto «CURRY ELBOW UPDATE»",
+  "gancho": "Steph Curry's elbow is a 'mystery'.",
+  "estructura": "1) Titular. 2) Resonancia negativa. 3) Plan de jugar con dolor. 4) Estado: questionable. 5) Cierre.",
+  "cierre": "Vuelve al titular con el estado del partido de Toronto.",
+  "clips": "Pendiente: rueda de prensa de Kerr (Yahoo la tiene en vídeo, sin enlace de YouTube verificado) y jugadas de Curry en 1080p+.",
+  "grafismos": "Gráfico del codo/brazo de tiro; cronología de partidos perdidos; etiqueta «QUESTIONABLE».",
+  "titulo_yt": "Steph Curry injury update 😬",
+  "descripcion": "Stephen Curry's elbow has the Warriors worried 🏀",
+  "hashtags": "#stephencurry #warriors #nba #basketball #shorts",
+  "musica": "Cinderella de Mac Miller",
+  "caducidad": "🔴 publicar antes del partido en Toronto (viernes)",
+  "avisos": "Tono sobrio. Sin clip 1080p verificado; la noticia caduca en cuanto se confirme si juega.",
+  "analizado": "2026-12-18T07:50:00Z"
  }
 }
