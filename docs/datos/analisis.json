@@ -6313,5 +6313,128 @@
   "caducidad": "🔴 publicar antes del partido en Toronto (viernes)",
   "avisos": "Tono sobrio. Sin clip 1080p verificado; la noticia caduca en cuanto se confirme si juega.",
   "analizado": "2026-12-18T07:50:00Z"
+ },
+ "9ab89717e5": {
+  "titular": "Jokić y Morant, expulsados y multados con 25.000 $ cada uno tras la bronca",
+  "formato": "noticia viral",
+  "resumen": "El 15 de diciembre de 2026, en el Nuggets-Trail Blazers (120-111), Jokić y Ja Morant fueron expulsados con 2:45 por jugar tras un forcejeo en un saque de banda. La NBA los multó con 25.000 $ a cada uno el jueves 17 de diciembre, sin suspensión. Morant había anotado 21 puntos.",
+  "por_que": "Dos estrellas, una pelea y una pregunta que todo el mundo se hace: ¿quién tuvo la culpa? Se entiende en un segundo y genera debate en comentarios.",
+  "datos_clave": [
+   "Expulsados con 2:45 por jugar en el 4.º cuarto (ESPN, Yahoo)",
+   "Multa de 25.000 $ cada uno, sin suspensión (NBA.com, ESPN)",
+   "Morant: 21 puntos; victoria de Denver 120-111 (Yahoo)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "NBA.com",
+    "u": "https://www.nba.com/news/nuggets-center-nikola-jokic-and-trail-blazers-guard-ja-morant-fined"
+   },
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com.au/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/ja-morant-nikola-joki-fined-181423896.html"
+   }
+  ],
+  "potencial": 8,
+  "duracion": "20-30",
+  "fotograma1": "Plano de la pelea junto al banquillo de Portland congelado, con texto grande «EJECTED» y «$25,000 EACH»",
+  "gancho": "Jokic and Ja Morant both got thrown out… and the league just fined them.",
+  "estructura": "1) Gancho con el plano del forcejeo. 2) Jugada previa del saque de banda (minutos 2:45 del 4.º cuarto). 3) Reacción de Jokić y Morant tras el partido. 4) Multa de la NBA en gráfico. 5) Pregunta final al espectador.",
+  "cierre": "Volver al primer fotograma congelado con la pregunta «Who started it?» para enlazar con el inicio.",
+  "clips": "Sin enlace de YouTube verificado: buscar en el canal oficial de la NBA (youtube.com/@NBA) y exigir 1080p+. No usar clips de redes verticales. Buscar: «Jokic Morant ejected Nuggets Blazers 12/15/2026».",
+  "grafismos": "1) Tarjeta de multa «$25,000 / $25,000» al segundo 0-3. 2) Reloj «2:45 Q4» sobre la jugada. 3) Marcador final 120-111. 4) Cita de Adelman sobre la «posición comprometida» como texto.",
+  "titulo_yt": "Jokic and Ja Morant EJECTED after this scuffle 😳",
+  "descripcion": "Nikola Jokic and Ja Morant fined $25K each after the Nuggets-Blazers scuffle 🍿",
+  "hashtags": "#jokic #jamorant #nba #basketball #shorts",
+  "musica": "Tema tenso/oscuro del catálogo del canal (no emocional)",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Versiones distintas sobre quién inició el contacto (Morant dice que Jokić le agarró la cabeza; otros medios hablan de contacto involuntario): no afirmar culpable. Clips de la NBA pueden tener copyright.",
+  "analizado": "2026-12-18T18:40:00Z"
+ },
+ "ec10753561": {
+  "titular": "Flagg firma su primer triple-doble a los 19 años ante LeBron, pero los Mavs pierden",
+  "formato": "INSANE",
+  "resumen": "El 17 de diciembre de 2026, Cooper Flagg firmó 19 puntos, 13 rebotes y 13 asistencias en la derrota de Dallas 111-108 ante los 76ers. Es el sexto adolescente de la historia de la NBA con un triple-doble. LeBron James, rival esa noche con 20 puntos, elogió al rookie. Flagg también cometió 10 pérdidas.",
+  "por_que": "Flagg contra LeBron, récord de adolescentes y la reacción del propio LeBron: encaja con el interés de los aficionados de 15-30 años por la nueva cara de la liga.",
+  "datos_clave": [
+   "19 pts, 13 reb, 13 ast y 10 pérdidas (Yahoo Sports, Bleacher Report)",
+   "Sexto adolescente con triple-doble en la NBA (Bleacher Report)",
+   "76ers 111-108; Maxey 31 y Embiid 30 (Bleacher Report)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Bleacher Report",
+    "u": "https://bleacherreport.com/articles/25546561-mavs-cooper-flagg-joins-luka-exclusive-nba-club-1st-career-triple-double-vs-lebron-76ers"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/mavericks-cooper-flagg-finally-records-033053935.html"
+   },
+   {
+    "n": "SI",
+    "u": "https://www.si.com/nba/mavericks/onsi/cooper-flagg-praised-lebron-james-first-career-triple-double-"
+   }
+  ],
+  "potencial": 8,
+  "duracion": "25-35",
+  "fotograma1": "Flagg tras el rebote número 10 con texto grande «19 YEARS OLD» y «FIRST TRIPLE-DOUBLE»",
+  "gancho": "Cooper Flagg is 19… and LeBron just watched him do THIS.",
+  "estructura": "1) Rebote 10 que cierra el triple-doble (final del 4.º cuarto). 2) Línea estadística en gráfico. 3) Comparativa con LeBron (primer triple-doble después de cumplir 20). 4) Reacción de LeBron en la rueda de prensa. 5) Los 10 turnovers como remate.",
+  "cierre": "Terminar con el rebote del inicio y el texto «Next: the 30-point record», que enlaza con el inicio.",
+  "clips": "Sin enlace de YouTube verificado: buscar en el canal oficial de la NBA (youtube.com/@NBA) y exigir 1080p+. No usar clips de redes verticales. Highlights del partido en NBC Sports Philadelphia (no verificado en YouTube). Buscar rueda de prensa de LeBron sobre Flagg.",
+  "grafismos": "1) Ficha 19/13/13 con contador animado. 2) Cara a cara Flagg-LeBron a su misma edad. 3) Contador «6th teenager ever». 4) Cita de LeBron (solo si se verifica palabra por palabra).",
+  "titulo_yt": "Cooper Flagg just did what LeBron couldn't at 19 🤯",
+  "descripcion": "Cooper Flagg's first triple-double came with LeBron on the other side 🔥",
+  "hashtags": "#cooperflagg #lebronjames #mavericks #nba #shorts",
+  "musica": "Tema épico/ascendente del catálogo del canal",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Las fuentes difieren en el récord de partidos de 30 puntos: no usar ese dato. «Hizo lo que LeBron no pudo» solo vale para el triple-doble a los 19 (LeBron lo logró después de cumplir 20). Solo cita de LeBron si se oye en el clip.",
+  "analizado": "2026-12-18T18:40:00Z"
+ },
+ "5fb1e5c837": {
+  "titular": "Curry deja la puerta abierta a los Juegos Olímpicos de 2028 si le invitan",
+  "formato": "noticia viral",
+  "resumen": "Steph Curry dijo en el podcast Dubs Talk de NBC Sports Bay Area que es una conversación de «never say never», aunque su foco está en la temporada de los Warriors. En el podcast Mind the Game con LeBron y Steve Nash había dicho «never say never, but I highly doubt it». Cumplirá 40 años en marzo de 2028, cuatro meses antes de la ceremonia de apertura de Los Ángeles (14 de julio de 2028).",
+  "por_que": "Curry en los Juegos de Los Ángeles es un tema de debate seguro, con el contraste con el «lo veré desde Cabo» de LeBron.",
+  "datos_clave": [
+   "«It's truly a never-say-never conversation» (Dubs Talk, vía Yahoo Sports)",
+   "Antes: «Never say never, but I highly doubt it» (Mind the Game, vía Yahoo Sports)",
+   "Ceremonia de apertura el 14 de julio de 2028 (Yahoo Sports)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/olympics/articles/warriors-superstar-steph-curry-eyes-073048436.html"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/articles/steph-curry-leaves-door-open-122000670.html"
+   },
+   {
+    "n": "NBC Sports Bay Area",
+    "u": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-2028-la-olympics-draymond-green/1920551/"
+   }
+  ],
+  "potencial": 6,
+  "duracion": "20-30",
+  "fotograma1": "Curry con camiseta de Team USA (montaje) y texto grande «HIGHLY DOUBT IT → NEVER SAY NEVER»",
+  "gancho": "Steph Curry said he 'highly doubts' it… now he's changed his tune.",
+  "estructura": "1) Cita antigua de Mind the Game. 2) LeBron: «I will be watching from Cabo». 3) Curry en Dubs Talk. 4) Cronología hasta julio de 2028. 5) Pregunta al espectador.",
+  "cierre": "Volver a «highly doubt it» con un «…or not?» que enlaza con el inicio.",
+  "clips": "Sin enlace de YouTube verificado: buscar en el canal oficial de la NBA (youtube.com/@NBA) y exigir 1080p+. No usar clips de redes verticales. Buscar los episodios de «Mind the Game» y «Dubs Talk».",
+  "grafismos": "1) Cronología cita antigua → cita nueva. 2) Contador «40 años en 2028». 3) Cara a cara LeBron-Curry con sus respuestas. 4) Cuenta atrás al 14 de julio de 2028.",
+  "titulo_yt": "Steph Curry just changed his answer on the 2028 Olympics 👀",
+  "descripcion": "Steph Curry leaves the door open for LA 2028 🇺🇸",
+  "hashtags": "#stephcurry #warriors #teamusa #nba #shorts",
+  "musica": "Tema del catálogo del canal, tono neutro/épico",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Sin compromiso de Curry: no decir que jugará. Fechas de las citas con incertidumbre en las fuentes; no inventar la fecha de cada cita. No hay enlace de clip verificado.",
+  "analizado": "2026-12-18T18:40:00Z"
  }
 }
