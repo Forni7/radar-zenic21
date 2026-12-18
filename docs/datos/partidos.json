@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:47:46.850313+00:00",
+ "actualizado": "2026-12-18T22:29:36.042198+00:00",
  "lista": [
   {
    "id": "nba-401910133",
@@ -8,6 +8,7 @@
    "corto": "OKC @ CHA",
    "fecha": "2026-12-19T00:00Z",
    "cadenas": [
+    "NBA League Pass",
     "KSBI",
     "Thunder App"
    ],
@@ -40,6 +41,7 @@
    "corto": "NY @ WSH",
    "fecha": "2026-12-19T00:00Z",
    "cadenas": [
+    "NBA League Pass",
     "MNMT"
    ],
    "equipos": [
@@ -102,6 +104,7 @@
    "corto": "UTAH @ BOS",
    "fecha": "2026-12-19T00:30Z",
    "cadenas": [
+    "NBA League Pass",
     "KJZZ-TV",
     "Jazz+"
    ],
@@ -134,6 +137,7 @@
    "corto": "ORL @ BKN",
    "fecha": "2026-12-19T00:30Z",
    "cadenas": [
+    "NBA League Pass",
     "DAZN (YES)"
    ],
    "equipos": [
@@ -164,7 +168,9 @@
    "nombre": "Cleveland Cavaliers at Detroit Pistons",
    "corto": "CLE @ DET",
    "fecha": "2026-12-19T00:30Z",
-   "cadenas": [],
+   "cadenas": [
+    "NBA League Pass"
+   ],
    "equipos": [
     {
      "abr": "CLE",
@@ -194,6 +200,7 @@
    "corto": "LAC @ MIA",
    "fecha": "2026-12-19T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "ClipperVision"
    ],
    "equipos": [
@@ -225,6 +232,7 @@
    "corto": "HOU @ MEM",
    "fecha": "2026-12-19T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "DAZN MEM"
    ],
    "equipos": [
@@ -256,6 +264,7 @@
    "corto": "PHX @ MIL",
    "fecha": "2026-12-19T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "Suns Live",
     "Arizona's Family 3TV",
     "MyMi",
@@ -290,6 +299,7 @@
    "corto": "LAL @ MIN",
    "fecha": "2026-12-19T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "Spectrum Sports Net",
     "Spectrum Sports Net +"
    ],
@@ -322,6 +332,7 @@
    "corto": "SAC @ NO",
    "fecha": "2026-12-19T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "GCSEN",
     "Pelicans.com"
    ],
@@ -354,6 +365,7 @@
    "corto": "CHI @ SA",
    "fecha": "2026-12-19T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "DAZN SAS"
    ],
    "equipos": [
@@ -416,6 +428,7 @@
    "corto": "POR @ CHA",
    "fecha": "2026-12-19T23:00Z",
    "cadenas": [
+    "NBA League Pass",
     "KUNP 16",
     "BlazerVision"
    ],
@@ -447,7 +460,9 @@
    "nombre": "Orlando Magic at Atlanta Hawks",
    "corto": "ORL @ ATL",
    "fecha": "2026-12-20T00:00Z",
-   "cadenas": [],
+   "cadenas": [
+    "NBA League Pass"
+   ],
    "equipos": [
     {
      "abr": "ORL",
@@ -477,6 +492,7 @@
    "corto": "CHI @ DAL",
    "fecha": "2026-12-20T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "KFAA-TV",
     "MavsTV"
    ],
@@ -821,8 +837,9 @@
    "corto": "WSH @ BKN",
    "fecha": "2026-12-20T20:00Z",
    "cadenas": [
-    "DAZN (YES)",
-    "MNMT"
+    "NBA League Pass",
+    "MNMT",
+    "DAZN (YES)"
    ],
    "equipos": [
     {
@@ -852,7 +869,9 @@
    "nombre": "Houston Rockets at Toronto Raptors",
    "corto": "HOU @ TOR",
    "fecha": "2026-12-20T20:30Z",
-   "cadenas": [],
+   "cadenas": [
+    "NBA League Pass"
+   ],
    "equipos": [
     {
      "abr": "HOU",
@@ -882,6 +901,7 @@
    "corto": "PHX @ MEM",
    "fecha": "2026-12-20T21:00Z",
    "cadenas": [
+    "NBA League Pass",
     "Suns Live",
     "Arizona's Family 3TV",
     "DAZN MEM"
@@ -1008,9 +1028,10 @@
    "corto": "UTAH @ CLE",
    "fecha": "2026-12-20T23:00Z",
    "cadenas": [
-    "DAZN CLE",
+    "NBA League Pass",
     "KJZZ-TV",
-    "Jazz+"
+    "Jazz+",
+    "DAZN CLE"
    ],
    "equipos": [
     {
@@ -1040,7 +1061,9 @@
    "nombre": "Sacramento Kings at Miami Heat",
    "corto": "SAC @ MIA",
    "fecha": "2026-12-20T23:00Z",
-   "cadenas": [],
+   "cadenas": [
+    "NBA League Pass"
+   ],
    "equipos": [
     {
      "abr": "SAC",
@@ -1070,6 +1093,7 @@
    "corto": "OKC @ ATL",
    "fecha": "2026-12-21T00:00Z",
    "cadenas": [
+    "NBA League Pass",
     "KSBI",
     "Thunder App"
    ],
@@ -1102,9 +1126,10 @@
    "corto": "SA @ NO",
    "fecha": "2026-12-21T00:00Z",
    "cadenas": [
+    "NBA League Pass",
+    "DAZN SAS",
     "GCSEN",
-    "Pelicans.com",
-    "DAZN SAS"
+    "Pelicans.com"
    ],
    "equipos": [
     {
@@ -1134,7 +1159,9 @@
    "nombre": "Detroit Pistons at Boston Celtics",
    "corto": "DET @ BOS",
    "fecha": "2026-12-21T01:00Z",
-   "cadenas": [],
+   "cadenas": [
+    "NBA League Pass"
+   ],
    "equipos": [
     {
      "abr": "DET",
@@ -1164,6 +1191,7 @@
    "corto": "GS @ MIL",
    "fecha": "2026-12-21T01:00Z",
    "cadenas": [
+    "NBA League Pass",
     "MyMi",
     "Bucks App"
    ],
@@ -1227,8 +1255,9 @@
    "corto": "IND @ LAC",
    "fecha": "2026-12-21T03:00Z",
    "cadenas": [
-    "ClipperVision",
-    "DAZN IND"
+    "NBA League Pass",
+    "DAZN IND",
+    "ClipperVision"
    ],
    "equipos": [
     {
