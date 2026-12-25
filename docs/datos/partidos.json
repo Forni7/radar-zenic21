@@ -1,37 +1,6 @@
 {
- "actualizado": "2026-12-24T21:11:37.261101+00:00",
+ "actualizado": "2026-12-25T01:20:16.015134+00:00",
  "lista": [
-  {
-   "id": "nfl-401873140",
-   "liga": "nfl",
-   "nombre": "Houston Texans at Philadelphia Eagles",
-   "corto": "HOU @ PHI",
-   "fecha": "2026-12-25T01:15Z",
-   "cadenas": [
-    "Prime Video"
-   ],
-   "equipos": [
-    {
-     "abr": "HOU",
-     "nombre": "Houston Texans",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-     "casa": false,
-     "balance": "5-9",
-     "puntos": "0"
-    },
-    {
-     "abr": "PHI",
-     "nombre": "Philadelphia Eagles",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-     "casa": true,
-     "balance": "4-10",
-     "puntos": "0"
-    }
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/24 - 8:15 PM EST",
-   "grande": true
-  },
   {
    "id": "nba-401909097",
    "liga": "nba",
@@ -609,6 +578,674 @@
    "estado": "STATUS_SCHEDULED",
    "estado_txt": "12/26 - 10:30 PM EST",
    "grande": false
+  },
+  {
+   "id": "nfl-401873146",
+   "liga": "nfl",
+   "nombre": "Tampa Bay Buccaneers at Atlanta Falcons",
+   "corto": "TB @ ATL",
+   "fecha": "2026-12-27T18:00Z",
+   "cadenas": [
+    "CBS"
+   ],
+   "equipos": [
+    {
+     "abr": "TB",
+     "nombre": "Tampa Bay Buccaneers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+     "casa": false,
+     "balance": "5-9",
+     "puntos": "0"
+    },
+    {
+     "abr": "ATL",
+     "nombre": "Atlanta Falcons",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+     "casa": true,
+     "balance": "4-10",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 1:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873150",
+   "liga": "nfl",
+   "nombre": "Los Angeles Chargers at Miami Dolphins",
+   "corto": "LAC @ MIA",
+   "fecha": "2026-12-27T18:00Z",
+   "cadenas": [
+    "Fox"
+   ],
+   "equipos": [
+    {
+     "abr": "LAC",
+     "nombre": "Los Angeles Chargers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+     "casa": false,
+     "balance": "2-12",
+     "puntos": "0"
+    },
+    {
+     "abr": "MIA",
+     "nombre": "Miami Dolphins",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+     "casa": true,
+     "balance": "1-13",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 1:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873148",
+   "liga": "nfl",
+   "nombre": "Arizona Cardinals at New Orleans Saints",
+   "corto": "ARI @ NO",
+   "fecha": "2026-12-27T18:00Z",
+   "cadenas": [
+    "Fox"
+   ],
+   "equipos": [
+    {
+     "abr": "ARI",
+     "nombre": "Arizona Cardinals",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+     "casa": false,
+     "balance": "4-10",
+     "puntos": "0"
+    },
+    {
+     "abr": "NO",
+     "nombre": "New Orleans Saints",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+     "casa": true,
+     "balance": "4-10",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 1:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873151",
+   "liga": "nfl",
+   "nombre": "New England Patriots at New York Jets",
+   "corto": "NE @ NYJ",
+   "fecha": "2026-12-27T18:00Z",
+   "cadenas": [
+    "CBS"
+   ],
+   "equipos": [
+    {
+     "abr": "NE",
+     "nombre": "New England Patriots",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+     "casa": false,
+     "balance": "8-6",
+     "puntos": "0"
+    },
+    {
+     "abr": "NYJ",
+     "nombre": "New York Jets",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+     "casa": true,
+     "balance": "5-9",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 1:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873144",
+   "liga": "nfl",
+   "nombre": "Carolina Panthers at Pittsburgh Steelers",
+   "corto": "CAR @ PIT",
+   "fecha": "2026-12-27T18:00Z",
+   "cadenas": [
+    "Fox"
+   ],
+   "equipos": [
+    {
+     "abr": "CAR",
+     "nombre": "Carolina Panthers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+     "casa": false,
+     "balance": "8-6",
+     "puntos": "0"
+    },
+    {
+     "abr": "PIT",
+     "nombre": "Pittsburgh Steelers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+     "casa": true,
+     "balance": "8-5-1",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 1:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873149",
+   "liga": "nfl",
+   "nombre": "Cleveland Browns at Baltimore Ravens",
+   "corto": "CLE @ BAL",
+   "fecha": "2026-12-27T18:00Z",
+   "cadenas": [
+    "CBS"
+   ],
+   "equipos": [
+    {
+     "abr": "CLE",
+     "nombre": "Cleveland Browns",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+     "casa": false,
+     "balance": "8-6",
+     "puntos": "0"
+    },
+    {
+     "abr": "BAL",
+     "nombre": "Baltimore Ravens",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+     "casa": true,
+     "balance": "4-9-1",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 1:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910195",
+   "liga": "nba",
+   "nombre": "Oklahoma City Thunder at Houston Rockets",
+   "corto": "OKC @ HOU",
+   "fecha": "2026-12-27T20:30Z",
+   "cadenas": [
+    "NBA League Pass",
+    "KSBI",
+    "Thunder App"
+   ],
+   "equipos": [
+    {
+     "abr": "OKC",
+     "nombre": "Oklahoma City Thunder",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+     "casa": false,
+     "balance": "16-14",
+     "puntos": "0"
+    },
+    {
+     "abr": "HOU",
+     "nombre": "Houston Rockets",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+     "casa": true,
+     "balance": "22-8",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 3:30 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873152",
+   "liga": "nfl",
+   "nombre": "Tennessee Titans at Las Vegas Raiders",
+   "corto": "TEN @ LV",
+   "fecha": "2026-12-27T21:05Z",
+   "cadenas": [
+    "Fox"
+   ],
+   "equipos": [
+    {
+     "abr": "TEN",
+     "nombre": "Tennessee Titans",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+     "casa": false,
+     "balance": "3-11",
+     "puntos": "0"
+    },
+    {
+     "abr": "LV",
+     "nombre": "Las Vegas Raiders",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+     "casa": true,
+     "balance": "5-9",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 4:05 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873153",
+   "liga": "nfl",
+   "nombre": "San Francisco 49ers at Kansas City Chiefs",
+   "corto": "SF @ KC",
+   "fecha": "2026-12-27T21:25Z",
+   "cadenas": [
+    "CBS"
+   ],
+   "equipos": [
+    {
+     "abr": "SF",
+     "nombre": "San Francisco 49ers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+     "casa": false,
+     "balance": "13-1",
+     "puntos": "0"
+    },
+    {
+     "abr": "KC",
+     "nombre": "Kansas City Chiefs",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+     "casa": true,
+     "balance": "9-5",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 4:25 PM EST",
+   "grande": true
+  },
+  {
+   "id": "nba-401910196",
+   "liga": "nba",
+   "nombre": "Washington Wizards at Cleveland Cavaliers",
+   "corto": "WSH @ CLE",
+   "fecha": "2026-12-27T23:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "MNMT",
+    "DAZN CLE"
+   ],
+   "equipos": [
+    {
+     "abr": "WSH",
+     "nombre": "Washington Wizards",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+     "casa": false,
+     "balance": "11-20",
+     "puntos": "0"
+    },
+    {
+     "abr": "CLE",
+     "nombre": "Cleveland Cavaliers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+     "casa": true,
+     "balance": "14-17",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 6:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910197",
+   "liga": "nba",
+   "nombre": "Charlotte Hornets at Miami Heat",
+   "corto": "CHA @ MIA",
+   "fecha": "2026-12-27T23:00Z",
+   "cadenas": [
+    "NBA League Pass"
+   ],
+   "equipos": [
+    {
+     "abr": "CHA",
+     "nombre": "Charlotte Hornets",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+     "casa": false,
+     "balance": "11-18",
+     "puntos": "0"
+    },
+    {
+     "abr": "MIA",
+     "nombre": "Miami Heat",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+     "casa": true,
+     "balance": "20-10",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 6:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910198",
+   "liga": "nba",
+   "nombre": "Brooklyn Nets at New York Knicks",
+   "corto": "BKN @ NY",
+   "fecha": "2026-12-27T23:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "DAZN (YES)"
+   ],
+   "equipos": [
+    {
+     "abr": "BKN",
+     "nombre": "Brooklyn Nets",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+     "casa": false,
+     "balance": "11-19",
+     "puntos": "0"
+    },
+    {
+     "abr": "NY",
+     "nombre": "New York Knicks",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+     "casa": true,
+     "balance": "15-15",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 6:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910199",
+   "liga": "nba",
+   "nombre": "Milwaukee Bucks at Orlando Magic",
+   "corto": "MIL @ ORL",
+   "fecha": "2026-12-27T23:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "MyMi",
+    "Bucks App"
+   ],
+   "equipos": [
+    {
+     "abr": "MIL",
+     "nombre": "Milwaukee Bucks",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+     "casa": false,
+     "balance": "5-27",
+     "puntos": "0"
+    },
+    {
+     "abr": "ORL",
+     "nombre": "Orlando Magic",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+     "casa": true,
+     "balance": "15-14",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 6:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910200",
+   "liga": "nba",
+   "nombre": "Utah Jazz at Sacramento Kings",
+   "corto": "UTAH @ SAC",
+   "fecha": "2026-12-27T23:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "KJZZ-TV",
+    "Jazz+"
+   ],
+   "equipos": [
+    {
+     "abr": "UTAH",
+     "nombre": "Utah Jazz",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+     "casa": false,
+     "balance": "8-23",
+     "puntos": "0"
+    },
+    {
+     "abr": "SAC",
+     "nombre": "Sacramento Kings",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+     "casa": true,
+     "balance": "4-25",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 6:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910201",
+   "liga": "nba",
+   "nombre": "Portland Trail Blazers at Detroit Pistons",
+   "corto": "POR @ DET",
+   "fecha": "2026-12-28T00:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "BlazerVision"
+   ],
+   "equipos": [
+    {
+     "abr": "POR",
+     "nombre": "Portland Trail Blazers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+     "casa": false,
+     "balance": "17-13",
+     "puntos": "0"
+    },
+    {
+     "abr": "DET",
+     "nombre": "Detroit Pistons",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+     "casa": true,
+     "balance": "17-13",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 7:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910202",
+   "liga": "nba",
+   "nombre": "Atlanta Hawks at San Antonio Spurs",
+   "corto": "ATL @ SA",
+   "fecha": "2026-12-28T00:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "DAZN SAS"
+   ],
+   "equipos": [
+    {
+     "abr": "ATL",
+     "nombre": "Atlanta Hawks",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+     "casa": false,
+     "balance": "18-11",
+     "puntos": "0"
+    },
+    {
+     "abr": "SA",
+     "nombre": "San Antonio Spurs",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+     "casa": true,
+     "balance": "26-6",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 7:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910203",
+   "liga": "nba",
+   "nombre": "Indiana Pacers at Denver Nuggets",
+   "corto": "IND @ DEN",
+   "fecha": "2026-12-28T01:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "DAZN IND"
+   ],
+   "equipos": [
+    {
+     "abr": "IND",
+     "nombre": "Indiana Pacers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+     "casa": false,
+     "balance": "13-17",
+     "puntos": "0"
+    },
+    {
+     "abr": "DEN",
+     "nombre": "Denver Nuggets",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+     "casa": true,
+     "balance": "16-12",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 8:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nfl-401873154",
+   "liga": "nfl",
+   "nombre": "Jacksonville Jaguars at Dallas Cowboys",
+   "corto": "JAX @ DAL",
+   "fecha": "2026-12-28T01:20Z",
+   "cadenas": [
+    "NBC"
+   ],
+   "equipos": [
+    {
+     "abr": "JAX",
+     "nombre": "Jacksonville Jaguars",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+     "casa": false,
+     "balance": "10-4",
+     "puntos": "0"
+    },
+    {
+     "abr": "DAL",
+     "nombre": "Dallas Cowboys",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+     "casa": true,
+     "balance": "5-9",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 8:20 PM EST",
+   "grande": true
+  },
+  {
+   "id": "nba-401910204",
+   "liga": "nba",
+   "nombre": "Minnesota Timberwolves at Golden State Warriors",
+   "corto": "MIN @ GS",
+   "fecha": "2026-12-28T01:30Z",
+   "cadenas": [
+    "NBA League Pass",
+    "DAZN MIN"
+   ],
+   "equipos": [
+    {
+     "abr": "MIN",
+     "nombre": "Minnesota Timberwolves",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+     "casa": false,
+     "balance": "21-10",
+     "puntos": "0"
+    },
+    {
+     "abr": "GS",
+     "nombre": "Golden State Warriors",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+     "casa": true,
+     "balance": "15-15",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 8:30 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910205",
+   "liga": "nba",
+   "nombre": "Philadelphia 76ers at LA Clippers",
+   "corto": "PHI @ LAC",
+   "fecha": "2026-12-28T02:00Z",
+   "cadenas": [
+    "NBA League Pass",
+    "ClipperVision"
+   ],
+   "equipos": [
+    {
+     "abr": "PHI",
+     "nombre": "Philadelphia 76ers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+     "casa": false,
+     "balance": "19-11",
+     "puntos": "0"
+    },
+    {
+     "abr": "LAC",
+     "nombre": "LA Clippers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+     "casa": true,
+     "balance": "6-23",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 9:00 PM EST",
+   "grande": false
+  },
+  {
+   "id": "nba-401910206",
+   "liga": "nba",
+   "nombre": "Memphis Grizzlies at Los Angeles Lakers",
+   "corto": "MEM @ LAL",
+   "fecha": "2026-12-28T02:00Z",
+   "cadenas": [
+    "NBA TV",
+    "Spectrum Sports Net",
+    "Spectrum Sports Net +",
+    "DAZN MEM"
+   ],
+   "equipos": [
+    {
+     "abr": "MEM",
+     "nombre": "Memphis Grizzlies",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+     "casa": false,
+     "balance": "21-11",
+     "puntos": "0"
+    },
+    {
+     "abr": "LAL",
+     "nombre": "Los Angeles Lakers",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+     "casa": true,
+     "balance": "23-7",
+     "puntos": "0"
+    }
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_txt": "12/27 - 9:00 PM EST",
+   "grande": true
   }
  ]
 }
