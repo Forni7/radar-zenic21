@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:18:36.600705+00:00",
+ "actualizado": "2026-12-27T22:58:42.848623+00:00",
  "lista": [
   {
    "id": "nfl-401873146",
@@ -16,20 +16,20 @@
      "nombre": "Tampa Bay Buccaneers",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
      "casa": false,
-     "balance": "5-9",
-     "puntos": "20"
+     "balance": "6-9",
+     "puntos": "26"
     },
     {
      "abr": "ATL",
      "nombre": "Atlanta Falcons",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
      "casa": true,
-     "balance": "4-10",
-     "puntos": "3"
+     "balance": "4-11",
+     "puntos": "9"
     }
    ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_txt": "1:03 - 2nd",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final",
    "grande": false
   },
   {
@@ -47,20 +47,20 @@
      "nombre": "Los Angeles Chargers",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
      "casa": false,
-     "balance": "2-12",
-     "puntos": "12"
+     "balance": "3-12",
+     "puntos": "22"
     },
     {
      "abr": "MIA",
      "nombre": "Miami Dolphins",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
      "casa": true,
-     "balance": "1-13",
-     "puntos": "7"
+     "balance": "1-14",
+     "puntos": "20"
     }
    ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_txt": "2:00 - 2nd",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final",
    "grande": false
   },
   {
@@ -78,20 +78,20 @@
      "nombre": "Arizona Cardinals",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
      "casa": false,
-     "balance": "4-10",
-     "puntos": "13"
+     "balance": "4-11",
+     "puntos": "16"
     },
     {
      "abr": "NO",
      "nombre": "New Orleans Saints",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
      "casa": true,
-     "balance": "4-10",
-     "puntos": "14"
+     "balance": "5-10",
+     "puntos": "41"
     }
    ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_txt": "2:46 - 2nd",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final",
    "grande": false
   },
   {
@@ -109,7 +109,7 @@
      "nombre": "New England Patriots",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
      "casa": false,
-     "balance": "8-6",
+     "balance": "8-7",
      "puntos": "0"
     },
     {
@@ -117,12 +117,12 @@
      "nombre": "New York Jets",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
      "casa": true,
-     "balance": "5-9",
-     "puntos": "14"
+     "balance": "6-9",
+     "puntos": "34"
     }
    ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_txt": "1:22 - 2nd",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final",
    "grande": false
   },
   {
@@ -140,20 +140,20 @@
      "nombre": "Carolina Panthers",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
      "casa": false,
-     "balance": "8-6",
-     "puntos": "7"
+     "balance": "9-6",
+     "puntos": "16"
     },
     {
      "abr": "PIT",
      "nombre": "Pittsburgh Steelers",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
      "casa": true,
-     "balance": "8-5-1",
-     "puntos": "0"
+     "balance": "8-6-1",
+     "puntos": "6"
     }
    ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_txt": "1:13 - 2nd",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final",
    "grande": false
   },
   {
@@ -171,20 +171,20 @@
      "nombre": "Cleveland Browns",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
      "casa": false,
-     "balance": "8-6",
-     "puntos": "6"
+     "balance": "8-7",
+     "puntos": "20"
     },
     {
      "abr": "BAL",
      "nombre": "Baltimore Ravens",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
      "casa": true,
-     "balance": "4-9-1",
-     "puntos": "10"
+     "balance": "5-9-1",
+     "puntos": "23"
     }
    ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_txt": "1:56 - 2nd",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final/OT",
    "grande": false
   },
   {
@@ -205,7 +205,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
      "casa": false,
      "balance": "17-14",
-     "puntos": "0"
+     "puntos": "119"
     },
     {
      "abr": "HOU",
@@ -213,11 +213,11 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
      "casa": true,
      "balance": "22-8",
-     "puntos": "0"
+     "puntos": "102"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/27 - 3:30 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "0.1 - 4th",
    "grande": false
   },
   {
@@ -244,11 +244,11 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
      "casa": true,
      "balance": "5-9",
-     "puntos": "0"
+     "puntos": "16"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/27 - 4:05 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "7:41 - 3rd",
    "grande": false
   },
   {
@@ -267,7 +267,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
      "casa": false,
      "balance": "13-1",
-     "puntos": "0"
+     "puntos": "6"
     },
     {
      "abr": "KC",
@@ -275,11 +275,11 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
      "casa": true,
      "balance": "9-5",
-     "puntos": "0"
+     "puntos": "6"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/27 - 4:25 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "11:10 - 3rd",
    "grande": true
   },
   {
