@@ -6607,5 +6607,128 @@
   "caducidad": "🔴 publicar antes del parte oficial",
   "avisos": "Lesión: tono sobrio. No hay plazo oficial; la frase «un par de semanas» es de un reportero, no del club. Evitar fuentes tipo sportscalendar.io: contradicen a las demás.",
   "analizado": "2026-12-19T07:50:00Z"
+ },
+ "c4a9e6f073": {
+  "titular": "Reaves anota 40 con fiebre alta y los Lakers ganan sin Luka a los Grizzlies",
+  "formato": "INSANE",
+  "resumen": "Austin Reaves anotó 40 puntos en la victoria de los Lakers por 110-98 ante los Grizzlies, tras pasar casi 48 horas en cama con fiebre alta. Estaba en duda y decidió jugar aproximadamente una hora antes del salto inicial. Luka Doncic no jugó por una contusión en el cuádriceps derecho. La victoria cortó una racha de dos derrotas.",
+  "por_que": "Un 'flu game' con 40 puntos y MVP chants es una historia de superación que se entiende en segundos y funciona con el público joven de EE. UU.",
+  "datos_clave": [
+   "40 puntos, 14/22 en tiros, 9 asistencias y 4 triples en 36 minutos (AP/Fox Sports)",
+   "Casi 48 horas en cama con fiebre alta antes del partido (AP/NBA.com)",
+   "Lakers 110-98 Grizzlies; Doncic fuera por contusión en el cuádriceps derecho (BVM Sports)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "NBA.com (AP)",
+    "u": "https://www.nba.com/news/austin-reaves-rises-from-his-sickbed-and-scores-40-points-in-a-skid-snapping-win-for-his-lakers"
+   },
+   {
+    "n": "Fox Sports (AP)",
+    "u": "https://www.foxsports.com/articles/nba/austin-reaves-scores-40-points-while-playing-through-illness-leading-lakers-past-grizzlies-11098"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/austin-reaves-powers-illness-40-062508261.html"
+   }
+  ],
+  "potencial": 8,
+  "duracion": "25-35",
+  "fotograma1": "Reaves pálido recibiendo la ovación en pie, con texto enorme '40 PTS WITH A FEVER 🤒' y contador '48 HOURS IN BED'",
+  "gancho": "He spent two days in bed with a high fever… then dropped 40.",
+  "estructura": "1) Plano de la ovación y el MVP chant (0-6 s). 2) Reaves hablando de la fiebre en la entrevista (6-14 s). 3) Triples y entradas clave del partido (14-26 s). 4) Redick o Reaves sobre jugar sin Luka (26-33 s).",
+  "cierre": "Vuelve al plano de la ovación con el contador en 40 para enlazar con el gancho.",
+  "clips": "Reaves WENT OFF for 40 PTS https://www.youtube.com/watch?v=U3DzxkDWFaA ; Flu game + ovación https://www.youtube.com/watch?v=i7jQ22GM-Hc ; Entrevista postpartido https://www.youtube.com/watch?v=h6IsjzdxWWI ; Redick https://www.youtube.com/watch?v=0qWNOLiUzQw (resolución 1080p+ sin comprobar; verificar antes de editar)",
+  "grafismos": "1) Ficha de Reaves con 14/22, 9 AST, 4 3PM en el segundo 4. 2) Contador '48 hours in bed' al hablar de la fiebre. 3) Marcador final 110-98 al cierre. 4) Cita de Reaves en pantalla.",
+  "titulo_yt": "Reaves dropped 40 while SICK 🤒",
+  "descripcion": "Austin Reaves played through a fever and put up 40 for the Lakers 🔥",
+  "hashtags": "#austinreaves #lakers #nba #basketball #shorts",
+  "musica": "Cinderella de Mac Miller",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Las fuentes discrepan sobre cuántos partidos de 40 puntos lleva Reaves (AP: sexto de su carrera; Lakers Nation: segundo esta temporada): no poner ese dato. Clips de canales de terceros: riesgo de copyright.",
+  "analizado": "2026-12-28T18:50:00Z"
+ },
+ "9a54d9afc4": {
+  "titular": "Kelce hace un gesto obsceno a Bosa en el Chiefs-49ers y casi se lía",
+  "formato": "noticia viral",
+  "resumen": "En el Chiefs-49ers de la semana 16, tras un pase de cuarta oportunidad que Mahomes lanzó a destiempo y un golpe sobre Kelce, este discutió con la defensa rival y le hizo un gesto obsceno a Nick Bosa. Los árbitros no sancionaron el gesto. Se espera una multa de la NFL, aún no confirmada. Tras el partido, según varios medios, ambos se mostraron cordiales.",
+  "por_que": "Peleas y trash talk entre estrellas, con Kelce y Bosa de por medio, es justo el tipo de momento viral de la semana que la gente busca.",
+  "datos_clave": [
+   "Gesto a Bosa tras la discusión en el primer cuarto (Yahoo Sports, The Athletic)",
+   "Sin bandera por el gesto (Pro Football Talk)",
+   "Multa esperada, no confirmada: la cifra habitual ronda los 15.000 $ (Pro Football Talk)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nfl/articles/travis-kelce-flips-middle-finger-221558429.html"
+   },
+   {
+    "n": "Yahoo Sports (casi pelea)",
+    "u": "https://sports.yahoo.com/nfl/articles/travis-kelce-nick-bosa-nearly-220853992.html"
+   },
+   {
+    "n": "The Comeback",
+    "u": "https://thecomeback.com/nfl/kelce-undoubtedly-will-be-fined-travis-kelce-expected-to-face-punishment-after-obscene-gesture.html"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Plano de Kelce encarando a Bosa con texto enorme 'KELCE vs BOSA 😳' (gesto difuminado)",
+  "gancho": "Travis Kelce just lost it on Nick Bosa.",
+  "estructura": "1) Jugada del golpe a Kelce (0-6 s). 2) La discusión y el gesto (6-15 s). 3) Separación de jugadores sin bandera (15-22 s). 4) Abrazo/sonrisas tras el partido, si hay imagen (22-30 s).",
+  "cierre": "Vuelve al primer plano de la cara de Kelce con el texto '$ FINE?' para enlazar.",
+  "clips": "Kelce FLIPS OFF Bosa https://www.youtube.com/shorts/A2qJVcYxXwc ; Kelce vs Bosa https://www.youtube.com/watch?v=B7o9HzzA6Wk (canales de terceros; buscar el vídeo largo oficial de highlights NFL; 1080p+ sin comprobar)",
+  "grafismos": "1) Cara a cara Kelce vs Bosa con dorsales. 2) Contador del reloj/cuarto del incidente. 3) Cartel 'NO FLAG' al mostrar a los árbitros. 4) Cartel de multa esperada (marcado 'expected').",
+  "titulo_yt": "Kelce vs Bosa got HEATED 😳",
+  "descripcion": "Travis Kelce and Nick Bosa nearly brawl in Chiefs vs 49ers 😳",
+  "hashtags": "#traviskelce #nickbosa #chiefs #nfl #shorts",
+  "musica": "Canción de ritmo agresivo del catálogo del canal",
+  "caducidad": "🔴 publicar antes del fin de la semana 17 (se enfría rápido)",
+  "avisos": "No afirmar que la multa está impuesta ni su importe exacto. No dar el marcador final: solo lo vi en una fuente. Difuminar el gesto. Clips de terceros: riesgo de copyright.",
+  "analizado": "2026-12-28T18:50:00Z"
+ },
+ "9200ef384d": {
+  "titular": "Will Howard lanza 4 intercepciones en su primer partido y lo sientan por Allar",
+  "formato": "noticia viral",
+  "resumen": "Will Howard lanzó cuatro intercepciones en su primera titularidad en la NFL y fue sustituido por el rookie Drew Allar en la derrota de los Steelers por 16-6 ante los Panthers (semana 16). Tras el partido dijo: «It sucks, it hurts, but I get it». McCarthy anunció que Allar será el titular en la semana 17 ante los Titans. El partido dejó críticas a la cultura del equipo.",
+  "por_que": "Un debut desastroso con final inmediato es drama puro, y la polémica de los Steelers atrae a mucha gente.",
+  "datos_clave": [
+   "4 intercepciones en su primer partido como titular (Yahoo Sports, NBC Sports)",
+   "Steelers 16-6 Panthers; Allar entró con el equipo perdiendo 16-0 (Yahoo Sports)",
+   "Allar será titular en la semana 17 (Yahoo Sports)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nfl/live/steelers-panthers-score-live-updates-highlights-stats-week-16-will-howard-164700973.html"
+   },
+   {
+    "n": "NBC Sports",
+    "u": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/will-howard-benched-during-four-pick-debut-vs-car"
+   },
+   {
+    "n": "Yahoo Sports (Allar titular)",
+    "u": "https://sports.yahoo.com/nfl/breaking-news/article/drew-allar-will-replace-will-howard-as-steelers-qb-amid-continued-player-criticism-of-team-culture-under-mike-mccarthy-231328534.html"
+   }
+  ],
+  "potencial": 6,
+  "duracion": "20-30",
+  "fotograma1": "Howard con la cabeza baja en la banda y contador gigante '4 INTs 💀'",
+  "gancho": "Four interceptions. First start. Benched.",
+  "estructura": "1) Primera intercepción (0-5 s). 2) Las otras tres en secuencia rápida (5-15 s). 3) Cambio por Allar (15-21 s). 4) Cita de Howard en la sala de prensa (21-28 s).",
+  "cierre": "Vuelve al contador en 4 INTs con la frase de Howard.",
+  "clips": "4 INTs análisis https://www.youtube.com/watch?v=tkxw8DSUBTc ; Resumen Panthers vs Steelers https://www.youtube.com/watch?v=9h9_SNI6e3s (1080p+ sin comprobar; buscar highlights oficiales NFL)",
+  "grafismos": "1) Contador de intercepciones 1-4 sincronizado con cada jugada. 2) Marcador 16-0 al entrar Allar. 3) Cita de Howard en pantalla. 4) Cara a cara Howard vs Allar.",
+  "titulo_yt": "Will Howard threw 4 INTs in his FIRST START 💀",
+  "descripcion": "Will Howard's debut for the Steelers went wrong fast 😳",
+  "hashtags": "#willhoward #steelers #nfl #football #shorts",
+  "musica": "Cinderella de Mac Miller",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Tono sobrio, sin burlas. Ignorar vídeos con títulos de 'retirada': falsos. No poner estadística de pases (solo la vi en una fuente). Clips de terceros: riesgo de copyright.",
+  "analizado": "2026-12-28T18:50:00Z"
  }
 }
