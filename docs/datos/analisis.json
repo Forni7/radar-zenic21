@@ -6730,5 +6730,198 @@
   "caducidad": "🟡 publicar esta semana",
   "avisos": "Tono sobrio, sin burlas. Ignorar vídeos con títulos de 'retirada': falsos. No poner estadística de pases (solo la vi en una fuente). Clips de terceros: riesgo de copyright.",
   "analizado": "2026-12-28T18:50:00Z"
+ },
+ "388450ec37": {
+  "titular": "Gonzalez (Patriots) multado con 23.882 $ por el golpe a Mahomes y lo apelará",
+  "formato": "noticia viral",
+  "resumen": "El 21 de diciembre de 2026, en el 23-20 de los Patriots sobre los Chiefs, Christian Gonzalez golpeó a Mahomes en la última jugada cuando intentaba asegurar un pase hacia atrás. Le señalaron unnecessary roughness y los Chiefs tuvieron un intento de gol de campo de 68 yardas que Justin Tucker falló. La NFL le multó con 23.882 $ por uso del casco, la mayor multa de la semana 15, y él dijo que apelará: lo llamó «laughable» en un post de Instagram que borró después.",
+  "por_que": "Mahomes + un golpe polémico + un jugador que desafía a la NFL: es debate puro de comentarios y se entiende en un segundo con la jugada.",
+  "datos_clave": [
+   "Multa de 23.882 $ por uso del casco, la mayor de la semana 15 (Yahoo Sports, Fox 4 KC)",
+   "Partido: Patriots 23, Chiefs 20, 21 dic (Yahoo Sports, NBC Sports)",
+   "Intento de gol de campo de 68 yardas de Tucker tras la falta, fallado (NBC Sports/PFT)",
+   "Gonzalez dice que fue un «safe tackle» y apelará (Bleacher Report)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nfl/articles/christian-gonzalez-plans-appeal-fine-100000802.html"
+   },
+   {
+    "n": "NBC Sports (PFT)",
+    "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-hit-on-patrick-mahomes-gave-chiefs-a-last-ditch-field-goal-attampt"
+   },
+   {
+    "n": "Bleacher Report",
+    "u": "https://bleacherreport.com/articles/25548516-patriots-christian-gonzalez-appeal-nfl-fine-patrick-mahomes-hit-calls-play-safe-tackle"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Plano de la jugada en el instante del impacto, con texto enorme '$23,882 FINE 😳' sobre Mahomes en el suelo",
+  "gancho": "This hit on Mahomes just cost him $23,882.",
+  "estructura": "1) Impacto a Mahomes en la última jugada (0-5 s). 2) Bandera y gol de campo de 68 yardas fallado (5-14 s). 3) Multa y reacción de Gonzalez (14-24 s). 4) Pregunta final: ¿golpe legal o no?",
+  "cierre": "Vuelve al impacto en cámara lenta con el contador de la multa, para que se vea otra vez y se debata en comentarios.",
+  "clips": "https://www.youtube.com/shorts/-d4nPbsSBBY (Short sobre la jugada; resolución sin verificar). Falta localizar el vídeo largo oficial NFL de la jugada en 1080p+ y la declaración de Gonzalez.",
+  "grafismos": "1) Contador de la multa 23.882 $ en el segundo 3. 2) Marcador 23-20 con el reloj a cero. 3) Distancia 68 yd del intento de Tucker. 4) Cita «laughable» solo si se verifica en vídeo.",
+  "titulo_yt": "Christian Gonzalez got FINED for this hit on Mahomes 😳",
+  "descripcion": "Christian Gonzalez says the Mahomes hit was a safe tackle and will appeal 🏈",
+  "hashtags": "#christiangonzalez #patrickmahomes #patriots #nfl #shorts",
+  "musica": "Tema de tensión del catálogo del canal",
+  "caducidad": "🟡 publicar esta semana (hasta que se resuelva la apelación)",
+  "avisos": "No decir que la multa es injusta como hecho: es su opinión. La cita de Instagram fue borrada; solo la reportan medios. Clip sin verificar en 1080p y posible copyright NFL.",
+  "analizado": "2026-12-29T07:50:00Z"
+ },
+ "dc35fc5f01": {
+  "titular": "Curry se hiperextiende la rodilla derecha: contusión ósea y 'day-to-day'",
+  "formato": "noticia viral",
+  "resumen": "El 27 de diciembre de 2026, en el 105-104 de los Warriors sobre los Timberwolves, Stephen Curry se hiperextendió la rodilla derecha, pasó brevemente al vestuario y volvió a jugar. La resonancia y el TAC mostraron una contusión ósea sin daño estructural. Está day-to-day, no viajó con el equipo y se perdió el partido del lunes en Phoenix ante los Suns.",
+  "por_que": "Es la lesión de la mayor estrella del baloncesto y todo el mundo quiere saber si se pierde partidos; el gancho es inmediato.",
+  "datos_clave": [
+   "Hiperextensión de rodilla derecha en el 105-104 ante Minnesota, 27 dic (Yahoo Sports, ClutchPoints)",
+   "Resonancia y TAC: contusión ósea, sin daño estructural (NBA.com, Yahoo Sports)",
+   "Fuera ante los Suns el lunes; day-to-day (NBA.com)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "NBA.com",
+    "u": "https://www.nba.com/news/warriors-stephen-curry-to-get-mri-on-right-knee-will-miss-game-vs-suns"
+   },
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wild-warriors-rally-sparked-by-yaxel-lendeborg-044853526.html"
+   },
+   {
+    "n": "ClutchPoints",
+    "u": "https://clutchpoints.com/nba/golden-state-warriors/warriors-news-stephen-curry-knee-injury-in-t-wolves-win"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Plano de Curry agarrándose la rodilla en el suelo, con texto grande 'CURRY HURT 😟' y 'MRI RESULTS'",
+  "gancho": "Steph Curry just went down… and the Warriors held their breath.",
+  "estructura": "1) La lesión en cancha (0-6 s). 2) Vuelve al partido (6-14 s). 3) Resultado de las pruebas: contusión ósea (14-22 s). 4) Se pierde el partido ante Phoenix (22-30 s).",
+  "cierre": "Vuelve al plano de la caída con el texto 'DAY-TO-DAY' para enlazar con el gancho.",
+  "clips": "Falta localizar el clip oficial NBA/House of Highlights de la lesión en YouTube 1080p+ (en las noticias aparece el vídeo 'STEPH CURRY HURT' de House of Highlights; enlace no verificado).",
+  "grafismos": "1) Ficha de Curry con marcador 105-104. 2) Diagrama de rodilla derecha con 'bone bruise'. 3) Rótulo 'DAY-TO-DAY' en el segundo 20.",
+  "titulo_yt": "Steph Curry's knee scare vs Timberwolves 😟",
+  "descripcion": "Stephen Curry hyperextended his knee but scans show no structural damage 🙏",
+  "hashtags": "#stephencurry #warriors #nba #basketball #shorts",
+  "musica": "Cinderella de Mac Miller",
+  "caducidad": "🔴 publicar antes de que se confirme su regreso",
+  "avisos": "Tono sobrio. Un medio habló al principio de tobillo: es erróneo, es la rodilla. No prometer fechas de regreso.",
+  "analizado": "2026-12-29T07:50:00Z"
+ },
+ "52b9a654fc": {
+  "titular": "Los Nuggets cortan a DeMar DeRozan tras retirarse él mismo de un partido",
+  "formato": "noticia viral",
+  "resumen": "Denver y DeMar DeRozan acordaron separarse y los Nuggets confirmaron su liberación. Según los medios, DeRozan se retiró del partido en Los Ángeles ante los Lakers tras unos seis minutos en la primera parte, no viajó a Golden State en Navidad y se mantuvo alejado del equipo. Promediaba 9,8 puntos en 26 partidos. Si pasa waivers será agente libre.",
+  "por_que": "Una estrella veterana que se marcha de un equipo contender en pleno curso genera debate inmediato sobre dónde fichará.",
+  "datos_clave": [
+   "Salida de mutuo acuerdo confirmada por Denver (Yahoo Sports, Hoops Rumors)",
+   "9,8 pts, 2,3 reb y 2,2 ast en 26 partidos (Yahoo Sports)",
+   "Cifra del contrato sin aclarar: 2,45 M$ de cap hit según Hoops Rumors frente a 3,9 M$ según AOL"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-to-reportedly-waive-demar-derozan-after-mutual-decision-to-part-ways-193341864.html"
+   },
+   {
+    "n": "Hoops Rumors",
+    "u": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html"
+   }
+  ],
+  "potencial": 6,
+  "duracion": "20-30",
+  "fotograma1": "Foto de DeRozan con la camiseta de Denver y texto grande 'RELEASED 🚨'",
+  "gancho": "DeMar DeRozan just got cut by the Nuggets.",
+  "estructura": "1) Anuncio (0-5 s). 2) Salida del partido ante los Lakers (5-14 s). 3) Estadísticas en Denver (14-22 s). 4) ¿Dónde fichará? (22-30 s).",
+  "cierre": "Vuelve a la foto con el texto '¿Dónde juega ahora?' para invitar a comentar.",
+  "clips": "Falta localizar clips 1080p+ (rueda de prensa de David Adelman y jugadas del partido ante los Lakers). Sin enlaces verificados.",
+  "grafismos": "1) Ficha con 9,8 pts / 2,3 reb / 2,2 ast. 2) Cronología: miércoles Lakers, jueves sin viajar, liberación. 3) Mapa de equipos candidatos solo si hay fuente.",
+  "titulo_yt": "DeMar DeRozan gets CUT by the Nuggets 🚨",
+  "descripcion": "DeMar DeRozan and the Nuggets part ways after he left the Lakers game early 🏀",
+  "hashtags": "#demarderozan #nuggets #nba #basketball #shorts",
+  "musica": "Catálogo del canal, tono sobrio",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "No especular con su destino ni con el motivo de su retirada. Contrato sin cifra confirmada: no ponerla.",
+  "analizado": "2026-12-29T07:50:00Z"
+ },
+ "ee754a284e": {
+  "titular": "Jarrett Allen jugó con Converse Chuck Taylor y Mitchell: «Never do that again»",
+  "formato": "gracioso",
+  "resumen": "En la victoria de los Cavaliers 123-104 ante los Wizards, Jarrett Allen jugó con unas Converse Chuck Taylor All Star negras en vez de sus Nike Kyrie 3 y firmó 16 puntos, 10 rebotes, 2 asistencias y 2 robos. Donovan Mitchell, que anotó 34, creyó que eran solo para el calentamiento y bromeó después con que le dijo que no lo volviera a hacer. Allen lo explicó con: «It's just one of them days».",
+  "por_que": "Es una anécdota absurda con remate, contada por el propio Mitchell: justo el tipo de historia graciosa que funciona.",
+  "datos_clave": [
+   "Cavaliers 123, Wizards 104; Allen 16 pts, 10 reb; Mitchell 34 (Yahoo Sports)",
+   "Primer jugador desde Tree Rollins en 1979 con Chuck Taylor en la NBA según un informe (Yahoo/SI): sin confirmar en fuente primaria",
+   "Cita de Allen: «It's just one of them days» (Yahoo Sports)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "Yahoo Sports",
+    "u": "https://sports.yahoo.com/nba/articles/donovan-mitchell-blunt-message-jarrett-170600852.html"
+   },
+   {
+    "n": "Hypebeast",
+    "u": "https://hypebeast.com/2026/12/jarrett-allen-converse-chuck-taylor-all-star-cavaliers-wizards"
+   },
+   {
+    "n": "Sports Illustrated",
+    "u": "https://www.si.com/fannation/sneakers/on-court/why-jarrett-allen-played-in-converse-chuck-taylor-all-stars"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Primer plano de las Chuck Taylor de Allen en la pista, con texto grande 'CONVERSE IN THE NBA 😭'",
+  "gancho": "Jarrett Allen wore CHUCK TAYLORS in an NBA game.",
+  "estructura": "1) Zapatillas en cancha (0-5 s). 2) Mitchell cuenta su reacción en la entrevista, clip de @Tony_Pesta/NBA (5-18 s). 3) Resultado: doble-doble y victoria (18-25 s). 4) Respuesta de Allen (25-30 s).",
+  "cierre": "Vuelve al plano de las zapatillas con 'Never do that again' como remate.",
+  "clips": "Entrevista a Mitchell: vídeo de NBA (YouTube) citado en el radar, enlace sin verificar. Falta una jugada de Allen en 1080p+.",
+  "grafismos": "1) Comparación Nike Kyrie 3 vs Chuck Taylor. 2) Línea estadística 16/10/2/2. 3) Cita de Mitchell en pantalla. 4) Dato de Tree Rollins solo si se verifica.",
+  "titulo_yt": "Jarrett Allen wore CONVERSE in an NBA game 😭",
+  "descripcion": "Donovan Mitchell reacts to Jarrett Allen's Chuck Taylors 😂",
+  "hashtags": "#jarrettallen #donovanmitchell #cavaliers #nba #shorts",
+  "musica": "Tema ligero del catálogo del canal",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "La cita exacta de Mitchell lleva palabrotas y varía según el medio: usar la del vídeo. El dato de Tree Rollins no está verificado en fuente primaria.",
+  "analizado": "2026-12-29T07:50:00Z"
+ },
+ "676902cffa": {
+  "titular": "Shaq visita en persona a un niño autista tras el llamamiento viral de su madre",
+  "formato": "superación",
+  "resumen": "El 27 de diciembre de 2026, Shaquille O'Neal visitó la casa de Montana, un niño autista no verbal, después de que su madre, Alicia Howard, publicara un llamamiento viral. Según Complex, Shaq había prometido antes un regalo y finalmente se presentó en persona. Howard publicó las imágenes y le dio las gracias públicamente.",
+  "por_que": "Shaq + una historia emotiva y positiva con vídeo real: gran potencial de compartir, pero depende de conseguir las imágenes.",
+  "datos_clave": [
+   "Visita el 27 dic a la casa de Montana, niño autista no verbal (Complex)",
+   "Imágenes publicadas por la madre en Instagram (Complex)"
+  ],
+  "verificacion": "anunciado",
+  "fuentes": [
+   {
+    "n": "Complex",
+    "u": "https://www.complex.com/sports/a/jose-martinez/shaquille-oneal-montana-autistic-child-surprise-visit"
+   }
+  ],
+  "potencial": 5,
+  "duracion": "20-30",
+  "fotograma1": "Imagen de Shaq entrando por la puerta de la casa con texto grande 'SHAQ SHOWED UP 💙'",
+  "gancho": "A mom asked Shaq for help… and he showed up at the door.",
+  "estructura": "1) Llamamiento de la madre (0-8 s). 2) Shaq aparece (8-18 s). 3) Reacción del niño y mensaje de agradecimiento (18-30 s).",
+  "cierre": "Vuelve al plano de la puerta con la cita de agradecimiento de Howard.",
+  "clips": "Sin clip en YouTube 1080p+ localizado: el vídeo original está en Instagram de la madre. Potencial bajado por esto.",
+  "grafismos": "1) Cronología llamamiento → visita. 2) Cita de agradecimiento de Howard. 3) Rótulo 'Dec 27'.",
+  "titulo_yt": "Shaq SHOWED UP at this kid's door 💙",
+  "descripcion": "Shaquille O'Neal surprises an autistic fan after his mom's viral plea 🙏",
+  "hashtags": "#shaq #shaquilleoneal #nba #basketball #shorts",
+  "musica": "Cinderella de Mac Miller",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Una sola fuente (Complex); el resto son reescrituras. Tema sensible: tono sobrio, sin bromas, y pedir permiso para usar imágenes de un menor. No ponerlo como 'hilarious'.",
+  "analizado": "2026-12-29T07:50:00Z"
  }
 }
