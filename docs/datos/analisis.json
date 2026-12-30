@@ -6923,5 +6923,50 @@
   "caducidad": "🟡 publicar esta semana",
   "avisos": "Una sola fuente (Complex); el resto son reescrituras. Tema sensible: tono sobrio, sin bromas, y pedir permiso para usar imágenes de un menor. No ponerlo como 'hilarious'.",
   "analizado": "2026-12-29T07:50:00Z"
+ },
+ "ed4bf5b4ad": {
+  "titular": "Gobert, a un dedo del pie de su primer triple en la NBA: anulado por pisar la línea",
+  "formato": "gracioso",
+  "resumen": "El 28 de diciembre de 2026, en la victoria de Minnesota en Denver (113-101), Rudy Gobert metió lo que parecía el primer triple de su carrera en la NBA, pero la repetición mostró que pisaba la línea y se contó como un dos. Terminó con 17 puntos y 20 rebotes. Sigue sin ningún triple anotado en temporada regular. Ojo: el vídeo viral que circula con el título «FINALLY makes his first-ever three» no coincide con lo que cuentan ESPN, Yahoo y AP.",
+  "por_que": "Meme viviente de la NBA a un centímetro de romper su maldición, con remate cruel (la zapatilla en la línea) que se entiende en 3 segundos.",
+  "datos_clave": [
+   "La canasta se anotó como tiro de 2 porque el pie tocaba la línea (ESPN, Yahoo/AP)",
+   "Minnesota ganó 113-101 en Denver; Gobert: 17 puntos y 20 rebotes (resumen de búsqueda sobre cobertura de AP/ESPN)",
+   "Sigue 0 de 26 en triples de temporada regular según ESPN; AP lo cifra 0 de 4 esta temporada (cifras no coinciden: no usar en gráfico sin recontar)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line"
+   },
+   {
+    "n": "Yahoo Sports (AP)",
+    "u": "https://sports.yahoo.com/nba/articles/toe-away-rudy-gobert-long-080114495.html"
+   },
+   {
+    "n": "U.S. News (AP)",
+    "u": "https://www.usnews.com/news/sports/articles/2026-12-29/a-toe-away-rudy-goberts-long-awaited-first-nba-3-pointer-gets-wiped-out-with-sneaker-on-the-line"
+   },
+   {
+    "n": "DAZN",
+    "u": "https://www.dazn.com/en-US/news/basketball/rudy-gobert-first-three-pointer-minnesota-timberwolves-denver-nuggets/1wx4o7hd7a25z12t3t3f75s7h7"
+   }
+  ],
+  "potencial": 7,
+  "duracion": "20-30",
+  "fotograma1": "Plano de la repetición con la zapatilla de Gobert sobre la línea, zoom y texto enorme 'ONE TOE 💀'",
+  "gancho": "Rudy Gobert was one toe away from history.",
+  "estructura": "1) La jugada en directo y la reacción del banquillo. 2) Repetición ralentizada con zoom a la línea. 3) Anuncio del triple anulado, a dos. 4) Contexto: 0 triples en la NBA. 5) Reacción de Gobert o de Minnesota tras el partido (buscar en rueda de prensa).",
+  "cierre": "Vuelve a la zapatilla sobre la línea con el texto 'ONE TOE', enlazando con el gancho.",
+  "clips": "Clip pendiente: no se ha podido confirmar ningún enlace de YouTube en 1080p+. Buscar en los canales oficiales NBA, Timberwolves y House of Highlights 'Gobert toe three Nuggets'.",
+  "grafismos": "1) Contador de triples de Gobert en la NBA en el segundo 2 (cifra por confirmar). 2) Zoom con círculo sobre la línea en la repetición. 3) Marcador final 113-101 con su línea 17 pts / 20 reb al cierre.",
+  "titulo_yt": "Gobert was ONE TOE away from his first NBA three 💀",
+  "descripcion": "Rudy Gobert's first NBA three gets wiped out by his own toe 😭🏀",
+  "hashtags": "#rudygobert #timberwolves #nba #basketball #shorts",
+  "musica": "Canción de tono cómico del catálogo del canal (no verificada)",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "No decir que ha metido su primer triple: NO lo ha hecho. El triple de 2023 fue con Francia (FIBA), no en la NBA. Las cifras de intentos fallados difieren entre ESPN (0-26) y AP (0-4 esta temporada): no ponerlas sin recontar. Sin clip verificado en 1080p; revisar copyright de la NBA.",
+  "analizado": "2026-12-30T07:55:00Z"
  }
 }
