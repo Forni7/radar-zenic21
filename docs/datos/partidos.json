@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T16:49:38.579525+00:00",
+ "actualizado": "2026-12-31T22:20:25.823814+00:00",
  "lista": [
   {
    "id": "nba-401910226",
@@ -17,20 +17,20 @@
      "nombre": "San Antonio Spurs",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "casa": false,
-     "balance": "29-6",
-     "puntos": "0"
+     "balance": "30-6",
+     "puntos": "115"
     },
     {
      "abr": "CHA",
      "nombre": "Charlotte Hornets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
      "casa": true,
-     "balance": "14-18",
-     "puntos": "0"
+     "balance": "14-19",
+     "puntos": "93"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/31 - 1:00 PM EST",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final",
    "grande": true
   },
   {
@@ -50,20 +50,20 @@
      "nombre": "Milwaukee Bucks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "casa": false,
-     "balance": "5-29",
-     "puntos": "0"
+     "balance": "5-30",
+     "puntos": "111"
     },
     {
      "abr": "ATL",
      "nombre": "Atlanta Hawks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
      "casa": true,
-     "balance": "19-13",
-     "puntos": "0"
+     "balance": "20-13",
+     "puntos": "128"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/31 - 3:00 PM EST",
+   "estado": "STATUS_FINAL",
+   "estado_txt": "Final",
    "grande": false
   },
   {
@@ -84,7 +84,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
      "casa": false,
      "balance": "6-26",
-     "puntos": "0"
+     "puntos": "119"
     },
     {
      "abr": "CLE",
@@ -92,11 +92,11 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
      "casa": true,
      "balance": "15-18",
-     "puntos": "0"
+     "puntos": "133"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/31 - 3:00 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "1:19 - 4th",
    "grande": false
   },
   {
@@ -115,7 +115,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
      "casa": false,
      "balance": "17-15",
-     "puntos": "0"
+     "puntos": "131"
     },
     {
      "abr": "IND",
@@ -123,11 +123,11 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
      "casa": true,
      "balance": "15-18",
-     "puntos": "0"
+     "puntos": "98"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/31 - 3:00 PM EST",
+   "estado": "STATUS_IN_PROGRESS",
+   "estado_txt": "2:37 - 4th",
    "grande": false
   },
   {
@@ -146,7 +146,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
      "casa": false,
      "balance": "18-13",
-     "puntos": "0"
+     "puntos": "53"
     },
     {
      "abr": "MIN",
@@ -154,11 +154,11 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
      "casa": true,
      "balance": "22-12",
-     "puntos": "0"
+     "puntos": "53"
     }
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_txt": "12/31 - 4:00 PM EST",
+   "estado": "STATUS_HALFTIME",
+   "estado_txt": "Halftime",
    "grande": true
   },
   {
@@ -342,7 +342,7 @@
      "nombre": "San Antonio Spurs",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
      "casa": false,
-     "balance": "29-6",
+     "balance": "30-6",
      "puntos": "0"
     },
     {
@@ -444,7 +444,7 @@
      "nombre": "Milwaukee Bucks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
      "casa": true,
-     "balance": "5-29",
+     "balance": "5-30",
      "puntos": "0"
     }
    ],
@@ -542,7 +542,7 @@
      "nombre": "Charlotte Hornets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
      "casa": true,
-     "balance": "14-18",
+     "balance": "14-19",
      "puntos": "0"
     }
    ],
@@ -703,7 +703,7 @@
      "nombre": "Atlanta Hawks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
      "casa": true,
-     "balance": "19-13",
+     "balance": "20-13",
      "puntos": "0"
     }
    ],
