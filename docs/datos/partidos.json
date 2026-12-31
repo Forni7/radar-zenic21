@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:52:58.151571+00:00",
+ "actualizado": "2026-12-31T08:48:17.086896+00:00",
  "lista": [
   {
    "id": "nba-401910226",
@@ -220,7 +220,7 @@
      "nombre": "New Orleans Pelicans",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "casa": true,
-     "balance": "8-26",
+     "balance": "8-27",
      "puntos": "0"
     }
    ],
@@ -309,7 +309,7 @@
      "nombre": "New York Knicks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
      "casa": false,
-     "balance": "16-16",
+     "balance": "17-16",
      "puntos": "0"
     },
     {
@@ -317,7 +317,7 @@
      "nombre": "Phoenix Suns",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
      "casa": true,
-     "balance": "16-16",
+     "balance": "17-16",
      "puntos": "0"
     }
    ],
@@ -350,7 +350,7 @@
      "nombre": "Washington Wizards",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
      "casa": true,
-     "balance": "12-21",
+     "balance": "12-22",
      "puntos": "0"
     }
    ],
@@ -379,7 +379,7 @@
      "nombre": "Detroit Pistons",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
      "casa": true,
-     "balance": "19-13",
+     "balance": "20-13",
      "puntos": "0"
     }
    ],
@@ -411,7 +411,7 @@
      "nombre": "Toronto Raptors",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
      "casa": true,
-     "balance": "13-19",
+     "balance": "14-19",
      "puntos": "0"
     }
    ],
@@ -436,7 +436,7 @@
      "nombre": "Philadelphia 76ers",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
      "casa": false,
-     "balance": "22-11",
+     "balance": "22-12",
      "puntos": "0"
     },
     {
@@ -478,7 +478,7 @@
      "nombre": "Houston Rockets",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
      "casa": true,
-     "balance": "22-10",
+     "balance": "22-11",
      "puntos": "0"
     }
    ],
@@ -503,7 +503,7 @@
      "nombre": "Boston Celtics",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
      "casa": false,
-     "balance": "24-8",
+     "balance": "25-8",
      "puntos": "0"
     },
     {
@@ -511,7 +511,7 @@
      "nombre": "Utah Jazz",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
      "casa": true,
-     "balance": "9-24",
+     "balance": "9-25",
      "puntos": "0"
     }
    ],
@@ -596,7 +596,7 @@
      "nombre": "New York Knicks",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
      "casa": false,
-     "balance": "16-16",
+     "balance": "17-16",
      "puntos": "0"
     },
     {
@@ -670,7 +670,7 @@
      "nombre": "New Orleans Pelicans",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
      "casa": true,
-     "balance": "8-26",
+     "balance": "8-27",
      "puntos": "0"
     }
    ],
@@ -736,7 +736,7 @@
      "nombre": "Chicago Bulls",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
      "casa": true,
-     "balance": "13-19",
+     "balance": "13-20",
      "puntos": "0"
     }
    ],
@@ -763,7 +763,7 @@
      "nombre": "Utah Jazz",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
      "casa": false,
-     "balance": "9-24",
+     "balance": "9-25",
      "puntos": "0"
     },
     {
@@ -834,7 +834,7 @@
      "nombre": "Golden State Warriors",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
      "casa": true,
-     "balance": "16-17",
+     "balance": "17-17",
      "puntos": "0"
     }
    ],
@@ -867,7 +867,7 @@
      "nombre": "Phoenix Suns",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
      "casa": true,
-     "balance": "16-16",
+     "balance": "17-16",
      "puntos": "0"
     }
    ],
@@ -892,7 +892,7 @@
      "nombre": "Boston Celtics",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
      "casa": false,
-     "balance": "24-8",
+     "balance": "25-8",
      "puntos": "0"
     },
     {
