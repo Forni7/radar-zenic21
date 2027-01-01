@@ -6968,5 +6968,120 @@
   "caducidad": "🟡 publicar esta semana",
   "avisos": "No decir que ha metido su primer triple: NO lo ha hecho. El triple de 2023 fue con Francia (FIBA), no en la NBA. Las cifras de intentos fallados difieren entre ESPN (0-26) y AP (0-4 esta temporada): no ponerlas sin recontar. Sin clip verificado en 1080p; revisar copyright de la NBA.",
   "analizado": "2026-12-30T07:55:00Z"
+ },
+ "cb9bfd4e16": {
+  "titular": "La NFL multa con 100.000 $ a George Pickens por no hablar con la prensa",
+  "formato": "noticia viral",
+  "resumen": "El 30 de diciembre de 2026, AP y el Fort Worth Star-Telegram informaron de que la NFL multó con 100.000 dólares al receptor de los Cowboys George Pickens por incumplir la política de medios de la liga. Llevaba más de un mes sin hablar con los periodistas y había recibido un aviso la semana anterior. Puede apelar y las multas podrían aumentar si sigue sin comparecer.",
+  "por_que": "Una multa de seis cifras a una estrella de los Cowboys por callarse es raro y genera debate inmediato sobre su futuro y su contrato.",
+  "datos_clave": [
+   "Multa de 100.000 $ por violar la política de medios (AP / CBS Texas)",
+   "Pickens fue avisado la semana anterior (AP)",
+   "Puede apelar (AP)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "AP vía Fox Sports",
+    "u": "https://www.foxsports.com/articles/nfl/cowboys-receiver-george-pickens-is-fined-100000-for-violating-nfls-media-policy-ap-sources-say"
+   },
+   {
+    "n": "CBS News Texas",
+    "u": "https://www.cbsnews.com/texas/news/cowboys-receiver-george-pickens-fined-nfl-media-policy-12-30-26/"
+   },
+   {
+    "n": "TSN",
+    "u": "https://www.tsn.ca/nfl/article/cowboys-wr-pickens-fined-100k-for-violating-nfls-media-policy-n1-50922942/"
+   }
+  ],
+  "potencial": 6,
+  "fotograma1": "Plano de Pickens con texto grande '$100,000 FINE' sobre fondo oscuro",
+  "gancho": "The NFL just fined George Pickens $100,000 for NOT talking.",
+  "estructura": "1) Titular con la cifra. 2) Clip de Pickens en zona mixta o jugada destacada. 3) Cronología: más de un mes sin hablar, aviso, multa. 4) Reacción de analistas. 5) Pregunta sobre su futuro.",
+  "cierre": "Vuelve al gráfico de los $100,000 y pregunta si hablará la próxima semana.",
+  "clips": "Pendiente: no se ha verificado ningún clip en 1080p+. Candidato de reacción (calidad sin comprobar, comentario ajeno): https://www.youtube.com/watch?v=k2vmaNN-ExI. Buscar jugadas de Pickens en el canal oficial de la NFL.",
+  "grafismos": "Contador de multa $100,000 (0:00); cronología de la multa (0:10); ficha de Pickens con equipo y posición (0:05)",
+  "titulo_yt": "Pickens got FINED $100,000 for this 😳",
+  "descripcion": "George Pickens fined $100K by the NFL for skipping the media 💰",
+  "hashtags": "#georgepickens #cowboys #nfl #football #shorts",
+  "musica": "Catálogo del canal: tema tenso tipo trap",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Las fuentes discrepan en cuándo fue la última multa de este tipo (2014, 2019 o hace 12 años): no mencionarlo. Clips sin verificar; comentarios de terceros pueden dar copyright.",
+  "duracion": "20-40",
+  "analizado": "2027-01-01T07:50:00Z"
+ },
+ "f1b1e4ba4d": {
+  "titular": "Bills-Broncos en Netflix: 36 millones de espectadores, récord de streaming NFL",
+  "formato": "noticia viral",
+  "resumen": "La victoria de los Bills 24-20 ante los Broncos el día de Navidad promedió 36 millones de espectadores en EE. UU. en Netflix, según Nielsen y Netflix. Es el récord de streaming de la NFL y el partido de Navidad más visto. Superó los 33,1 millones de un Vikings-Bengals de 1989.",
+  "por_que": "Las cifras récord y el duelo Josh Allen se entienden en segundos y se ilustran muy bien con gráficos.",
+  "datos_clave": [
+   "36 M de espectadores medios en EE. UU. (Nielsen/Netflix vía AP)",
+   "Récord anterior de streaming: 31,6 M, Packers-Bears en Prime Video (AP)",
+   "Récord de Navidad anterior: 33,1 M, en 1989 (AP)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "AP vía Fox Sports",
+    "u": "https://www.foxsports.com/articles/nfl/bills-christmas-day-win-draws-36m-us-viewers-on-netflix-a-streaming-nfl-record"
+   },
+   {
+    "n": "TheWrap",
+    "u": "https://www.thewrap.com/media-platforms/tv/netflix-nfl-christmas-gameday-ratings-2026/"
+   }
+  ],
+  "potencial": 5,
+  "fotograma1": "Jugada decisiva del partido con contador grande '36,000,000'",
+  "gancho": "36 million people watched this game.",
+  "estructura": "1) Contador a 36M. 2) Jugada clave. 3) Comparación con el récord de 1989. 4) Récord de streaming. 5) Cierre.",
+  "cierre": "Vuelve al contador y pregunta qué récord caerá después.",
+  "clips": "Pendiente: sin clip 1080p+ verificado; buscar resumen oficial en el canal de la NFL.",
+  "grafismos": "Contador animado hasta 36M (0:00); barras comparando 31,6M, 33,1M y 36M (0:12); sello 'most-streamed NFL game' (0:22)",
+  "titulo_yt": "36 MILLION people watched this Bills game 🤯",
+  "descripcion": "Bills vs Broncos broke the NFL streaming record on Netflix 📺",
+  "hashtags": "#bills #joshallen #nfl #football #shorts",
+  "musica": "Catálogo del canal: tema épico",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "Las 36M son solo EE. UU.; el dato global (casi 40M) es distinto. No mezclar.",
+  "duracion": "20-40",
+  "analizado": "2027-01-01T07:50:00Z"
+ },
+ "26b948a03e": {
+  "titular": "Burrow regala geodas de cristal a sus linieros por Navidad",
+  "formato": "gracioso",
+  "resumen": "Joe Burrow regaló geodas de cristal a los linieros ofensivos de los Bengals por Navidad, como en años anteriores con fósiles y katanas. Los invitó a su casa para elegir color y variante, con tacos. Ted Karras dijo a ESPN que eligió pirita. Las redes lo criticaron con bromas.",
+  "por_que": "Es una historia ligera y rara, con remate humorístico, de una estrella querida.",
+  "datos_clave": [
+   "Regalos anteriores: fósiles y katanas (ESPN/SI)",
+   "Karras eligió pirita (ESPN)",
+   "Burrow lo definió como algo único de su personalidad (según reportes de un anuncio de Google)"
+  ],
+  "verificacion": "confirmado",
+  "fuentes": [
+   {
+    "n": "ESPN",
+    "u": "https://www.espn.co.uk/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift"
+   },
+   {
+    "n": "Bleacher Report",
+    "u": "https://bleacherreport.com/articles/25550000-joe-burrow-explains-giving-crystals-bengals-linemen-after-holiday-gifts-go-viral"
+   }
+  ],
+  "potencial": 5,
+  "fotograma1": "Burrow con linieros y texto 'JOE BURROW GIFTED ROCKS' ",
+  "gancho": "Joe Burrow gave his O-line ROCKS for Christmas.",
+  "estructura": "1) Gancho. 2) Regalos de años anteriores. 3) Este año: geodas. 4) Karras y la pirita. 5) Remate.",
+  "cierre": "Vuelve al primer plano de las rocas preguntando cuál será el regalo del año que viene.",
+  "clips": "Pendiente: sin clip 1080p+ verificado.",
+  "grafismos": "Cronología de regalos por año (0:08); ficha de Karras 'pyrite' (0:18); cita de Burrow (0:12)",
+  "titulo_yt": "Burrow gave his O-line ROCKS for Christmas 💀",
+  "descripcion": "Joe Burrow's Christmas gift for the Bengals O-line 💎",
+  "hashtags": "#joeburrow #bengals #nfl #football #shorts",
+  "musica": "Catálogo del canal: tema ligero",
+  "caducidad": "🟡 publicar esta semana",
+  "avisos": "No hay cita directa de Burrow sobre el motivo; no inventarla. Clips sin verificar.",
+  "duracion": "20-40",
+  "analizado": "2027-01-01T07:50:00Z"
  }
 }
